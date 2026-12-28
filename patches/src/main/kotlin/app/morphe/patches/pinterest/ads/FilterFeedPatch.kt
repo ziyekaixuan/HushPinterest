@@ -42,14 +42,9 @@ private const val PATCH = "Filter feed"
 @Suppress("unused")
 val filterFeedPatch = patch(
     name = PATCH,
-    description = "Lets you take video pins (photos and GIFs stay), pins that mention words you mute, pins from " +
-        "websites you mute and pins from people you've blocked out of your home feed, search, related pins and other people's boards, pins you've already saved out of your home feed, search and More " +
-        "to explore, pins you've already seen out of your home feed and search, and Pinterest's suggestion rows out " +
-        "of your home feed. Muted pins and blocked people's pins can stay in place instead, blurred until you tap " +
-        "one. It can also open your boards on All saves instead of Pinterest's recommendations. " +
-        "Starts off. Set it up in HushPinterest settings > Feed.",
+    description = "让你可以从主页信息流、搜索、相关 Pin 和他人的画板中移除视频 Pin（照片和 GIF 保留）、提及你屏蔽词语的 Pin、来自你屏蔽网站的 Pin 以及你已拉黑的人的 Pin；从主页信息流、搜索和「更多探索」中移除你已保存的 Pin；从主页信息流和搜索中移除你已看过的 Pin；并从主页信息流中移除 Pinterest 的推荐行。被屏蔽的 Pin 和被拉黑者的 Pin 也可以改为留在原处，模糊显示，直到你点按其中一个。它还可以让你的画板以「全部保存」打开，而不是 Pinterest 的推荐。默认关闭。在 HushPinterest 设置 > 信息流 中设置。",
 ) {
-    category("Feed")
+    category("信息流")
     dependsOn(settingsPatch, pinterestExtensionPatch, feedListHookPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

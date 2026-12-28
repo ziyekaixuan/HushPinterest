@@ -28,10 +28,9 @@ import com.android.tools.smali.dexlib2.Opcode
 @Suppress("unused")
 val quietEmailReminderPatch = patch(
     name = "Quiet email reminders",
-    description = "Dismisses the optional reminder to confirm your email. Account checks and sign-in still work as " +
-        "usual. Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "关闭确认你的电子邮箱的可选提醒。账号检查和登录仍照常工作。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

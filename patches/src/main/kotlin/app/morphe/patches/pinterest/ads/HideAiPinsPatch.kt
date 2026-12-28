@@ -256,14 +256,9 @@ internal fun installAiLabelFirst(getter: Method) {
 @Suppress("unused")
 val hideAiPinsPatch = patch(
     name = PATCH,
-    description = "Removes pins that Pinterest labels as made or changed with AI from your home feed, search, " +
-        "related pins and other people's boards. A second switch also takes unlabeled pins whose title or description calls " +
-        "them AI art, or that come from an AI image site. Other AI images still show. A third leaves those pins in place, " +
-        "blurred, until you tap one. All three start off. Turn " +
-        "them on in HushPinterest settings > Feed, where you can also have a labeled pin say just \"AI\" or show no label, " +
-        "and have the label show as soon as a pin opens instead of after its likes load.",
+    description = "从你的主页信息流、搜索、相关 Pin 和他人的画板中移除 Pinterest 标记为由 AI 制作或修改的 Pin。第二个开关还会移除未标记、但标题或描述称其为 AI 艺术，或来自 AI 图片网站的 Pin。其他 AI 图片仍会显示。第三个开关让这些 Pin 留在原处并模糊显示，直到你点按其中一个。三者均默认关闭。在 HushPinterest 设置 > 信息流 中开启；在那里你还可以让带标记的 Pin 只显示「AI」或不显示标记，并让标记在 Pin 打开时立即显示，而不是等其点赞加载后再显示。",
 ) {
-    category("Feed")
+    category("信息流")
     dependsOn(settingsPatch, pinterestExtensionPatch, feedListHookPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

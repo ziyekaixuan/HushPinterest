@@ -22,11 +22,9 @@ import app.morphe.patches.shared.compat.AppCompatibilities
 @Suppress("unused")
 val hideRecentsPreviewPatch = patch(
     name = "Hide recent apps preview",
-    description = "Keeps Pinterest's picture off Android's recent apps screen, so the boards and searches you had " +
-        "open don't show there. Screenshots still work. Needs Android 13 or newer. Starts off. Turn it on in " +
-        "HushPinterest settings > Privacy.",
+    description = "让 Pinterest 的画面不出现在 Android 的最近应用屏幕上，这样你打开过的画板和搜索不会在那里显示。截图仍可正常使用。需要 Android 13 或更新版本。默认关闭。在 HushPinterest 设置 > 隐私 中开启。",
 ) {
-    category("Privacy")
+    category("隐私")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

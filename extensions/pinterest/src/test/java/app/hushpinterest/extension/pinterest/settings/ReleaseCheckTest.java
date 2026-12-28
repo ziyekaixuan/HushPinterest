@@ -561,7 +561,7 @@ public class ReleaseCheckTest {
         ReleaseCheck.run(NOW);
 
         assertEquals(1, github.asked.size());
-        assertEquals("https://api.github.com/repos/SysAdminDoc/HushPinterest/releases/latest",
+        assertEquals("https://api.github.com/repos/ziyekaixuan/HushPinterest/releases/latest",
                 github.asked.get(0).toExternalForm());
         Map<String, String> expected = new LinkedHashMap<>();
         expected.put("Accept", "application/vnd.github+json");
@@ -603,7 +603,7 @@ public class ReleaseCheckTest {
         assertEquals(Result.HTTP_ERROR, ReleaseCheck.fetch(nowhere, "0.1.8").result);
 
         FakeGitHub loop = new FakeGitHub().always(
-                Reply.status(307).header("Location", "https://api.github.com/repos/SysAdminDoc/HushPinterest/releases/latest"));
+                Reply.status(307).header("Location", "https://api.github.com/repos/ziyekaixuan/HushPinterest/releases/latest"));
         assertEquals(Result.HTTP_ERROR, ReleaseCheck.fetch(loop, "0.1.8").result);
         assertEquals(ReleaseCheck.MAX_REDIRECTS + 1, loop.asked.size());
 
@@ -770,7 +770,7 @@ public class ReleaseCheckTest {
         try (ActivityController<Activity> controller = Robolectric.buildActivity(Activity.class).setup()) {
             HushPinterestPreferenceFragment page = open(controller);
             String[] keys = {HushPinterestPreferenceFragment.RELEASE_NOTES, HushPinterestPreferenceFragment.UPDATE_INSTRUCTIONS};
-            String[] fixed = {"https://github.com/SysAdminDoc/HushPinterest/releases", "https://github.com/SysAdminDoc/HushPinterest#install"};
+            String[] fixed = {"https://github.com/ziyekaixuan/HushPinterest/releases", "https://github.com/ziyekaixuan/HushPinterest#install"};
             for (int i = 0; i < keys.length; i++) {
                 Preference row = page.findPreference(keys[i]);
                 assertNotNull(row);
@@ -796,7 +796,7 @@ public class ReleaseCheckTest {
                 Preference row = page.findPreference(key);
                 row.getOnPreferenceClickListener().onPreferenceClick(row);
                 String tip = String.valueOf(ShadowToast.getTextOfLatestToast());
-                assertTrue(tip, tip.contains("github.com/SysAdminDoc/HushPinterest"));
+                assertTrue(tip, tip.contains("github.com/ziyekaixuan/HushPinterest"));
                 assertFalse(controller.get().isFinishing());
             }
         }

@@ -30,11 +30,9 @@ private const val PATCH = "Hide header buttons"
 @Suppress("unused")
 val hideHeaderButtonsPatch = patch(
     name = PATCH,
-    description = "Hides the small icon buttons at the end of the top bar. Back buttons, text buttons and account " +
-        "controls stay. Good for a cleaner top bar. A second switch takes the Creator Hub button and board " +
-        "suggestions off your profile. Both start off. Turn them on in HushPinterest settings > Interface.",
+    description = "隐藏顶栏末端的小图标按钮。返回按钮、文字按钮和账号控件保留。让顶栏更干净。第二个开关会将「创作者中心」按钮和画板推荐从你的个人主页上移除。两者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Navigation")
+    category("导航")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

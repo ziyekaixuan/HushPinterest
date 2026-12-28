@@ -92,11 +92,9 @@ internal fun relatedPinsFoldTargets(): RelatedPinsFoldTargets {
 @Suppress("unused")
 val foldRelatedPinsPatch = patch(
     name = PATCH,
-    description = "Puts an arrow under a pin you open. Related pins stay folded and don't load until you tap it, and " +
-        "tapping again folds them. Your last choice is kept. Hide related pins wins when both are on. " +
-        "Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "在你打开的 Pin 下方放置一个箭头。相关 Pin 保持折叠且不会加载，直到你点按它；再次点按则将其折叠。你的上次选择会被保留。两者同时开启时，「隐藏相关 Pin」优先。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch, hideRelatedPinsPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

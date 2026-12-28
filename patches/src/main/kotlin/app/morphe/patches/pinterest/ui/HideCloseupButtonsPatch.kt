@@ -503,16 +503,9 @@ private fun isFrameworkView(type: String) =
 @Suppress("unused")
 val hideCloseupButtonsPatch = patch(
     name = PATCH,
-    description = "Lets you hide the buttons on a pin you open, each with its own switch. That covers the back arrow and " +
-        "the visual search (lens) button that float over the picture, the like, comment, share and more buttons under it, " +
-        "the Remix button, the Visit site button, the Made with Shuffles chip and the Remixed from line under a remixed pin. " +
-        "Another switch keeps the lens but drops its glow and the Search " +
-        "image label Pinterest puts on it for your first pins each day. Two more rows draw the red Save button smaller " +
-        "or paint it a color you pick, and another gives Pinterest's other red buttons, like Follow, that color too. " +
-        "Your phone's back gesture still leaves the pin, and Search image in the pin menu " +
-        "still works. They all start off. Turn them on in HushPinterest settings > Interface.",
+    description = "让你可以隐藏打开的 Pin 上的按钮，各有独立开关。包括悬浮在图片上方的返回箭头和视觉搜索（镜头）按钮、图片下方的点赞、评论、分享和更多按钮、「混搭」按钮、「访问网站」按钮、「用 Shuffles 制作」标签，以及混搭 Pin 下方的「混搭自」一行。另一个开关保留镜头，但去掉它的光晕，以及 Pinterest 每天在你最初几个 Pin 上为其添加的「搜索图片」标签。另有两行可将红色「保存」按钮画得更小，或涂成你选择的颜色；还有一行可让 Pinterest 的其他红色按钮（如「关注」）也使用该颜色。你手机的返回手势仍可离开该 Pin，Pin 菜单中的「搜索图片」也仍可使用。它们均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

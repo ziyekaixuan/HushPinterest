@@ -1,6 +1,6 @@
 /*
  * Copyright 2026 HushPinterest contributors
- * https://github.com/SysAdminDoc/HushPinterest
+ * https://github.com/ziyekaixuan/HushPinterest
  *
  * Built on SysAdminDoc/hushfeed (GPL-3.0).
  */
@@ -25,7 +25,7 @@ import java.util.regex.Pattern;
 public class ReportProblemFormTest {
     @Test
     public void theLinkPointsAtThisRepositorysBugFormAndItsFields() throws IOException {
-        assertEquals("SysAdminDoc/HushPinterest", ReportProblemForm.REPOSITORY);
+        assertEquals("ziyekaixuan/HushPinterest", ReportProblemForm.REPOSITORY);
         File form = new File(root(), ".github/ISSUE_TEMPLATE/bug_report.yml");
         assertTrue("no bug form at " + form, form.isFile());
         String yaml = new String(Files.readAllBytes(form.toPath()), StandardCharsets.UTF_8);

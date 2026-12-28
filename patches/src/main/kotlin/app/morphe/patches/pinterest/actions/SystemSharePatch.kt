@@ -51,11 +51,9 @@ private val SYSTEM_SHARE_STUBS = listOf("sendableId", "sendableType")
 @Suppress("unused")
 val systemSharePatch = patch(
     name = PATCH,
-    description = "Uses Android's own share menu when you share a pin link. Screenshot and download actions work as" +
-        " before. Good if you want your usual share targets. Starts off. Turn it on in HushPinterest " +
-        "settings > Pin actions.",
+    description = "分享 Pin 链接时使用 Android 自带的分享菜单。截图和下载操作照常工作。如果你想使用你惯常的分享目标，这很有用。默认关闭。在 HushPinterest 设置 > Pin 操作 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

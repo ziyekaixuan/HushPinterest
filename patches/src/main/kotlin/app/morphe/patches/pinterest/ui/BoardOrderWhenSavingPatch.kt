@@ -153,11 +153,9 @@ internal fun profileBoardSort(): ProfileBoardSort {
 @Suppress("unused")
 val boardOrderWhenSavingPatch = patch(
     name = PATCH,
-    description = "Lists your boards in the Save to sheet in the order your profile shows them, a custom order " +
-        "included, instead of A to Z. A second switch opens the Save to sheet for every Save Pinterest would send " +
-        "straight to your profile. Both start off. Turn them on in HushPinterest settings > Interface.",
+    description = "在「保存到」面板中按你的个人主页显示画板的顺序列出画板（包括自定义顺序），而不是按 A 到 Z 排序。第二个开关会为每次 Pinterest 原本直接保存到个人主页的「保存」都打开「保存到」面板。两者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

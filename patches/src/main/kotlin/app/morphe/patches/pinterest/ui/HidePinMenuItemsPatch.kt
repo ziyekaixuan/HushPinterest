@@ -38,11 +38,9 @@ internal const val PIN_MENU_SHEET_HOOK = "$INTERFACE_CONTROLS->pinMenuSheet(Land
 @Suppress("unused")
 val hidePinMenuItemsPatch = patch(
     name = "Filter pin menu",
-    description = "Lets you hide Add to collage, Remix collage, Search image and Promote pin in a pin's menu, each " +
-        "with its own switch. Another switch takes out the rows you pick from a list, including the ones " +
-        "HushPinterest adds. Starts off. Turn them on in HushPinterest settings > Interface.",
+    description = "让你可以隐藏 Pin 菜单中的「添加到拼贴」、「混搭拼贴」、「搜索图片」和「推广 Pin」，各有独立开关。另一个开关可从列表中移除你挑选的行，包括 HushPinterest 添加的行。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

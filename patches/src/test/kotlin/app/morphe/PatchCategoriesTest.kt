@@ -35,8 +35,8 @@ class PatchCategoriesTest {
      * switches. Pin page holds what changes the page of a pin you open, since Interface is full.
      */
     private val taxonomy = setOf(
-        "Ads", "Feed", "Settings", "Privacy", "Interface", "Theme", "Navigation", "Links", "Downloads", "Updates",
-        "Notifications", "Pin page",
+        "广告", "信息流", "设置", "隐私", "界面", "主题", "导航", "链接", "下载", "更新",
+        "通知", "Pin 页面",
     )
 
     /**

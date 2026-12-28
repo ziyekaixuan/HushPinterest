@@ -78,14 +78,9 @@ internal const val PIN_PAGE = "Lcom/pinterest/feature/pin/closeup/view/OrganicPi
 @Suppress("unused")
 val swipeToClosePinsPatch = patch(
     name = SWIPE_PATCH,
-    description = "Lets you close a pin you opened by pulling it down, a gesture Pinterest has built but only gives " +
-        "some accounts. It can also add arrows to a pin page for the pins before and after it, which you can drag " +
-        "anywhere, and a button that shows the pin's picture full screen. The volume buttons can move to the next or " +
-        "previous pin there, more pins can stay ready on each side so quick swipes don't wait, and swiping between pins " +
-        "can come back for accounts Pinterest takes it from. Back and the back arrow work as before. All six start off. " +
-        "Turn them on in HushPinterest settings > Interface.",
+    description = "让你通过向下拉动来关闭已打开的 Pin，这是 Pinterest 已内置但仅提供给部分账号的手势。它还可以为 Pin 页面添加指向前后 Pin 的箭头（你可以将其拖到任意位置），以及一个全屏显示 Pin 图片的按钮。音量键可以在那里移动到下一个或上一个 Pin，每侧可以预备更多 Pin 以便快速滑动时无需等待，并且对于 Pinterest 取消了 Pin 间滑动的账号，可以恢复该功能。返回和返回箭头照常工作。六者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch, experimentHookPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

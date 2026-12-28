@@ -92,12 +92,9 @@ private fun gridMenuButtonCheck(): MenuButtonCheck {
 @Suppress("unused")
 val hidePinDescriptionPatch = patch(
     name = DESCRIPTION_PATCH,
-    description = "Removes the title and description under a pin you open. The likes and comments bar stays, and so " +
-        "do the posted date and image size when they're on. Two more switches take the title and the \"...\" " +
-        "button off the pins in Home, search, boards and related pins. Long-pressing a pin still opens its menu. " +
-        "They all start off. Turn them on in HushPinterest settings > Interface.",
+    description = "移除你打开的 Pin 下方的标题和描述。点赞与评论栏保留，开启时的发布日期和图片尺寸也保留。另有两个开关可移除主页、搜索、画板和相关 Pin 中 Pin 上的标题和「...」按钮。长按 Pin 仍可打开其菜单。它们均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

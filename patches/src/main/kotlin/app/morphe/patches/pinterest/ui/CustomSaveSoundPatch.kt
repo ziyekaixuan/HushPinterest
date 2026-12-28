@@ -98,15 +98,9 @@ internal data class BoardSaveClick(val helper: Method, val index: Int, val allow
 @Suppress("unused")
 val customSaveSoundPatch = patch(
     name = PATCH,
-    description = "Plays a sound file you pick on your phone when you save a pin, in place of Pinterest's chime, " +
-        "and for a one-tap save on a board tab, where Pinterest plays no chime. A second sound for saves into a board " +
-        "and the volume are optional, and the sounds follow your media or notification volume, whichever you " +
-        "pick. Each save plays one sound. A switch of its own, No tap sound when saving, turns off the soft tap you " +
-        "hear on Save and on the boards you pick. " +
-        "Pinterest's other sounds stay. Starts off. Pick the sound with Pick a save sound in HushPinterest " +
-        "settings > Interface, which turns the switch on for you.",
+    description = "保存 Pin 时播放你在手机上选择的声音文件，代替 Pinterest 的提示音；对于画板标签页上的一键保存（Pinterest 在那里不播放提示音）也同样播放。保存到画板时的第二个声音和音量为可选，声音可跟随你的媒体音量或通知音量，由你选择。每次保存只播放一个声音。它有自己的开关「保存时无点按音」，可关闭你在点「保存」和选择画板时听到的轻柔点按声。Pinterest 的其他声音保持不变。默认关闭。在 HushPinterest 设置 > 界面 中用「选择保存音效」挑选声音，它会为你打开开关。",
 ) {
-    category("Theme")
+    category("主题")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

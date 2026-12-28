@@ -276,12 +276,9 @@ private fun Instruction.loadsString(text: String) =
 @Suppress("unused")
 val hideSearchHistoryPatch = patch(
     name = PATCH,
-    description = "Hides your recent searches on the search screen of this phone. It doesn't delete your account's " +
-        "search history. A second switch leaves only the search bar on the Search page, and a third hides the " +
-        "colored suggested searches under the search bar on search results. All start off. Turn them on in " +
-        "HushPinterest settings > Interface.",
+    description = "隐藏这部手机搜索界面上的最近搜索。它不会删除你账号的搜索记录。第二个开关让搜索页面只保留搜索栏，第三个开关隐藏搜索结果中搜索栏下方的彩色推荐搜索。全部默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

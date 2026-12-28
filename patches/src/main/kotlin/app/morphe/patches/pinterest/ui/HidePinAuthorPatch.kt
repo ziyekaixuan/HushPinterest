@@ -22,10 +22,9 @@ internal const val PIN_AUTHOR_HOOK = "$EXTENSION_PACKAGE/ui/PinPageSections;->au
 @Suppress("unused")
 val hidePinAuthorPatch = patch(
     name = AUTHOR_PATCH,
-    description = "Removes the creator's whole row, picture and name included, from under a pin you open. " +
-        "Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "从你打开的 Pin 下方移除创作者的整行，包括头像和名称。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

@@ -173,13 +173,10 @@ internal fun hookApplicationCreateReturns(onCreate: MutableMethod) {
 @Suppress("unused")
 val settingsPatch = patch(
     name = "HushPinterest settings",
-    description = "Adds a HushPinterest page to Pinterest where you turn features on or off, pause HushPinterest, " +
-        "back up your settings and read the licenses. Open it from Pinterest's settings, or by long-pressing " +
-        "the Pinterest logo at the top of your home feed, the Home button in the bottom bar or Pinterest's app icon. " +
-        "Works as soon as you patch it in, with no switch.",
+    description = "在 Pinterest 中添加一个 HushPinterest 页面，你可以在那里开启或关闭功能、暂停 HushPinterest、备份你的设置并阅读许可证。从 Pinterest 的设置中打开它，或长按主页信息流顶部的 Pinterest 标志、底栏中的「主页」按钮，或 Pinterest 的应用图标。打补丁后即刻生效，无开关。",
     default = true,
 ) {
-    category("Settings")
+    category("设置")
     dependsOn(pinterestExtensionPatch, settingsManifestPatch, settingsLogoPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

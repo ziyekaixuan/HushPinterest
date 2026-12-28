@@ -92,13 +92,9 @@ internal fun suggestedReplies(): MutableClass {
 @Suppress("unused")
 val hideCommentsPatch = patch(
     name = "Hide comments",
-    description = "Collapses the comments and comment previews under pins. It doesn't change who can comment on " +
-        "your pins. Good for a quieter pin page. Hide comment previews, a separate switch, hides only the " +
-        "previews and comment photos, so the comment box and the way into all comments stay. Another switch " +
-        "hides the suggested replies next to the comment box. All three start off. Turn them on in " +
-        "HushPinterest settings > Interface.",
+    description = "折叠 Pin 下方的评论和评论预览。它不会改变谁可以评论你的 Pin。让 Pin 页面更安静。独立开关「隐藏评论预览」仅隐藏预览和评论照片，因此评论框和进入全部评论的入口保留。另一个开关隐藏评论框旁的推荐回复。三者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

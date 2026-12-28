@@ -331,24 +331,17 @@ private val splashLogoResourcesPatch = patch {
 @Suppress("unused")
 val customSplashLogoPatch = patch(
     name = PATCH,
-    description = "Shows a logo you pick on the screen you see while Pinterest starts, in place of Pinterest's " +
-        "logo and its holiday animation. Pick the picture in the patch's Logo option when you patch. A picked " +
-        "picture is built into the launch screen, so Android 12 and older and the first start after a force stop " +
-        "show it even with the switch off. Leave it empty for HushPinterest's logo, shown on Android 13 and newer. " +
-        "A switch of its own, Hide holiday animation, skips only the seasonal animation and keeps Pinterest's logo. " +
-        "Both start off. Turn them on in HushPinterest settings > Interface.",
+    description = "在 Pinterest 启动时看到的画面上显示你选择的标志，代替 Pinterest 的标志及其节日动画。打补丁时在补丁的「标志」选项中选择图片。所选图片会被内置到启动画面中，因此即使开关关闭，Android 12 及更早版本、以及强制停止后的首次启动也会显示它。留空则使用 HushPinterest 的标志，在 Android 13 及更新版本上显示。它有自己的开关「隐藏节日动画」，仅跳过季节性动画并保留 Pinterest 的标志。两者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Theme")
+    category("主题")
     dependsOn(settingsPatch, pinterestExtensionPatch, splashLogoResourcesPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 
     logoOption = imageOption(
         key = LOGO_OPTION,
         default = null,
-        title = "Logo",
-        description = "A PNG, JPEG or WebP picture, up to $LOGO_MAX_SIDE pixels a side. All of it shows, " +
-            "centered inside a circle, so a square picture with a clear background looks best. Leave it " +
-            "empty for HushPinterest's logo.",
+        title = "标志",
+        description = "PNG、JPEG 或 WebP 图片，每边最多 2048 像素。整张图片都会显示，居中于一个圆圈内，因此带透明背景的正方形图片效果最佳。留空则使用 HushPinterest 的标志。",
         required = false,
         allowedExtensions = listOf("png", "jpg", "jpeg", "webp"),
         recommendedSize = ImageSize(512, 512),

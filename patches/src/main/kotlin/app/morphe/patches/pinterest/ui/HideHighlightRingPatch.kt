@@ -45,10 +45,9 @@ internal fun highlightRingPlacement(): Method {
 @Suppress("unused")
 val hideHighlightRingPatch = patch(
     name = PATCH,
-    description = "Stops the thick blue ring Pinterest draws over buttons such as Save to point out a feature. " +
-        "Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "阻止 Pinterest 在「保存」等按钮上绘制粗蓝圈来突出某个功能。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

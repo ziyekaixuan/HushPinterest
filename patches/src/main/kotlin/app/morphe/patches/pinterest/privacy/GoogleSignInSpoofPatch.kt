@@ -118,12 +118,10 @@ internal val signatureSpoofManifestPatch = patch {
 @Suppress("unused")
 val googleSignInSpoofPatch = patch(
     name = PATCH,
-    description = "Helps Google sign-in work in the patched app by naming Pinterest's original package and signature. It only " +
-        "helps with microG-RE or the XSpoofSignatures module. Email sign-in doesn't need it. It isn't " +
-        "selected by default. Works as soon as you patch it in, with no switch.",
+    description = "通过指明 Pinterest 的原始包名和签名，帮助 Google 登录在打补丁后的应用中工作。它仅对 microG-RE 或 XSpoofSignatures 模块有帮助。电子邮箱登录不需要它。默认不选中。打补丁后即刻生效，无开关。",
     default = false,
 ) {
-    category("Privacy")
+    category("隐私")
     dependsOn(settingsPatch, pinterestExtensionPatch, signatureSpoofManifestPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

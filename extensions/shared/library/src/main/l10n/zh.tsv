@@ -1,0 +1,1081 @@
+# Simplified Chinese for HushPinterest: the English key, a tab, the translation. One row per string.
+# The build writes these rows into the extension and stops on one it can't use.
+"skipped_known" pins were already in Download history. "stopped_unstarted" pins never started, because the batch was stopped or paused or the pin couldn't be read. "queued_untracked" downloads were queued, but Download history couldn't record them.	"skipped_known" 的 Pin 已在下载记录中。"stopped_unstarted" 的 Pin 从未开始，因为批量任务已停止或暂停，或该 Pin 无法读取。"queued_untracked" 下载已加入队列，但下载记录无法记录它们。
+%1$d choice will change.	%1$d 项选择将更改。
+%1$d choices will change.	%1$d 项选择将更改。
+%1$d entries, newest first. Tap one to open its pin.	%1$d 条记录，最新在前。点按一条可打开其 Pin。
+%1$d item in that file isn't a setting this version of HushPinterest knows, so it'll be left out.	该文件中 %1$d 项不是此版本 HushPinterest 认识的设置，将被忽略。
+%1$d items in that file aren't settings this version of HushPinterest knows, so they'll be left out.	该文件中 %1$d 项不是此版本 HushPinterest 认识的设置，将被忽略。
+%1$d more word didn't fit, since the list holds %2$d.	还有 %1$d 个词语放不下，因为列表最多容纳 %2$d 个。
+%1$d more words didn't fit, since the list holds %2$d.	还有 %1$d 个词语放不下，因为列表最多容纳 %2$d 个。
+%1$d muted word saved.	已保存 %1$d 个屏蔽词。
+%1$d muted words saved.	已保存 %1$d 个屏蔽词。
+%1$d pin on each side	每侧 %1$d 个 Pin
+%1$d pins on each side	每侧 %1$d 个 Pin
+%1$d row	%1$d 行
+%1$d rows	%1$d 行
+%1$d setting found	找到 %1$d 项设置
+%1$d settings found	找到 %1$d 项设置
+%1$d switch will change.	将更改 %1$d 个开关。
+%1$d switches will change.	将更改 %1$d 个开关。
+%1$d was longer than %2$d characters, so it was left out.	%1$d 超过 %2$d 个字符，已将其排除。
+%1$d were longer than %2$d characters, so they were left out.	%1$d 超过 %2$d 个字符，已将它们排除。
+%1$d word	%1$d 个词语
+%1$d words	%1$d 个词语
+%1$d%% across, %2$d%% down	横向 %1$d%%，纵向 %2$d%%
+%1$s (%2$d of %3$d parts)	%1$s（共 %3$d 部分中的第 %2$d 部分）
+%1$s (%2$s to %3$s)	%1$s（%2$s 至 %3$s）
+%1$s is picked, but Save in Pinterest's folder is on, so downloads go to %2$s.	已选择 %1$s，但「保存到 Pinterest 文件夹」已开启，因此下载内容将保存到 %2$s。
+%1$s is picked. Tap to pick another.	已选择 %1$s。点按可选择另一个。
+%1$s. It was set when you patched, so Pause can't turn it off. To rule it out, patch again and leave out that patch.	%1$s。这是打补丁时设置的，暂停无法将其关闭。要排除它，请重新打补丁并不要包含该补丁。
+%1$s. More means quicker swipes and more memory and data while a pin is open.	%1$s。数量越多，滑动越快，Pin 打开时占用的内存和流量也越多。
+%1$s. They were set when you patched, so Pause can't turn them off. To rule one out, patch again and leave out the patch in parentheses after it.	%1$s。这些是打补丁时设置的，暂停无法将其关闭。要排除其中一项，请重新打补丁并不要包含其后括号中的补丁。
+%1$s: queued %2$d, skipped %3$d, unsupported %4$d, failed %5$d.	%1$s：已加入队列 %2$d，已跳过 %3$d，不支持 %4$d，失败 %5$d。
+%d pixels	%d 像素
+%s is picked, but Custom save sound is off, so Pinterest's sound plays.	已选取 %s，但“自定义保存声音”已关闭，因此播放 Pinterest 的声音。
+%s, checked from the file	%s，已从文件检查
+%s, supplied by Pinterest	%s，由 Pinterest 提供
+%s. After that, a pin you've seen can show up again.	%s。之后，你看过的 Pin 可以再次出现。
+%s. Home opens on this board's tab when you start Pinterest from its icon and the opening tab is Home. Clear the name for All.	%s。从图标启动 Pinterest 且打开的标签页为主页时，主页会在此画板的标签页打开。清除名称可设为全部。
+%s. How dark the shade over the picture at the top of a board tab on Home is. The change shows the next time the tab opens.	%s。主页画板标签页顶部图片上遮罩的深浅程度。下次打开该标签页时生效。
+%s. How far Expand board list opens the sheet when you save a pin. Fit your boards stops under your last board, or at the top of the screen when they don't all fit.	%s。「展开画板列表」在保存 Pin 时将面板展开的程度。「贴合画板」会在最后一个画板下方停止；若无法全部显示，则展开到屏幕顶部。
+%s. How loud the sounds you pick play, as a share of your phone's media volume.	%s。你选取的声音播放音量，占手机媒体音量的比例。
+%s. How loud the sounds you pick play, as a share of your phone's notification volume.	%s。你选取的声音播放音量，占手机通知音量的比例。
+%s. HushPinterest reads the start of the file a download would save, the original when Pinterest's image server has it, once per pin.	%s。HushPinterest 读取下载将保存文件（Pinterest 图片服务器有原图时为原图）的开头，每个 Pin 一次。
+%s. Moves the board name on the picture at the top of a board tab on Home. The change shows the next time the tab opens.	%s。移动主页画板标签页顶部图片上的画板名称。下次打开该标签页时生效。
+%s. Picks which menu opens when you long-press a grid pin, Pinterest's round one or its list of named buttons. Keep the long-press menu open works only on the round one.	%s。选择长按网格 Pin 时打开的菜单：Pinterest 的圆形菜单或其命名按钮列表。“保持长按菜单打开”仅适用于圆形菜单。
+%s. The file size is for the copy Pinterest sends the app, which can be smaller than the original upload. HushPinterest asks Pinterest's image server for it once per pin.	%s。文件大小为 Pinterest 发送给应用的副本大小，可能小于原始上传文件。HushPinterest 每个 Pin 只向 Pinterest 的图片服务器请求一次。
+%s. The tab Pinterest opens on when you start it from its icon. Links, notifications and screens you come back to still open where they lead.	%s。从图标启动 Pinterest 时打开的标签页。链接、通知和返回的界面仍会打开其指向的位置。
+%s. What a pin page shows for a pin Pinterest labels as made or changed with AI. The change shows on the next pin you open.	%s。Pin 页面为 Pinterest 标记为 AI 制作或修改的 Pin 显示的内容。下次打开 Pin 时生效。
+%s. Which of your phone's volumes the sounds you pick follow.	%s。你选取的声音跟随手机的哪种音量。
+A Save that Pinterest would send straight to your profile opens the Save to sheet instead, so you pick the board. The sheet's own Profile row still saves to your profile. The change shows the next time you save a pin.	Pinterest 本会直接保存到你的个人资料的“保存”操作会改为打开“保存到”面板，让你选择画板。面板中的“个人资料”行仍可保存到你的个人资料。下次保存 Pin 时生效。
+A day	一天
+A diagnostic report is already being saved.	诊断报告正在保存中。
+A file named %1$s in %2$s paused HushPinterest.	名为 %1$s 的文件（位于 %2$s）已暂停 HushPinterest。
+A font file is picked. Tap to pick another.	已选择字体文件。点按可选择另一个。
+A month	一个月
+A newer batch replaced these results.	较新的批量任务已取代这些结果。
+A pin Pinterest labels as AI shows its label as soon as its page opens, not after the likes load. Restart Pinterest to see the change.	Pinterest 标记为 AI 的 Pin 会在页面打开时立即显示标签，而不是等点赞加载后。重启 Pinterest 即可查看更改。
+A pin selection is still being saved.	Pin 选择仍在保存中。
+A pin you opened keeps more pins ready before and after it, so quick swipes don't wait for each one to load. Pinterest keeps one. Pick how many in the next row. The change shows on the next pin you open.	打开的 Pin 会预先准备好前后更多 Pin，快速滑动时不必等待每个 Pin 加载。Pinterest 默认保留一个。在下一行选择数量。下次打开 Pin 时生效。
+A quarter	四分之一
+A sound is picked, but Custom save sound is off, so Pinterest's sound plays.	已选取声音，但“自定义保存声音”已关闭，因此播放 Pinterest 的声音。
+A source link is "missing" when the pin had none, and "omitted" when it couldn't be kept exactly as given, such as a link with tracking details or one to a private network.	来源链接显示为 "missing" 表示该 Pin 没有来源链接；显示为 "omitted" 表示无法原样保留该链接，例如带有跟踪信息的链接或指向私有网络的链接。
+A value in that file can't be read. Nothing was changed.	该文件中某个值无法读取。未做任何更改。
+A video on a pin you open or swipe to waits for you to tap play instead of starting on its own. A pin you go back to stays paused too. The change shows on the next pin you open.	打开或滑到的 Pin 上的视频会等待你点按播放，而不是自动开始。返回的 Pin 也保持暂停。下次打开 Pin 时生效。
+A week	一周
+AI	AI
+AI content	AI 内容
+AI label	AI 标签
+AI label with the pin	AI 标签随 Pin 显示
+AI-labeled pin	带 AI 标签的 Pin
+AI-labeled pins in lists	列表中带 AI 标签的 Pin
+AMOLED dark theme	AMOLED 深色主题
+About	关于
+About your account	关于你的账号
+Account management	账号管理
+Accounts	账号
+Activity alerts	活动提醒
+Add @username to hide the pins that account saves or makes too.	添加 @username，还可隐藏该账号保存或创建的 Pin。
+Add a website, like example.com, to hide the pins that link to it too.	添加网站，如 example.com，还可隐藏链接到该网站的 Pin。
+Adds Copy image to the pin menu. It puts the full-size picture on the clipboard, ready to paste into other apps. Needs Download pins on. Videos don't get the row.	在 Pin 菜单中添加「复制图片」。它会将全尺寸图片放入剪贴板，可粘贴到其他应用。需要开启「下载 Pin」。视频不显示此项。
+Adds Copy to a grid pin's long-press menu. It puts the full-size picture on the clipboard, ready to paste into other apps. Videos don't get it.	在网格 Pin 的长按菜单中添加「复制」。它会将全尺寸图片放入剪贴板，可粘贴到其他应用。视频没有此选项。
+Adds Delete to the long-press menu on pins you made, and Unsave Pin on pins you saved. Pinterest asks before it removes one. Other people's pins don't get it.	在你创建的 Pin 的长按菜单中添加「删除」，在你保存的 Pin 上添加「取消保存 Pin」。Pinterest 会在移除前询问。其他人的 Pin 没有此选项。
+Adds Download to a grid pin's long-press menu. Slide onto it and release. Needs Download pins on.	在网格 Pin 的长按菜单中添加「下载」。滑动到它上面并松手。需要开启「下载 Pin」。
+Adds Messages to the end of the bottom bar. It opens Pinterest's own list of conversations, with a red dot on it when you have unread messages. The change shows the next time the bar updates.	在底栏末尾添加「消息」。它会打开 Pinterest 自身的对话列表，有未读消息时显示红点。更改在下次更新底栏时显示。
+Adds Pinterest's own search box to the Save to sheet, so you can find a board by typing its name. Pinterest shows it once you have more than 10 boards. The change shows the next time you save a pin.	在「保存到」面板中添加 Pinterest 自身的搜索框，可输入名称查找画板。画板超过 10 个时 Pinterest 才会显示。下次保存 Pin 时生效。
+Adds Share image to the pin menu. It sends the full-size picture itself, not a link, through Android's share menu. Needs Download pins on. Videos don't get the row.	在 Pin 菜单中添加「分享图片」。它会通过 Android 分享菜单发送全尺寸图片本身，而非链接。需要开启「下载 Pin」。视频不显示此项。
+Adds Shuffle to a board's menu to mix up the pins loaded so far. The same row then reads Original order and puts them back. Nothing changes on Pinterest.	在画板菜单中添加「打乱」，以打乱目前已加载的 Pin。同一行随后会显示「原始顺序」，可将其恢复。Pinterest 上的内容不会更改。
+Adds View to a grid pin's long-press menu. It shows the picture full screen without opening the pin. Pinch or double-tap to zoom. Swipe sideways for the next pin, or up or down to close.	在网格 Pin 的长按菜单中添加「查看」。它会在不打开 Pin 的情况下全屏显示图片。捏合或双击可缩放。左右滑动查看下一个 Pin，上下滑动关闭。
+Adds a button to the side of a pin you opened that shows its picture full screen. It sits just under the next arrow and moves with it. In full screen, swipe sideways for the pins before and after it, and swipe up or down or press Back to leave on the last pin you saw. Videos are skipped. The change shows on the next pin you open.	在打开的 Pin 侧边添加按钮，可全屏显示其图片。它位于下一个箭头正下方，并随之移动。全屏时横滑可查看前后 Pin，上滑、下滑或按返回可退出，并停留在最后看到的 Pin。视频会被跳过。下次打开 Pin 时生效。
+Adds arrow buttons to View's full-screen picture for the pins before and after it in the grid. Swiping sideways works either way.	在「查看」的全屏图片上添加箭头按钮，用于查看网格中前一个和后一个 Pin。无论如何都可左右滑动。
+Adds arrow buttons to a pin you opened for the pins before and after it, where a sideways swipe would take you. Swiping works either way. Drag an arrow to move it anywhere, and it stays there on every pin. The change shows on the next pin you open.	为打开的 Pin 添加箭头按钮，用于前往上一个和下一个 Pin，即横滑会到达的位置。无论如何都可滑动。拖动箭头可将其移到任意位置，并在每个 Pin 上保持该位置。下次打开 Pin 时生效。
+All	全部
+All %1$d pins Pinterest lists for this board are included.	Pinterest 为此画板列出的全部 %1$d 个 Pin 均已包含在内。
+All (%d)	全部 (%d)
+All of them (%d)	全部（%d 个）
+All, as Pinterest opens Home. Type a board's name to open Home on its tab when you start Pinterest from its icon.	全部，如 Pinterest 打开主页时那样。输入画板名称，可在从图标启动 Pinterest 时在主页打开其标签页。
+Always ask for a board	始终询问画板
+An update signed with the same key keeps the app's data. A build signed with a different key can't update this one, and Android may refuse to install an older version. If an update is refused, keep the installed app and its data.	使用相同密钥签名的更新会保留应用数据。使用不同密钥签名的构建无法更新此应用，Android 也可能拒绝安装旧版本。如果更新被拒绝，请保留已安装的应用及其数据。
+Analytics launch tasks	分析启动任务
+Analytics uploads	分析上传
+Android 11 and older don't say which links open here. Tap to open this app's settings, then Open by default.	Android 11 及更低版本不会说明哪些链接在此打开。点按打开此应用的设置，然后选择“默认打开”。
+Android couldn't resume the download.	Android 无法恢复下载。
+Android couldn't save the file.	Android 无法保存文件。
+Android didn't say whether this app can show notifications. Tap to check in Android's settings.	Android 未说明此应用能否显示通知。点按可在 Android 设置中查看。
+Android didn't say which links open here. Tap to check in Android's settings.	Android 未说明哪些链接在此打开。点按在 Android 设置中检查。
+Android dropped this request. Check %s before retrying.	Android 已放弃此请求。重试前请查看 %s。
+Android dropped this request. Check Downloads before retrying.	Android 已放弃此请求。重试前请查看「下载」。
+Android lets this app show notifications. That only means they can show, not that push notifications reach this phone. Tap to change them in Android's settings.	Android 允许此应用显示通知。这仅表示通知可以显示，并不表示推送通知能到达此手机。点按可在 Android 设置中更改。
+Android may not trust a patched app's links on its own. You can choose the web addresses in Android's Open by default settings.	Android 可能不会自行信任已修补应用的链接。你可以在 Android 的「默认打开」设置中选择网址。
+Android notification settings	Android 通知设置
+Android sends pinterest.com and pin.it links to a patched Pinterest only after you select those addresses for it. Selecting them sends their links here. Your other link settings stay as they are.	只有在你为打过补丁的 Pinterest 选择 pinterest.com 和 pin.it 地址后，Android 才会将这些链接发送给它。选择后，其链接将在此打开。你的其他链接设置保持不变。
+Android verified this app for Pinterest's web addresses, so their links open here.	Android 已验证此应用可处理 Pinterest 的网址，因此其链接会在此打开。
+Android will retry the download.	Android 将重试下载。
+App	应用
+App theme	应用主题
+Appeal from Pinterest's help page below, using the email on your account. Pinterest looks at it and gets back to you.	通过下方 Pinterest 的帮助页面申诉，使用你账号上的邮箱。Pinterest 会查看并回复你。
+Arrows in View	查看中的箭头
+Arrows on pin pages	Pin 页面上的箭头
+Asks GitHub for the newest release right now, even with Check for new HushPinterest releases off.	立即向 GitHub 查询最新版本，即使“检查 HushPinterest 新版本”已关闭。
+At the side	在侧边
+Autoplay videos on Wi-Fi	在 Wi-Fi 下自动播放视频
+Autoplay videos on cellular data	在移动数据下自动播放视频
+Back	返回
+Back from a pin to the list	从 Pin 返回列表
+Back leaves Home right away	返回立即离开主页
+Back up before changing builds	更换构建前先备份
+Backup file saved. It updates when you change a setting.	备份文件已保存。更改设置时会更新。
+Best video quality	最佳视频质量
+Black Refine your search rows	黑色“优化搜索”行
+Black Save to sheet	纯黑「保存到」面板
+Black account card in settings	设置中的黑色账号卡片
+Black board and profile buttons	纯黑画板和个人主页按钮
+Black bottom bar	纯黑底栏
+Black buttons	黑色按钮
+Black comments	纯黑评论
+Black gesture strip	黑色手势条
+Black menus and sheets	纯黑菜单和面板
+Black pin menu	纯黑 Pin 菜单
+Black search filters	黑色搜索筛选
+Black toasts	纯黑提示
+Blank Search page	空白搜索页
+Block Store browser ID	阻止 Block Store 浏览器 ID
+Blocked account	已拉黑的账号
+Blur AI pins instead	改为模糊 AI Pin
+Blur blocked people's pins instead	改为模糊被拉黑者的 Pin
+Blur muted pins instead	改为模糊已屏蔽的 Pin
+Blurred pin, %1$s	已模糊的 Pin，%1$s
+Board cover dimming	画板封面变暗
+Board folders	画板文件夹
+Board list height	画板列表高度
+Board name position	画板名称位置
+Board order when saving	保存时的画板顺序
+Board save sound	画板保存声音
+Board saves will play the sound above again.	画板保存将再次播放上方声音。
+Board search box	画板搜索框
+Board tab cover	画板标签页封面
+Board tab cover set.	画板标签页封面已设置。
+Board tab covers	画板标签页封面
+Board tab header	画板标签页页眉
+Boards open on All saves even when Pinterest's "Show recommendations first" is on for them, so its suggestions don't come first. The ideas tab is still one tap away, and nothing changes on your account. The change shows the next time you open a board.	即使 Pinterest 为画板开启了“优先显示推荐”，画板也会在“全部保存”打开，使其推荐不排在前面。创意标签页仍可一键到达，你的账号不会有任何变化。下次打开画板时生效。
+Bookmarks file (HTML)	书签文件 (HTML)
+Boost pin	推广 Pin
+Both arrows sit at the sides of the pin. Drag one on a pin page to move it.	两个箭头都在 Pin 两侧。在 Pin 页面拖动一个即可移动它。
+Bottom center	底部居中
+Bottom right	右下角
+Brought back %d blocked accounts.	已恢复 %d 个已屏蔽账号。
+Brought back %d pins you've seen.	已恢复 %d 个你看过的 Pin。
+Brought back one blocked account.	已恢复一个已屏蔽账号。
+Brought back one pin you've seen.	已恢复 1 个你看过的 Pin。
+Can't retry this. Check %s or open the pin again.	无法重试。请查看 %s 或重新打开该 Pin。
+Can't retry this. Check Downloads or open the pin again.	无法重试。请查看「下载」或重新打开该 Pin。
+Cancel	取消
+Change package name	更改包名
+Check Downloads for the saved file.	请在「下载」中查看已保存的文件。
+Check for new HushPinterest releases	检查 HushPinterest 新版本
+Check now	立即检查
+Check recent downloads started by HushPinterest.	查看 HushPinterest 最近开始的下载。
+Check the file	检查文件
+Checked file: the %s size Pinterest supplied	已检查文件：Pinterest 提供的 %s 大小
+Checked file: the original image	已检查文件：原图
+Checking GitHub now.	正在检查 GitHub。
+Checking download history...	正在检查下载历史记录…
+Checking the file	正在检查文件
+Choose a settings file. Review each setting's name and old and new values before importing. They apply to all accounts in this Pinterest app.	选择一个设置文件。导入前请查看每项设置的名称以及新旧值。它们适用于此 Pinterest 应用中的所有账号。
+Choose board tab covers	选择画板标签页封面
+Clear	清除
+Clear diagnostic data	清除诊断数据
+Clear search	清除搜索
+Cleared your likes and comments.	已清除你的点赞和评论。
+Clears the saved log and patch check results that a report would include.	清除报告会包含的已保存日志和补丁检查结果。
+Close	关闭
+Close a pin you opened by pulling it down. Pinterest built this gesture but only gives it to some accounts. Back and the back arrow work as before. The change shows on the next pin you open.	向下拖动即可关闭打开的 Pin。Pinterest 已内置此手势，但只提供给部分账号。返回和返回箭头照常可用。下次打开 Pin 时生效。
+Closes the banners Pinterest pops up over your feed, such as "Shop recommended merchants", the way their X does, so that one doesn't come back. A banner that's already open stays.	以点按其 X 的方式关闭 Pinterest 在信息流上方弹出的横幅，例如「Shop recommended merchants」，因此该横幅不会再出现。已打开的横幅会保留。
+Collapsed	已折叠
+Commented	已评论
+Comments	评论
+Completed	已完成
+Content	内容
+Copy a quick report or save the full one to %1$s. Links, IDs, cookies and sign-in tokens are left out. Check it for other private text before you share it.	复制快速报告，或将完整报告保存到 %1$s。链接、ID、Cookie 和登录令牌不会包含在内。分享前请检查其中是否有其他隐私文本。
+Copy a short report to the clipboard.	将简要报告复制到剪贴板。
+Copy image	复制图片
+Copy in the long-press menu	长按菜单中的复制
+Copy media link	复制媒体链接
+Copy quick report	复制简要报告
+Copying the font file	正在复制字体文件
+Copying the image took too long. Try again.	复制图片耗时过长，请重试。
+Couldn't check Downloads. Try again.	无法查看「下载」。请重试。
+Couldn't check the file, so these are still the details Pinterest supplied.	无法检查文件，因此这些仍是 Pinterest 提供的详情。
+Couldn't clear the list. Try again.	无法清除列表。请重试。
+Couldn't copy the image. Check your connection and try again.	无法复制图片，请检查连接后重试。
+Couldn't copy the media link. Open the pin again, then retry.	无法复制媒体链接。请重新打开该 Pin，然后重试。
+Couldn't import or put back your old switches. Check them here.	无法导入或恢复你原来的开关。请在此检查。
+Couldn't import the settings. Nothing was changed.	无法导入设置。未做任何更改。
+Couldn't open Downloads.	无法打开「下载」。
+Couldn't open Set as. Check %s for the saved file.	无法打开「设为」。请在 %s 中查看已保存的文件。
+Couldn't open Set as. Check Downloads for the saved file.	无法打开「设为」。请在「下载」中查看已保存的文件。
+Couldn't open that file. Nothing was changed.	无法打开该文件。未做任何更改。
+Couldn't open the Notifications dot color. Try again.	无法打开通知红点颜色。请重试。
+Couldn't open the Save button color. Try again.	无法打开保存按钮颜色，请重试。
+Couldn't open the file picker. Try again.	无法打开文件选择器。请重试。
+Couldn't open the folder picker. Try again.	无法打开文件夹选择器，请重试。
+Couldn't open the image. Check your connection and try again.	无法打开图片。请检查网络连接后重试。
+Couldn't open the list. Try again.	无法打开列表。请重试。
+Couldn't open the muted words. Try again.	无法打开屏蔽词，请重试。
+Couldn't open the name box. Try again.	无法打开名称输入框。请重试。
+Couldn't open the number box. Try again.	无法打开数字输入框，请重试。
+Couldn't open the pin selection. Try again from the grid.	无法打开 Pin 选择。请从网格重试。
+Couldn't open the setup guide. Try again.	无法打开设置指南。请重试。
+Couldn't open this file. Check %s for the saved file.	无法打开此文件。请在 %s 中查看已保存的文件。
+Couldn't open this file. Check Downloads for the saved file.	无法打开此文件。请在「下载」中查看已保存的文件。
+Couldn't open this pin.	无法打开此 Pin。
+Couldn't pick the system font. Try again.	无法选择系统字体。请重试。
+Couldn't prepare this pin. Open it again, then retry.	无法准备此 Pin。请重新打开它，然后重试。
+Couldn't put back the diagnostic data. Try again.	无法恢复诊断数据。请重试。
+Couldn't reach GitHub. Try again later.	无法连接 GitHub。请稍后再试。
+Couldn't remove the empty file. Delete it in your files app.	无法移除空文件，请在文件应用中删除它。
+Couldn't remove this history entry. Try again.	无法移除此历史记录条目。请重试。
+Couldn't save history for %1$d results. Check %2$s.	无法为 %1$d 个结果保存历史记录。请查看 %2$s。
+Couldn't save history for %1$d results. Check Downloads.	无法为 %1$d 个结果保存历史记录。请查看「下载」。
+Couldn't save history for one result. Check %2$s.	无法为一个结果保存历史记录。请查看 %2$s。
+Couldn't save history for one result. Check Downloads.	无法为一个结果保存历史记录。请查看「下载」。
+Couldn't save the Notifications dot color. Try again.	无法保存通知红点颜色。请重试。
+Couldn't save the Save button color. Try again.	无法保存保存按钮颜色，请重试。
+Couldn't save the muted words. Try again.	无法保存屏蔽词，请重试。
+Couldn't save the pin list. Try again.	无法保存 Pin 列表，请重试。
+Couldn't save the settings file. Try again.	无法保存设置文件。请重试。
+Couldn't save this pin.	无法保存此 Pin。
+Couldn't save this pin. Open it once, then try again.	无法保存此 Pin，请先打开一次再重试。
+Couldn't share the image. Check your connection and try again.	无法分享图片，请检查连接后重试。
+Couldn't share this file. Check %s for the saved file.	无法分享此文件。请在 %s 中查看已保存的文件。
+Couldn't share this file. Check Downloads for the saved file.	无法分享此文件。请在「下载」中查看已保存的文件。
+Couldn't show Notifications. It's in Pinterest's App info.	无法显示通知设置。它位于 Pinterest 的「应用信息」中。
+Couldn't show Open by default. It's in Pinterest's App info.	无法显示“默认打开”。它位于 Pinterest 的应用信息中。
+Couldn't show the media details. Open the pin again and retry.	无法显示媒体详情。请重新打开该 Pin 后重试。
+Couldn't start that. Try again in a moment.	无法启动。请稍后再试。
+Couldn't start the board download. Try again from its menu.	无法开始下载画板。请从其菜单重试。
+Couldn't start the download. Check Downloads and try again.	无法开始下载。请查看「下载」后重试。
+Couldn't start the report export. Try again shortly.	无法开始导出报告。请稍后重试。
+Couldn't turn HushPinterest back on. Try again.	无法重新开启 HushPinterest。请重试。
+Couldn't undo the import or restore it. Check the switches here.	无法撤销导入或恢复它。请检查这里的开关。
+Couldn't undo the import. Your imported switches are unchanged.	无法撤销导入。你导入的开关未更改。
+Couldn't update the backup file, so Keep a backup file is off.	无法更新备份文件，因此“保留备份文件”已关闭。
+Custom font	自定义字体
+Custom save sound	自定义保存声音
+Custom splash logo	自定义启动画面徽标
+Debug logging	调试日志
+Delete %1$s from %2$s to turn HushPinterest back on.	从 %2$s 中删除 %1$s 以重新开启 HushPinterest。
+Delete %1$s from %2$s, then tap Resume again.	从 %2$s 中删除 %1$s，然后再次点按“继续”。
+Delete in the long-press menu	长按菜单中的删除
+Diagnostic data cleared. Tap again to put it back.	诊断数据已清除。再次点按可恢复。
+Diagnostic data put back.	诊断数据已恢复。
+Diagnostic report copied to the clipboard.	诊断报告已复制到剪贴板。
+Disable analytics	禁用分析
+Disable update nag	禁用更新催促
+Dismisses the optional reminder to confirm your email. A reminder that's already open stays. Account checks and sign-in still work as usual.	关闭可选的邮箱确认提醒。已打开的提醒会保留。账号检查和登录仍照常工作。
+Don't autoplay pin videos	不要自动播放 Pin 视频
+Don't make a new account while you wait, and ignore anyone who offers to get your account back for money.	等待期间不要创建新账号，也不要理会任何声称付费可帮你找回账号的人。
+Download a pin, or select several pins in a grid. Saves videos and original images, or the largest size Pinterest has.	下载一个 Pin，或在网格中选择多个 Pin。保存视频和原图，或 Pinterest 提供的最大尺寸。
+Download board	下载画板
+Download failed.	下载失败。
+Download history	下载历史记录
+Download history already has each pin chosen from this board.	下载记录中已有从此画板选择的每个 Pin。
+Download on unmetered networks only	仅在非按流量计费的网络上下载
+Download pin	下载 Pin
+Download pins	下载 Pin
+Download pins you save	下载你保存的 Pin
+Download started, but history wasn't saved. Check %s.	下载已开始，但未保存历史记录。请查看 %s。
+Download started, but history wasn't saved. Check Downloads.	下载已开始，但未保存历史记录。请查看「下载」。
+Download started. Check %s.	下载已开始。请查看 %s。
+Download started. Check Downloads.	下载已开始。请查看「下载」。
+Download storage is unavailable.	下载存储不可用。
+Download unavailable	下载不可用
+Download visible pins	下载可见 Pin
+Downloading	正在下载
+Downloading a pin from its menu also saves it to your profile, unless it's saved already. Grid and board downloads aren't saved. Needs Download pins on.	从 Pin 菜单下载时，也会将其保存到你的个人主页，除非已经保存。网格和画板下载不会保存。需要开启「下载 Pin」。
+Downloading a pin no longer shows the message that it started or finished. Errors still show, and Android's own download notification stays.	下载 Pin 时不再显示开始或完成的消息。错误仍会显示，Android 自身的下载通知保持不变。
+Downloads will be saved in %s.	下载内容将保存在 %s。
+Downloads will be saved in the Download folder.	下载内容将保存在 Download 文件夹。
+Draws the arrows on pin pages and in View without their dark circle, with a soft shadow so they still show on a white picture.	绘制 Pin 页面和“查看”中的箭头时不带深色圆圈，并带柔和阴影，使其在白色图片上仍可见。
+Every pin loaded from this board is already in Download history.	从此画板加载的每个 Pin 都已在下载历史记录中。
+Every pin video you open or swipe to starts with the sound off, even if you turned it on for the last one. Tap the speaker to hear it. The change shows on the next pin you open.	你打开或滑到的每个 Pin 视频都以静音开始，即使上一个视频开启了声音。点按扬声器可听声音。下次打开 Pin 时生效。
+Every switch but Debug logging acts as if it were off, and what was set when you patched stays in. Your settings stay as they are.	除调试日志外，每个开关都如同关闭，打补丁时设置的内容仍然保留。你的设置保持不变。
+Every switch here applies to all the accounts in this Pinterest app, not only the one you have open.	此处每个开关适用于此 Pinterest 应用中的所有账号，而不仅是你打开的那个。
+Every switch with the red ! in one list, ticked while it's on. Turn them off here one at a time or all at once.	所有带红色 ! 的开关都在一个列表中，开启时勾选。可在此逐个或一次全部关闭。
+Expand board list	展开画板列表
+Expanded	已展开
+Export diagnostic report	导出诊断报告
+Export settings	导出设置
+Export settings saves HushPinterest's switches. It doesn't include your Pinterest account, pins, downloaded files or Morphe Manager's signing key. Keep the settings file and a backup of Manager's signing key somewhere you can find them.	「导出设置」会保存 HushPinterest 的开关。它不包含你的 Pinterest 账号、Pin、已下载文件或 Morphe Manager 的签名密钥。请将设置文件和 Manager 签名密钥的备份放在你能找到的地方。
+Failed	失败
+Feed	信息流
+File left alone. If it's empty, delete it in your files app.	文件未作处理。如果它是空的，请在文件应用中删除。
+File size	文件大小
+File size: %s	文件大小：%s
+File type: %s	文件类型：%s
+Filter pin menu	过滤 Pin 菜单
+Finding them	查找它们
+Firebase and Google Analytics collection is turned off	Firebase 和 Google Analytics 收集已关闭
+Fit your boards	贴合画板
+Fix push notifications	修复推送通知
+Fold related pins	折叠相关 Pin
+Font file	字体文件
+Font file saved. Restart Pinterest to see it.	字体文件已保存。重启 Pinterest 即可查看。
+Forever	永久
+Forever. A pin you've seen stays out until you forget it.	永久。你看过的 Pin 会一直隐藏，直到你忘记它。
+Forget blocked accounts	忘记已屏蔽账号
+Forget pins you've seen	忘记已看过的 Pin
+Forgot %d accounts. Tap again to bring them back.	已忘记 %d 个账号。再次点按可恢复它们。
+Forgot %d blocked accounts.	已忘记 %d 个已屏蔽账号。
+Forgot %d pins you've seen.	已忘记 %d 个你看过的 Pin。
+Forgot %d pins. Tap again to bring them back.	已忘记 %d 个 Pin。再次点按可恢复。
+Forgot one account. Tap again to bring it back.	已忘记一个账号。再次点按可恢复。
+Forgot one blocked account.	已忘记一个已屏蔽账号。
+Forgot one pin you've seen.	已忘记 1 个你看过的 Pin。
+Forgot one pin. Tap again to bring it back.	已忘记 1 个 Pin。再次点按可恢复。
+Full	全部
+Full report saved to %1$s	完整报告已保存到 %1$s
+Full screen	全屏
+Full screen button on pin pages	Pin 页面上的全屏按钮
+Full screen shows pictures only, not videos.	全屏仅显示图片，不显示视频。
+Full-size profile photos	全尺寸个人资料照片
+GPL-3.0, with the notices of the projects this is built on	GPL-3.0，附带本项目所基于项目的声明
+Getting the image took too long. Try again.	获取图片耗时过长，请重试。
+GitHub is turning away checks from this network for now. Try again later.	GitHub 暂时拒绝此网络的检查。请稍后再试。
+GitHub sent back something HushPinterest couldn't read. Try again later.	GitHub 返回了 HushPinterest 无法读取的内容。请稍后再试。
+GmsCore support	GmsCore 支持
+Go straight to one group of settings. Back returns to where you were.	直接前往某一组设置。返回可回到之前位置。
+Google ad SDK start	Google 广告 SDK 启动
+Google sign-in and push notifications go through microG-RE	Google 登录和推送通知通过 microG-RE
+Google sign-in and push notifications go through microG-RE instead of Google Play services, so microG-RE has to stay installed. Set when patching. Patch again without it to go back.	Google 登录和推送通知将通过 microG-RE 而非 Google Play 服务，因此必须保留 microG-RE。打补丁时设置。重新打补丁且不包含它即可恢复。
+Google sign-in failure message	Google 登录失败消息
+Got it	知道了
+Half	一半
+Height: %s	高度：%s
+Helps Google sign-in with XSpoofSignatures, or with microG-RE when GmsCore support is patched in too. Stock Google Play services ignores it. Set when patching. Patch again without it to remove it.	通过 XSpoofSignatures 帮助 Google 登录；若同时打入 GmsCore 支持补丁，则通过 microG-RE。原版 Google Play 服务会忽略它。打补丁时设置。重新打补丁且不包含它即可移除。
+Hidden from pin menus: %s. Tap to change.	已从 Pin 菜单隐藏：%s。点按可更改。
+Hide AI tips on pins	隐藏 Pin 上的 AI 提示
+Hide AI-labeled pins	隐藏带 AI 标签的 Pin
+Hide Assistant	隐藏 Assistant
+Hide Create button	隐藏创建按钮
+Hide Creator Hub and board suggestions	隐藏创作者中心和画板建议
+Hide Home suggestions	隐藏主页推荐
+Hide Home tabs	隐藏主页标签页
+Hide Inbox updates	隐藏收件箱动态
+Hide Made with Shuffles	隐藏“Made with Shuffles”
+Hide More ideas for on board tabs	隐藏画板标签页上的“更多创意”
+Hide Notifications button	隐藏通知按钮
+Hide Notifications dot	隐藏通知红点
+Hide Paid link pins	隐藏付费链接 Pin
+Hide Promote pin menu item	隐藏“推广 Pin”菜单项
+Hide Refine your search	隐藏“优化搜索”
+Hide Remix button	隐藏 Remix 按钮
+Hide Remix button on pins	隐藏 Pin 上的 Remix 按钮
+Hide Remixed from	隐藏“Remixed from”
+Hide Save button hint	隐藏“保存”按钮提示
+Hide Save in the long-press menu	隐藏长按菜单中的「保存」
+Hide Search button	隐藏搜索按钮
+Hide Search image in the long-press menu	隐藏长按菜单中的「搜索图片」
+Hide Search image label	隐藏「搜索图片」标签
+Hide Search image label on pins	隐藏 Pin 上的「搜索图片」标签
+Hide Search image menu item	隐藏“搜索图片”菜单项
+Hide See board on board tabs	隐藏画板标签页上的“查看画板”
+Hide See more and See less in the long-press menu	在长按菜单中隐藏“查看更多”和“查看更少”
+Hide Send in the long-press menu	隐藏长按菜单中的「发送」
+Hide Send with an app in the long-press menu	隐藏长按菜单中的「用应用发送」
+Hide Visit site button	隐藏「访问网站」按钮
+Hide Visit site button on pins	隐藏 Pin 上的「访问网站」按钮
+Hide ads	隐藏广告
+Hide advertising ID	隐藏广告 ID
+Hide back arrow on pins	隐藏 Pin 上的返回箭头
+Hide blue highlight ring	隐藏蓝色高亮环
+Hide closeup buttons	隐藏特写按钮
+Hide collage menu items	隐藏拼贴菜单项
+Hide comment button on pins	隐藏 Pin 上的评论按钮
+Hide comment previews	隐藏评论预览
+Hide comments	隐藏评论
+Hide comments is on and already hides the whole comments section, previews included. This switch keeps its setting for when Hide comments is off.	「隐藏评论」已开启，并已隐藏整个评论区，包括预览。此开关会保留其设置，以便在「隐藏评论」关闭时使用。
+Hide creator name on pins	隐藏 Pin 上的创作者名称
+Hide download toasts	隐藏下载提示
+Hide header buttons	隐藏顶部按钮
+Hide holiday animation	隐藏节日动画
+Hide lens button on pins	隐藏 Pin 上的镜头按钮
+Hide like button on pins	隐藏 Pin 上的点赞按钮
+Hide more button on pins	隐藏 Pin 上的更多按钮
+Hide navigation buttons	隐藏导航按钮
+Hide offline banner	隐藏离线横幅
+Hide pin action buttons	隐藏 Pin 操作按钮
+Hide pin author	隐藏 Pin 作者
+Hide pin menu rows	隐藏 Pin 菜单项
+Hide pin title and description	隐藏 Pin 标题和描述
+Hide pins from people you've blocked	隐藏你已屏蔽用户发布的 Pin
+Hide pins that say they're AI	隐藏自称 AI 的 Pin
+Hide pins you've already saved	隐藏已保存的 Pin
+Hide pins you've already seen	隐藏已看过的 Pin
+Hide pop-up banners	隐藏弹窗横幅
+Hide recent apps preview	隐藏最近应用预览
+Hide related pins	隐藏相关 Pin
+Hide save toasts	隐藏保存提示
+Hide saved pins in search and More to explore	在搜索和「探索更多」中隐藏已保存的 Pin
+Hide search history	隐藏搜索历史
+Hide seen pins for	已看过 Pin 的隐藏时长
+Hide seen pins in search	在搜索中隐藏已看过的 Pin
+Hide share button on pins	隐藏 Pin 上的分享按钮
+Hide shopping and product pins	隐藏购物和商品 Pin
+Hide suggested boards	隐藏推荐画板
+Hide suggested replies	隐藏建议回复
+Hide suggested searches	隐藏推荐搜索
+Hide survey prompts	隐藏问卷提示
+Hide the menu button under grid pins	隐藏网格 Pin 下方的菜单按钮
+Hide the refresh pill	隐藏刷新胶囊
+Hide tips and tooltips	隐藏提示和工具提示
+Hide titles under grid pins	隐藏网格 Pin 下方的标题
+Hide topic suggestions	隐藏主题建议
+Hide video pins	隐藏视频 Pin
+Hide visual search thumbnails	隐藏视觉搜索缩略图
+Hides Add to collage and Remix collage in pin menus you open from now on. A menu that's already open won't change.	在你今后打开的 Pin 菜单中隐藏「添加到拼贴」和「Remix 拼贴」。已打开的菜单不会更改。
+Hides Create in the bottom bar and at the top of Home. The change shows the next time they update.	隐藏底栏中的「创建」和主页顶部的「创建」。更改在下次更新时显示。
+Hides Notifications in the bottom bar, and Notifications or Inbox at the top of Home. The change shows the next time they update.	隐藏底栏中的「通知」，以及主页顶部的「通知」或「收件箱」。更改在下次更新时显示。
+Hides Play Store pop-ups asking you to update Pinterest. A pop-up that's already open stays.	隐藏 Play 商店要求更新 Pinterest 的弹窗。已打开的弹窗会保留。
+Hides Promote pin in pin menus you open from now on. A menu that's already open won't change.	在你今后打开的 Pin 菜单中隐藏「推广 Pin」。已打开的菜单不会更改。
+Hides Search image in pin menus you open from now on. A menu that's already open won't change.	在你今后打开的 Pin 菜单中隐藏「搜索图片」。已打开的菜单不会更改。
+Hides Search in the bottom bar. The change shows the next time the bar updates.	隐藏底栏中的「搜索」。更改在下次更新底栏时显示。
+Hides comments and comment previews under pins. It doesn't change who can comment. The change shows the next time the screen updates.	隐藏 Pin 下方的评论和评论预览。它不会改变谁可以评论。更改在下次刷新该界面时显示。
+Hides pins whose title or description has a word or phrase you add here. None yet.	隐藏标题或描述中含有你在此添加的词语或短语的 Pin。目前还没有。
+Hides product pins, shopping stories, other people's shop boards, Shop the look under pins and a Deal Board tab on Home. Your own boards and a pin's Visit button stay.	隐藏商品 Pin、购物故事、他人的商店画板、Pin 下方的“选购同款”和主页上的“优惠画板”标签。你自己的画板和 Pin 的“访问”按钮保留。
+Hides the "Ideas you might love" row of topic bubbles under pins the next time Pinterest shows it. Comments and related pins stay.	在 Pinterest 下次显示时，隐藏 Pin 下方「Ideas you might love」主题气泡行。评论和相关 Pin 会保留。
+Hides the Remix button on a pin you open. The change shows on the next pin you open.	隐藏打开的 Pin 上的 Remix 按钮。下次打开 Pin 时生效。
+Hides the Visit site button under a pin that links to a website. The change shows on the next pin you open.	隐藏链接到网站的 Pin 下方的「访问网站」按钮。下次打开 Pin 时生效。
+Hides the back arrow that floats over a pin you open. Your phone's back gesture or button still leaves the pin. The change shows on the next pin you open.	隐藏悬浮在打开的 Pin 上的返回箭头。手机的返回手势或返回键仍可退出 Pin。下次打开 Pin 时生效。
+Hides the comment button under a pin you open. The change shows on the next pin you open.	隐藏打开的 Pin 下方的评论按钮。下次打开 Pin 时生效。
+Hides the comments and comment photos shown under a pin. The comment box and the way into all comments stay. The change shows the next time the screen updates.	隐藏 Pin 下方显示的评论和评论照片。评论框和进入全部评论的入口会保留。更改在下次刷新该界面时显示。
+Hides the creator's name and badge under a pin you open. Their picture stays and still opens their profile. The change shows on the next pin you open.	隐藏你打开的 Pin 下方创作者的姓名和徽章。其头像会保留，且仍可打开其个人主页。更改在下次打开 Pin 时显示。
+Hides the heart under a pin you open, along with its count. The change shows on the next pin you open.	隐藏打开的 Pin 下方的爱心及其计数。下次打开 Pin 时生效。
+Hides the red dot on Notifications in the bottom bar and at the top of Home. Your notifications still come in. The change shows the next time the dot updates.	隐藏底栏和主页顶部“通知”上的红点。你的通知仍会到达。下次红点更新时生效。
+Hides the row of suggested replies next to the comment box. You can still write and post your own comment. The change shows the next time you open comments.	隐藏评论框旁的建议回复行。你仍可编写并发布自己的评论。更改在下次打开评论时显示。
+Hides the rows you pick below from pin menus you open from now on. A menu that's already open won't change.	隐藏你在下方选中的行，之后打开的 Pin 菜单中不再显示。已打开的菜单不会变化。
+Hides the share button under a pin you open. The change shows on the next pin you open.	隐藏打开的 Pin 下方的分享按钮。下次打开 Pin 时生效。
+Hides the small icon buttons at the end of the top bar. Back, text buttons and account controls stay. The change shows the next time the bar updates.	隐藏顶栏末尾的小图标按钮。返回、文本按钮和账号控件会保留。更改在下次更新该栏时显示。
+Hides the three dots under a pin you open. Their menu, Download pin included, can't be opened from that page while this is on. The change shows on the next pin you open.	隐藏打开的 Pin 下方的三点按钮。开启后，其菜单（包括「下载 Pin」）无法从该页面打开。下次打开 Pin 时生效。
+Hides the visual search button in the corner of a pin you open. Search image in the pin menu still works. The change shows on the next pin you open.	隐藏打开的 Pin 角落的视觉搜索按钮。Pin 菜单中的「搜索图片」仍可使用。下次打开 Pin 时生效。
+Hides your recent searches. It doesn't delete your account's search history. The change shows the next time the screen updates.	隐藏你的最近搜索。它不会删除你账号的搜索历史记录。更改在下次刷新该界面时显示。
+Hiding pins that mention %1$d word or phrase. Tap to change the list.	正在隐藏提及 %1$d 个词语或短语的 Pin。点按可更改列表。
+Hiding pins that mention any of %1$d words or phrases. Tap to change the list.	正在隐藏提及 %1$d 个词语或短语中任意一个的 Pin。点按可更改列表。
+History removed. Files and active downloads were kept.	历史记录已移除。文件和正在进行的下载已保留。
+Home and Search scroll under the status bar	主页和搜索在状态栏下滚动
+Home keeps the pins you were looking at when you come back to Pinterest or to the Home tab. Pull down on Home to load new pins.	当你返回 Pinterest 或主页标签页时，主页会保留你正在看的 Pin。在主页下拉可加载新 Pin。
+Home no longer shows the pill that offers new pins after you've been away. Pull down on Home when you want them.	主页不再显示你离开一段时间后提供新 Pin 的胶囊。想看新内容时，在主页下拉即可。
+HushPinterest %1$s is out. Update it in Morphe Manager.	HushPinterest %1$s 已发布。请在 Morphe Manager 中更新。
+HushPinterest %1$s on Pinterest %2$s	Pinterest %2$s 上的 HushPinterest %1$s
+HushPinterest %1$s supports Pinterest %2$s.	HushPinterest %1$s 支持 Pinterest %2$s。
+HushPinterest can't download this type of image.	HushPinterest 无法下载此类型的图片。
+HushPinterest closed with the picker open. Pick and save again.	HushPinterest 在选择器打开时已关闭，请重新选择并保存。
+HushPinterest closed, so the batch results are gone.	HushPinterest 已关闭，批量结果已丢失。
+HushPinterest is on	HushPinterest 已开启
+HushPinterest is paused	HushPinterest 已暂停
+HushPinterest language	HushPinterest 语言
+HushPinterest pauses when Pinterest restarts.	Pinterest 重启时 HushPinterest 将暂停。
+HushPinterest settings	HushPinterest 设置
+HushPinterest settings couldn't open	无法打开 HushPinterest 设置
+HushPinterest turns back on when Pinterest restarts.	Pinterest 重启时 HushPinterest 将重新开启。
+If you joined through Google or don't know your Pinterest password, choose Forgot your password on Pinterest's login page. Enter the email already linked to that account, then use the reset link sent to your email to set a Pinterest password. It's separate from your Google password. You don't need to unlink Google.	如果你是通过 Google 加入的，或不知道 Pinterest 密码，请在 Pinterest 登录页面选择「忘记密码」。输入已关联该账号的邮箱，然后使用发送到邮箱的重置链接设置 Pinterest 密码。它与你的 Google 密码相互独立。你无需取消关联 Google。
+If your account gets suspended	如果你的账号被停用
+Image	图片
+Image copied.	图片已复制。
+Image from phone	手机中的图片
+Image size shows	图片尺寸显示
+Images (%d)	图片 (%d)
+Import	导入
+Import settings	导入设置
+Import undone. Your earlier settings are back.	导入已撤销。你之前的设置已恢复。
+Importing settings	正在导入设置
+Imports into browsers and bookmark apps.	可导入浏览器和书签应用。
+In Pinterest: %1$s	在 Pinterest 中：%1$s
+In dark mode, paints Pinterest's gray buttons, such as Message and Edit profile on a profile, pure black and keeps their labels. The chips over search results and the Refine your search rows go black too, and so does your account card in settings. Light mode stays as it is. The change shows the next time Pinterest draws a button.	在深色模式下，将 Pinterest 的灰色按钮（例如个人资料页上的“发消息”和“编辑个人资料”）涂成纯黑色，并保留其标签。搜索结果上方的标签和“优化搜索”行也会变黑，设置中的账号卡片同样如此。浅色模式保持不变。下次 Pinterest 绘制按钮时生效。
+In dark mode, paints a pin's menu pure black. Light mode stays as it is. The change shows the next time you open the menu.	深色模式下将 Pin 的菜单涂为纯黑。浅色模式保持不变。下次打开菜单时生效。
+In dark mode, paints the bottom bar pure black to match the page, which also saves a little battery on OLED screens. Light mode stays as it is. The change shows the next time the bar redraws.	深色模式下将底栏涂为纯黑以与页面匹配，OLED 屏幕上也能略省电。浅色模式保持不变。底栏下次重绘时生效。
+In dark mode, paints the comments sheet and its reply bar pure black. Light mode stays as it is. The change shows the next time you open comments.	深色模式下将评论面板及其回复栏涂为纯黑。浅色模式保持不变。下次打开评论时生效。
+In dark mode, paints the gray bar that floats over a board and the filter buttons on your profile pure black, along with the empty cover on Edit board. Light mode stays as it is. The change shows the next time you open a board or your profile.	深色模式下将悬浮在画板上的灰色栏和个人主页上的筛选按钮涂为纯黑，「编辑画板」中的空封面也一并处理。浅色模式保持不变。下次打开画板或个人主页时生效。
+In dark mode, paints the messages Pinterest pops up, such as the one after you save or download a pin, pure black. Light mode stays as it is. The change shows on the next message.	深色模式下将 Pinterest 弹出的消息（例如保存或下载 Pin 后的消息）涂为纯黑。浅色模式保持不变。下次显示消息时生效。
+In dark mode, paints the other menus and sheets that slide up pure black, such as Create and a board's sort and options menus. Light mode stays as it is. The change shows the next time you open one.	深色模式下将其他上滑菜单和面板涂为纯黑，例如「创建」以及画板的排序和选项菜单。浅色模式保持不变。下次打开时生效。
+In dark mode, paints the sheet that lists your boards when you save a pin pure black. Light mode stays as it is. The change shows the next time you save a pin.	深色模式下将保存 Pin 时列出画板的面板涂为纯黑。浅色模式保持不变。下次保存 Pin 时生效。
+In dark mode, paints the strip behind the gesture bar or navigation buttons pure black once Pinterest's launch logo is gone. Black bottom bar alone leaves that strip in Pinterest's color. Light mode stays as it is.	在深色模式下，Pinterest 启动标志消失后，将手势栏或导航按钮后方的条带涂成纯黑色。仅黑色底栏会让该条带保留 Pinterest 的颜色。浅色模式保持不变。
+Install %1$s. This build can't use %2$s.	请安装 %1$s。此版本无法使用 %2$s。
+Install %s to use Google sign-in.	安装 %s 以使用 Google 登录。
+Installed patches and switches	已安装的补丁和开关
+Interface	界面
+It supports Pinterest %1$s.	它支持 Pinterest %1$s。
+JSON file	JSON 文件
+Jump to a section	跳转到分区
+Keep Home feed	保留主页信息流
+Keep a backup file	保留备份文件
+Keep the long-press menu open	保持长按菜单打开
+Keep this picture	保留这张图片
+Keeps Pinterest's picture off Android's recent apps screen, so the boards and searches you had open don't show there. Screenshots still work. The change shows the next time you leave Pinterest.	不让 Pinterest 的图片出现在 Android 最近应用屏幕上，使你打开的画板和搜索不显示在那里。截图仍可用。下次离开 Pinterest 时生效。
+Keeps a list of the pins you like and the comments you post. Open it from Your likes and comments below. The list stays on this phone.	保留你点赞的 Pin 和发表的评论列表。从下方的“你的点赞和评论”打开。列表保存在此手机上。
+Keeps a pin's lens button plain, without the little stack of cropped pictures Pinterest puts on it. The change shows on the next pin you open.	让 Pin 的镜头按钮保持简洁，不显示 Pinterest 放在上面的小叠裁剪图片。下次打开 Pin 时生效。
+Keeps every detail, for other tools.	保留全部细节，供其他工具使用。
+Keeps the lens button on a pin you open but leaves off its glow and the Search image label Pinterest adds to it on your first pins each day. Tapping the lens still searches. The change shows on the next pin you open.	保留打开的 Pin 上的镜头按钮，但去除其光晕，以及 Pinterest 每天在你最初打开的几个 Pin 上为它添加的「搜索图片」标签。点按镜头仍可搜索。下次打开 Pin 时生效。
+Knows %d blocked accounts.	知道 %d 个已屏蔽账号。
+Knows no blocked accounts yet.	尚不知道任何已屏蔽账号。
+Knows one blocked account.	知道一个已屏蔽账号。
+Leaves only the search bar on the Search page, with nothing under it. Searching works as usual. The change shows the next time the page updates.	搜索页仅保留搜索栏，下方为空。搜索照常使用。下次页面更新时生效。
+Leaves out the box marked AI tip that Pinterest's AI writes on some pins you open. Only some accounts get it. The change shows on the next pin you open.	去除 Pinterest AI 在你打开的某些 Pin 上编写的标有 AI 提示的框。仅部分账号有此功能。下次打开 Pin 时生效。
+Leaves the Updates section out of your Inbox, and Pinterest doesn't load it. Your messages stay. The change shows the next time you open the Inbox.	从收件箱中去除「动态」部分，Pinterest 也不会加载它。你的消息保持不变。下次打开收件箱时生效。
+Leaves the grid of more pins out from under a pin you open, so it doesn't load. The change shows on the next pin you open.	不在你打开的 Pin 下方显示更多 Pin 网格，因此不会加载它。更改在下次打开 Pin 时显示。
+Let the screen sleep	允许屏幕休眠
+Lets a patched Pinterest sign up for push notifications, which it can't do on its own. A change applies the next time Pinterest starts.	让已修补的 Pinterest 能注册推送通知，这是它自身无法做到的。更改在下次启动 Pinterest 时生效。
+Lets the page show through behind the gesture bar or navigation buttons at the bottom of the screen. Pinterest already does this for some accounts. Its bottom bar moves up to stay clear of the gesture bar. A change applies the next time Pinterest starts.	让页面透过屏幕底部的手势栏或导航按钮显示。Pinterest 已为部分账号提供此功能。其底栏会上移以避开手势栏。更改在下次启动 Pinterest 时生效。
+Lets the page show through behind the status bar at the top of the screen, where the clock sits. An open pin scrolls up under it. The clock and icons stay readable on light and dark pages. A change applies the next time Pinterest starts.	让页面透过屏幕顶部的状态栏（时钟所在处）显示。打开的 Pin 会在其下向上滚动。时钟和图标在浅色和深色页面上都保持可读。更改在下次启动 Pinterest 时生效。
+Lets the page show through behind the status bar at the top of the screen, where the clock sits. Open pins, Home and Search scroll up under it. The clock and icons stay readable on light and dark pages. A change applies the next time Pinterest starts.	让页面透过屏幕顶部的状态栏（时钟所在处）显示。打开的 Pin、主页和搜索会在其下向上滚动。时钟和图标在浅色和深色页面上都保持可读。更改在下次启动 Pinterest 时生效。
+Lets the page show through behind the status bar at the top of the screen, where the clock sits. The clock and icons stay readable on light and dark pages. A change applies the next time Pinterest starts.	让页面透过屏幕顶部的状态栏（时钟所在处）显示。时钟和图标在浅色和深色页面上都保持可读。更改在下次启动 Pinterest 时生效。
+Licenses	许可证
+Lifting your finger off a grid pin's long-press menu without choosing leaves it open, so you can tap a button. Tap outside it or press Back to close it.	在网格 Pin 的长按菜单上松开手指而不做选择时，菜单会保持打开，以便你点按按钮。点按菜单外部或按返回键可关闭它。
+Light shade	浅色遮罩
+Like and comment history	点赞和评论历史
+Liked	已点赞
+Liked earlier	之前点赞
+Likes	点赞
+Link type: %s	链接类型：%s
+Links	链接
+List of buttons	按钮列表
+Lists your boards in the Save to sheet in the order your profile shows them, a custom order included, instead of A to Z. The change shows the next time you save a pin.	在“保存到”面板中，按个人资料页显示的顺序列出你的画板（包括自定义顺序），而不是按 A 到 Z。下次保存 Pin 时生效。
+Load pins ahead	预加载 Pin
+Loading the rest of this board. %1$d pins loaded so far.	正在加载此画板的其余内容。目前已加载 %1$d 个 Pin。
+Loading the rest of this board. One pin loaded so far.	正在加载此画板的其余内容。目前已加载 1 个 Pin。
+Loads the whole board, then downloads up to 5,000 pins, skipping those in Download history. Needs Download pins on.	加载整个画板，然后下载最多 5,000 个 Pin，跳过下载历史记录中已有的。需要开启「下载 Pin」。
+Long-press copy	长按复制
+Long-press delete	长按删除
+Long-press download	长按下载
+Long-press menu	长按菜单
+Long-press the picture at the top of a board tab on Home to keep it, use a pin or a photo, or go black.	长按主页画板标签页顶部的图片，可保留它、使用 Pin 或照片，或设为黑色。
+Long-press view	长按查看
+Look	外观
+Media and storage	媒体和存储
+Media details	媒体详情
+Media link	媒体链接
+Media link copied.	媒体链接已复制。
+Media volume	媒体音量
+Messages tab	消息标签页
+Meta ad SDK	Meta 广告 SDK
+Middle	居中
+Missing	缺失
+Muted	已屏蔽
+Muted words	屏蔽词
+New downloads avoid roaming data. They wait for Wi-Fi or your home mobile network. Queued downloads keep their original rule.	新下载会避开漫游流量，等待 Wi-Fi 或你的本地移动网络。已排队的下载保留其原有规则。
+New downloads wait for an unmetered network, usually home Wi-Fi. Metered Wi-Fi and most hotspots don't qualify. Queued downloads keep their original rule.	新下载会等待非按流量计费的网络，通常是家庭 Wi-Fi。按流量计费的 Wi-Fi 和大多数热点不符合条件。已排队的下载保留其原有规则。
+Next pin	下一个 Pin
+Next pin arrow	下一个 Pin 箭头
+No HushPinterest downloads in this history.	此历史记录中没有 HushPinterest 下载。
+No HushPinterest release is out yet.	尚无 HushPinterest 版本发布。
+No app can open %1$s.	没有应用能打开 %1$s。
+No comments in the list.	列表中没有评论。
+No downloads while roaming	漫游时不下载
+No font picked yet. Use the system font or pick a .ttf or .otf file.	尚未选择字体。使用系统字体，或选择 .ttf 或 .otf 文件。
+No image	无图片
+No label	无标签
+No likes in the list.	列表中没有点赞。
+No limit, up to about 2 billion pins. Each takes %1$d bytes on the phone, so a million take about %2$s.	无限制，最多约 20 亿个 Pin。每个在手机上占用 %1$d 字节，因此一百万个约占用 %2$s。
+No matching settings	没有匹配的设置
+No muted words. Every pin shows again.	没有屏蔽词，所有 Pin 将重新显示。
+No pins loaded from this board. Open it again and try once more.	未从此画板加载任何 Pin。请重新打开它再试一次。
+No pins remembered yet.	尚未记住任何 Pin。
+No screenshot share menu	不显示截图分享菜单
+No shade	无遮罩
+No tap sound when saving	保存时无点按音
+No visible pins. Open a pin menu in the grid and try again.	没有可见的 Pin。请在网格中打开一个 Pin 菜单后重试。
+None of Pinterest's web addresses are selected for this app, so their links open elsewhere. Tap to select them in Android's settings.	未为此应用选择 Pinterest 的任何网址，因此其链接会在其他应用打开。点按在 Android 设置中选择。
+Not a hex color, so nothing changed. Try one like #3366FF.	不是十六进制颜色，未做任何更改。请尝试 #3366FF 这样的颜色。
+Not enough storage.	存储空间不足。
+Nothing here yet. Pins you like and comments you post show up here.	这里还没有内容。你点赞的 Pin 和发表的评论会显示在这里。
+Nothing here yet. Turn on Like and comment history to start a list.	这里还没有内容。开启“点赞和评论历史”开始记录。
+Nothing was queued. The selection stopped or wasn't available.	没有任何内容加入队列。选择已停止或不可用。
+Notification volume	通知音量
+Notifications	通知
+Notifications are off for this app in Android's settings, so none can show. Tap to turn them on there.	此应用的通知已在 Android 设置中关闭，因此无法显示任何通知。点按可在那里开启。
+Notifications dot color	通知红点颜色
+Off	关
+On	开
+On a pin you opened, and in View, volume down goes to the next pin and volume up to the one before. While it's on, the volume buttons don't change the volume there, videos included. Everywhere else they work as always.	在打开的 Pin 和“查看”中，音量减前往下一个 Pin，音量加前往上一个。开启时，音量键在那里不调节音量，包括视频。其它位置照常工作。
+On the Search page, pressing Search in the bottom bar again puts the cursor in the search bar and opens the keyboard.	在搜索页再次点按底栏的「搜索」，会将光标放入搜索栏并打开键盘。
+Once a day, when Pinterest starts, checks GitHub for a newer HushPinterest and tells you at the top of these settings. Nothing is downloaded.	每天一次，在 Pinterest 启动时检查 GitHub 上是否有更新的 HushPinterest，并在这些设置顶部通知你。不会下载任何内容。
+One entry. Tap it to open its pin.	一条记录。点按可打开其 Pin。
+Only some of Pinterest's web addresses are selected for this app, and links to the rest open elsewhere. Tap to select them in Android's settings.	仅为此应用选择了 Pinterest 的部分网址，其余链接会在其他应用打开。点按在 Android 设置中选择。
+Only the 32 most recent HushPinterest requests are listed. Manage active downloads in Downloads.	仅列出最近 32 个 HushPinterest 请求。请在「下载」中管理正在进行的下载。
+Only the 32 most recent downloads and selection results are listed. Saved files are kept.	仅列出最近 32 个下载和选择结果。已保存的文件会保留。
+Only the first %d pins loaded for this board are included, the most one download takes.	仅包含为此画板加载的前 %d 个 Pin，这是单次下载的最大数量。
+Only the save-for-later hint Pinterest shows on the Save button is turned down. Every other tip keeps showing. A hint that's already open stays.	仅减少 Pinterest 在“保存”按钮上显示的稍后保存提示。其它提示照常显示。已打开的提示会保留。
+Open Downloads	打开「下载」
+Open Pinterest's help page	打开 Pinterest 的帮助页面
+Open Pinterest's settings from the gear on your Saved tab. HushPinterest doesn't change any of these.	从「已保存」标签页上的齿轮打开 Pinterest 的设置。HushPinterest 不会更改其中任何一项。
+Open a pin's menu and pick Use as tab cover.	打开 Pin 的菜单，选择“用作标签页封面”。
+Open boards on All saves	在“全部保存”打开画板
+Open file	打开文件
+Open link settings	打开链接设置
+Open links in your browser	在浏览器中打开链接
+Open pin	打开 Pin
+Open pin link	打开 Pin 链接
+Open the installation steps on GitHub.	在 GitHub 上打开安装步骤。
+Open the pin again to get a fresh download link.	请重新打开该 Pin 以获取新的下载链接。
+Opening board	打开的画板
+Opening supported links is off for this app in Android's settings. Tap to turn it on.	Android 设置中已关闭此应用打开支持链接的功能。点按开启。
+Opening tab	启动标签页
+Opens Android's Set as options for this saved image.	打开 Android 针对此已保存图片的「设为」选项。
+Opens a GitHub report with your versions and settings filled in. Add what happened.	打开已填入你的版本和设置的 GitHub 报告，请补充发生了什么。
+Opens a pin's Visit link and profile websites in your browser.	在浏览器中打开 Pin 的“访问”链接和个人主页网站。
+Opens the saved file in an app that can show it.	在可显示该文件的应用中打开已保存的文件。
+Opens the sheet that lists your boards all the way up when you save a pin, so more boards show without dragging it. The change shows the next time you save a pin.	保存 Pin 时将列出画板的面板完全展开，无需拖动即可显示更多画板。下次保存 Pin 时生效。
+Optional help with sign-in, supported links, patch choices and backups.	关于登录、支持的链接、补丁选择和备份的可选帮助。
+Original %s	原图 %s
+Original order	原始顺序
+Original-quality images	原画质图片
+Painting the Notifications dot %1$s. Tap to change it.	正在将通知红点涂成 %1$s。点按可更改。
+Painting the Save button %1$s. Tap to change it. The change shows on the next pin you open.	保存按钮现为 %1$s。点按可更改。下次打开 Pin 时生效。
+Paints Pinterest's other red buttons, such as Follow and Done, the color you picked for the Save button. Pick that color first. The change shows the next time Pinterest draws a button.	将 Pinterest 的其它红色按钮（例如“关注”和“完成”）涂成你为“保存”按钮选择的颜色。请先选择该颜色。下次 Pinterest 绘制按钮时生效。
+Paints the dot on Notifications in a color you pick. It's Pinterest's red for now.	将“通知”上的红点涂成你选择的颜色。目前为 Pinterest 的红色。
+Paints the red Save button on a pin you open in a color you pick. It's Pinterest's red for now.	将打开的 Pin 上的红色保存按钮涂为你选择的颜色。目前为 Pinterest 红。
+Pause	暂停
+Pause HushPinterest	暂停 HushPinterest
+Pause, backup and diagnostics	暂停、备份与诊断
+Paused	已暂停
+Paused by Android.	已被 Android 暂停。
+Pick a board save sound	选取画板保存声音
+Pick a download folder	选择下载文件夹
+Pick a file once, and HushPinterest saves your settings to it again a few seconds after you change one. It holds what Export settings saves, so you can import it after a reinstall. If the file can't be written, this turns itself off and tells you.	选取一个文件后，HushPinterest 会在你更改设置几秒后再次将设置保存到该文件。它保存的内容与导出设置相同，因此重装后可导入。如果文件无法写入，此功能会自动关闭并通知你。
+Pick a folder in Pictures, DCIM, Download or Documents.	请选择 Pictures、DCIM、Download 或 Documents 中的文件夹。
+Pick a font file	选择字体文件
+Pick a save sound	选取保存声音
+Pick a sound file for Custom save sound to play when you save a pin.	选取一个声音文件，供“自定义保存声音”在保存 Pin 时播放。
+Pick another folder	选择其他文件夹
+Pick another sound	选取其他声音
+Pick pin menu rows	选择 Pin 菜单行
+Pick the patches in Morphe Manager when you patch the app. The switches here only control patches that are in your build. Changing a switch doesn't add or remove a patch. Pause keeps your saved choices, but anything set while patching stays in the app.	修补应用时在 Morphe Manager 中选择补丁。这里的开关仅控制你构建中包含的补丁。更改开关不会添加或移除补丁。暂停会保留你保存的选择，但修补时设置的任何内容仍留在应用中。
+Pick the rows to take out of a pin's menu.	选择要从 Pin 菜单中移除的行。
+Picked: %s. Hide pin menu rows is off, so they still show.	已选：%s。“隐藏 Pin 菜单行”已关闭，因此仍会显示。
+Picture: %1$s, %2$s, then %3$s	图片：%1$s、%2$s，然后 %3$s
+Pin %s	Pin %s
+Pin actions	Pin 操作
+Pin from this board	此画板中的 Pin
+Pin image	Pin 图片
+Pin list saved, but the app holding it blocked the check.	Pin 列表已保存，但保存它的应用阻止了检查。
+Pinch to zoom only	仅双指缩放
+Pinching a pin's picture opens it full screen, where you can zoom in and drag it around, instead of loading pins that look like it. The change shows the next time you pinch a pin.	双指捏合 Pin 图片会全屏打开它，可放大并拖动查看，而不是加载相似 Pin。下次捏合 Pin 时生效。
+Pins from people you've blocked stay in place, blurred, with the reason on top. Tap one to see it until you restart Pinterest. Video pins still go.	你拉黑的人的 Pin 将保留原位并模糊显示，顶部显示原因。点按可查看，直到重启 Pinterest。视频 Pin 仍会被移除。
+Pins loaded ahead	预加载的 Pin
+Pins scroll under the status bar	Pin 在状态栏下滚动
+Pins the two switches above would take out stay in place, blurred, with the reason on top. Tap one to see it until you restart Pinterest. Video pins still go.	上面两个开关本会移除的 Pin 将保留原位并模糊显示，顶部显示原因。点按可查看，直到重启 Pinterest。视频 Pin 仍会被移除。
+Pins your muted words would take out stay in place, blurred, with the reason on top. Tap one to see it until you restart Pinterest. Video pins still go.	你的屏蔽词本会移除的 Pin 将保留原位并模糊显示，顶部显示原因。点按可查看，直到重启 Pinterest。视频 Pin 仍会被移除。
+Pinterest can no longer use Google's ad ID permission or Android's ad services. This was set when you patched. Patch again without it to bring them back.	Pinterest 将无法再使用 Google 的广告 ID 权限或 Android 的广告服务。这是打补丁时设置的。重新打补丁且不包含它即可恢复。
+Pinterest can see this.	Pinterest 能看到此项。
+Pinterest can show you fewer AI pins among the ones it picks for you. It works alongside the switches above, and neither one catches every AI pin. Tap to open it.	Pinterest 可以在为你挑选的 Pin 中减少 AI Pin。它与上方开关配合使用，但两者都无法捕获所有 AI Pin。点按打开。
+Pinterest couldn't open that page.	Pinterest 无法打开该页面。
+Pinterest crashed or froze within a minute of starting three times in a row, so HushPinterest paused itself.	Pinterest 连续三次在启动后一分钟内崩溃或卡死，因此 HushPinterest 已自行暂停。
+Pinterest data export help	Pinterest 数据导出帮助
+Pinterest didn't offer a downloadable video file for this pin.	Pinterest 未为此 Pin 提供可下载的视频文件。
+Pinterest didn't send a usable image.	Pinterest 未发送可用的图片。
+Pinterest didn't supply supported media for this pin.	Pinterest 未为此 Pin 提供受支持的媒体。
+Pinterest doesn't allow changed versions of its app. So far we haven't seen any reports of Pinterest accounts being banned for using these patches. Switches with a red ! change what the app tells Pinterest, so Pinterest can see when they're on. Leave those off if you'd rather keep that private.	Pinterest 不允许修改版应用。目前我们尚未看到因使用这些补丁而被封禁 Pinterest 账号的报告。带红色 ! 的开关会改变应用告诉 Pinterest 的内容，因此 Pinterest 能看到它们何时开启。如果你希望保持隐私，请关闭这些开关。
+Pinterest hasn't supplied an image to download.	Pinterest 未提供可下载的图片。
+Pinterest keeps the screen on while a video is on it, playing or not, so an open pin can keep the phone awake. With this on, the screen turns off after your phone's usual timeout, videos included. The change shows on the next pin you open.	屏幕上有视频时，无论是否播放，Pinterest 都会保持屏幕常亮，因此打开的 Pin 可能让手机一直唤醒。开启此项后，屏幕会在手机的常规超时后关闭，视频也一样。下次打开 Pin 时生效。
+Pinterest only streams this video. There's no file to download.	Pinterest 仅串流播放此视频，没有可下载的文件。
+Pinterest password help	Pinterest 密码帮助
+Pinterest's access to the ad ID and Android's ad services is removed	已移除 Pinterest 对广告 ID 和 Android 广告服务的访问
+Pinterest's ad personalization and data choices for your account. Disable analytics doesn't change them.	Pinterest 针对你账号的广告个性化和数据选择。「禁用分析」不会更改它们。
+Pinterest's choice	Pinterest 的选择
+Pinterest's choice of a light or dark look, or the one your phone uses.	Pinterest 选择的浅色或深色外观，或你的手机所用的外观。
+Pinterest's data export is separate from Export settings. Pinterest's help page explains how to request your personal data from the account you're already using.	Pinterest 的数据导出与「导出设置」相互独立。Pinterest 的帮助页面说明了如何从你正在使用的账号请求个人数据。
+Pinterest's label	Pinterest 的标签
+Pinterest's list for this board ended at %1$d of its %2$d pins. If the board has sections, open each one first to include its pins.	Pinterest 为此画板提供的列表在 %2$d 个 Pin 中的 %1$d 个处结束。如果画板有分区，请先打开每个分区以包含其中的 Pin。
+Pinterest's original signature is added to the app	已将 Pinterest 的原始签名添加到应用
+Pinterest's own AI setting	Pinterest 自身的 AI 设置
+Pinterest's own height	Pinterest 默认高度
+Pinterest's own settings	Pinterest 自身的设置
+Pinterest's red	Pinterest 红
+Pinterest's shade	Pinterest 的遮罩
+Pinterest's web addresses are selected for this app in Android's settings, so their links open here.	Android 设置中已为此应用选择 Pinterest 的网址，因此其链接会在此打开。
+Plain arrows	简洁箭头
+Plain pin links	纯净 Pin 链接
+Plays the sound you pick below when you save a pin, instead of Pinterest's. With no sound picked, Pinterest's plays.	保存 Pin 时播放你下方选取的声音，而非 Pinterest 的声音。未选取声音时播放 Pinterest 的声音。
+Plays videos at the largest size Pinterest has instead of capping them. Pinterest already does this for some accounts. It uses more data. The change shows on the next video you open.	以 Pinterest 提供的最大尺寸播放视频，而不是限制尺寸。Pinterest 已为部分账号提供此功能。会使用更多流量。下次打开视频时生效。
+Plays when you save a pin into a board you choose, instead of the sound above. With none picked, the sound above plays there.	保存 Pin 到你选择的画板时播放，代替上方声音。未选取时，在那里播放上方声音。
+Previous pin	上一个 Pin
+Previous pin arrow	上一个 Pin 箭头
+Privacy	隐私
+Privacy and data	隐私与数据
+Put each word or phrase on its own line or after a comma. Up to %1$d, each up to %2$d characters. Capitals don't matter, and only whole words count.	每个词语或短语各占一行，或用逗号分隔。最多 %1$d 个，每个最多 %2$d 个字符。不区分大小写，且仅匹配完整词语。
+Put the arrows back	将箭头放回原位
+Puts an arrow under a pin you open. Related pins stay folded and don't load until you tap it, and tapping again folds them. Your last choice is kept. Hide related pins wins when both are on. The change shows on the next pin you open.	在打开的 Pin 下方添加箭头。相关 Pin 保持折叠且不加载，直到点按箭头；再次点按可折叠。会保留你上次的选择。两者都开启时，“隐藏相关 Pin”优先。下次打开 Pin 时生效。
+Puts each board's pins in a folder with the board's name, inside your download folder. Needs Download board on.	将每个画板的 Pin 放入下载文件夹内以画板命名的文件夹中。需要开启「下载画板」。
+Queue pins	将 Pin 加入下载队列
+Queue selected	将所选加入队列
+Queued	已排队
+Queued means Android's download manager took the download, not that the file finished. Download history shows how each one ended.	「已加入队列」表示 Android 下载管理器已接收下载，并不表示文件已完成。下载记录会显示每个下载的结果。
+Queued: %d\nSkipped: %d\nUnsupported: %d\nFailed: %d	已排队：%d\n已跳过：%d\n不支持：%d\n失败：%d
+Quiet email reminders	静默邮件提醒
+Read HushPinterest releases on GitHub. Nothing is downloaded here.	在 GitHub 上阅读 HushPinterest 的版本发布。此处不会下载任何内容。
+Reading the settings file	正在读取设置文件
+Recent searches autocomplete	最近搜索自动补全
+Recent searches heading on the search page	搜索页的最近搜索标题
+Recent searches under the search bar	搜索栏下方的最近搜索
+Record patch activity and show errors for a bug report. Leave off during normal use.	记录补丁活动并显示错误，以便提交错误报告。日常使用请保持关闭。
+Refine your recommendations	优化推荐
+Refresh	刷新
+Release notes	版本说明
+Remembers %d pins you've seen. Tap to forget them, so they can show again.	已记住 %d 个你看过的 Pin。点按可忘记它们，使其能再次显示。
+Remembers one pin you've seen. Tap to forget it, so it can show again.	已记住 1 个你看过的 Pin。点按可忘记它，使其能再次显示。
+Remove ad tracking permissions	移除广告跟踪权限
+Remove from history	从历史记录中移除
+Removes pins tagged Paid link, whose links pay their creator, from your home feed, search, related pins and other people's boards. Your own pins stay.	从主页信息流、搜索、相关 Pin 和他人的画板中移除标有“付费链接”、链接会给创作者带来收益的 Pin。你自己的 Pin 保留。
+Removes pins that Pinterest labels as made or changed with AI from your home feed, search, related pins and other people's boards. AI images without the label still show.	从主页信息流、搜索、相关 Pin 和他人的画板中移除 Pinterest 标记为 AI 生成或 AI 修改的 Pin。没有该标签的 AI 图片仍会显示。
+Removes pins that play a video from your home feed, search, related pins and other people's boards. Photos and GIFs stay.	从主页信息流、搜索、相关 Pin 和他人的画板中移除播放视频的 Pin。照片和 GIF 保留。
+Removes pins without the label whose title or description calls them AI art, or that come from an AI image site. It goes by their words, so some still show.	移除没有标签、但标题或描述称其为 AI 艺术，或来自 AI 图片网站的 Pin。它依据文字判断，因此有些仍会显示。
+Removes promoted pins from your home feed, search, related pins and boards, and hides panels that only hold ads.	从主页信息流、搜索、相关 Pin 和画板中移除推广 Pin，并隐藏仅包含广告的面板。
+Removes the creator's whole row, picture and name included, from under a pin you open. The change shows on the next pin you open.	移除打开的 Pin 下方创作者的整行内容，包括头像和名称。下次打开 Pin 时生效。
+Removes the title and description under a pin you open. The likes and comments bar stays, and so do the posted date and image size when they're on. The change shows on the next pin you open.	移除打开的 Pin 下方的标题和描述。点赞和评论栏会保留，发布日期和图片尺寸（开启时）也会保留。下次打开 Pin 时生效。
+Removes this history entry. Files and active downloads are kept.	移除此历史记录条目。文件和正在进行的下载会保留。
+Removes tracking tags from copied and shared links. Short pin.it links stay unchanged unless Plain pin links is on.	从复制和分享的链接中移除跟踪标记。短 pin.it 链接保持不变，除非“纯净 Pin 链接”已开启。
+Removes tracking tags from copied and shared links. Short pin.it links stay unchanged.	从复制和分享的链接中移除跟踪标记。短 pin.it 链接保持不变。
+Replaces short and country-site pin links with pinterest.com links that don't identify who shared them. Unknown copied short links change only if a background check finds the pin. Sharing doesn't wait for that check.	将短链接和各国站点 Pin 链接替换为不暴露分享者身份的 pinterest.com 链接。未知复制短链接仅在后台检查找到该 Pin 时才更改。分享不会等待该检查。
+Replied	已回复
+Report a problem	报告问题
+Reset to defaults	重置为默认设置
+Restart Pinterest	重启 Pinterest
+Restart Pinterest to apply %1$d changes	重启 Pinterest 以应用 %1$d 项更改
+Restart Pinterest to apply this change	重启 Pinterest 以应用此更改
+Restore your settings from before the last import. Changing one of them or restarting Pinterest ends Undo.	恢复上次导入前的设置。更改其中任一项或重启 Pinterest 都会结束撤销。
+Resume	继续
+Resume HushPinterest and turn on Download pins to retry.	请恢复 HushPinterest 并开启「下载 Pin」后重试。
+Resume HushPinterest and turn on Download pins to use this.	请恢复 HushPinterest 并开启「下载 Pin」后使用此功能。
+Resume HushPinterest, turn on Download pins and Download board.	恢复 HushPinterest，并开启「下载 Pin」和「下载画板」。
+Retry	重试
+Retry download	重试下载
+Reverse image search	以图搜图
+Round menu	圆形菜单
+Same as Pinterest	与 Pinterest 相同
+Save	保存
+Save and download	保存并下载
+Save button color	保存按钮颜色
+Save button size and color	保存按钮大小和颜色
+Save color on other red buttons	在其它红色按钮上使用保存颜色
+Save full report	保存完整报告
+Save in Pinterest's folder	保存到 Pinterest 的文件夹
+Save list	保存列表
+Save list as	列表另存为
+Save media	保存媒体
+Save pins you download	保存你下载的 Pin
+Save results	保存结果
+Save right away	立即保存
+Save sound follows	保存声音跟随
+Save sound volume	保存声音音量
+Save the full report in %1$s.	将完整报告保存到 %1$s。
+Save your switches and list choices to a file, with your muted words and colors. They cover all the accounts in this Pinterest app. Pause, Debug logging and the release check aren't included, and neither is anything picked from this phone, like a sound or the download folder.	将你的开关和列表选择保存到文件，包括屏蔽词和颜色。它们适用于此 Pinterest 应用中的所有账号。不包括暂停、调试日志和新版本检查，也不包括从此手机选取的内容，如声音或下载文件夹。
+Saved	已保存
+Saved a list of %d pins.	已保存包含 %d 个 Pin 的列表。
+Saved a list of one pin.	已保存包含 1 个 Pin 的列表。
+Saved in %s.	已保存到 %s。
+Saved. Restart Pinterest to apply this change.	已保存。请重启 Pinterest 以应用此更改。
+Saves downloads in a folder you pick inside Pictures, DCIM, Download or Documents.	将下载内容保存在你从 Pictures、DCIM、Download 或 Documents 中选择的文件夹内。
+Saves to Pictures/100PINT/Pins with Pinterest's own images, instead of the Download folder.	保存到 Pictures/100PINT/Pins，与 Pinterest 自身的图片放在一起，而不是「下载」文件夹。
+Saving a pin also downloads it, from any screen. Needs Download pins on.	保存 Pin 时也会下载它，在任何界面均如此。需要开启「下载 Pin」。
+Saving a pin into a board plays %s. Tap to pick another sound or use the sound above again.	保存 Pin 到画板时播放 %s。点按选取其他声音或恢复使用上方声音。
+Saving a pin into a board plays the sound you picked. Tap to pick another sound or use the sound above again.	保存 Pin 到画板时播放你选取的声音。点按选取其他声音或恢复使用上方声音。
+Saving a pin no longer shows the "Saved to" message or a suggestion to follow its creator. The pin is still saved.	保存 Pin 时不再显示「已保存到」消息或关注其创作者的建议。Pin 仍会保存。
+Saving a pin plays %s. Tap to pick another sound or use Pinterest's again.	保存 Pin 时播放 %s。点按选取其他声音或恢复使用 Pinterest 的声音。
+Saving a pin plays the sound you picked. Tap to pick another sound or use Pinterest's again.	保存 Pin 时播放你选取的声音。点按选取其他声音或恢复使用 Pinterest 的声音。
+Saving a pin will play %s.	保存 Pin 时将播放 %s。
+Saving a pin will play Pinterest's sound again.	保存 Pin 时将再次播放 Pinterest 的声音。
+Saving a pin will play the sound you picked.	保存 Pin 时将播放你选取的声音。
+Saving downloads in %s. Tap to pick another folder or go back to the Download folder.	下载内容保存在 %s。点按可选择其他文件夹，或恢复为 Download 文件夹。
+Saving into a board will play %s.	保存到画板时将播放 %s。
+Saving into a board will play the sound you picked.	保存到画板时将播放你选取的声音。
+Saving the settings file	正在保存设置文件
+Says it's AI	自称 AI
+Search	搜索
+Search bar at the top	搜索栏置于顶部
+Search results leave out pins you've already seen, and pins you scroll past in search count as seen too.	搜索结果会排除你已看过的 Pin，在搜索中滑过的 Pin 也算已看过。
+Search settings	搜索设置
+Second Search tap opens the keyboard	再次点按搜索打开键盘
+See more like this? bubble	「查看更多类似内容？」气泡
+See the pins you liked and commented on, newest first. The list keeps the newest 500.	查看你点赞和评论过的 Pin，最新在前。列表保留最新 500 条。
+Seen pins to remember	要记住的已看过 Pin 数量
+Select visible pins (up to %d)	选择可见的 Pin（最多 %d 个）
+Selected: %1$d (unsupported: %2$d)	已选：%1$d（不支持：%2$d）
+Selecting links by hand	手动选择链接
+Sends the saved file to another app.	将已保存的文件发送到其他应用。
+Set as	设为
+Set as wallpaper	设为壁纸
+Settings	设置
+Settings couldn't open	无法打开设置
+Settings didn't fully refresh. Reopen them and try again.	设置未完全刷新。请重新打开并重试。
+Settings exported, but the app holding it blocked the check.	设置已导出，但持有该文件的应用阻止了检查。
+Settings exported.	设置已导出。
+Settings file saved but reads back wrong. Save it as a new file.	设置文件已保存，但读回内容不正确。请另存为新文件。
+Settings imported.	设置已导入。
+Settings imported. %1$d switch changed.	设置已导入。已更改 %1$d 个开关。
+Settings imported. %1$d switches changed.	设置已导入。已更改 %1$d 个开关。
+Settings restored.	设置已恢复。
+Setup and backup guide	设置与备份指南
+Share file	分享文件
+Share image	分享图片
+Share pin	分享 Pin
+Sharing a pin link opens Android's own share menu.	分享 Pin 链接时打开 Android 自带的分享菜单。
+Shop the look under pins	Pin 下方的「选购同款造型」
+Show AI content	显示 AI 内容
+Show all settings as a list	将所有设置显示为列表
+Show categories as a grid	将类别显示为网格
+Show categories as rows	将类别显示为行
+Show description	显示描述
+Show image size	显示图片尺寸
+Show pin	显示 Pin
+Show posted date	显示发布日期
+Show related pins	显示相关 Pin
+Show settings by category	按类别显示设置
+Show the AI label right away	立即显示 AI 标签
+Shows Pinterest's text in the font you pick below, the system font or a font file. Icons keep their own font. Restart Pinterest to see the change.	使用你在下方选择的字体（系统字体或字体文件）显示 Pinterest 文本。图标保留各自的字体。重启 Pinterest 即可查看更改。
+Shows a picture's size and file type under it when you open a pin, beside the posted date when that's on. Pick what it shows in the next row. It reads the largest copy Pinterest sends the app, which can be smaller than the original upload, unless you pick the original a download saves. Videos show nothing. The change shows on the next pin you open.	打开 Pin 时，在图片下方显示其尺寸和文件类型；开启发布日期时显示在其旁。在下一行选择显示内容。它读取 Pinterest 发送给应用的最大副本，可能小于原始上传文件，除非你选择下载保存的原图。视频不显示。下次打开 Pin 时生效。
+Shows an empty ad ID with tracking limited, as if you deleted it in Android. Also stops Google's Block Store from keeping Pinterest's browser ID across reinstalls.	显示空广告 ID 并限制跟踪，如同你在 Android 中删除了它。还会阻止 Google 的 Block Store 在重装后保留 Pinterest 的浏览器 ID。
+Shows the day a pin was posted under its title. It shows on the next pin you open.	在 Pin 标题下显示其发布日期。下次打开 Pin 时显示。
+Shows the logo picked when patching on the screen you see while Pinterest starts, instead of Pinterest's. Android 13 and newer. It shows from the next start.	在 Pinterest 启动时显示的画面上显示修补时选定的徽标，替代 Pinterest 的徽标。适用于 Android 13 及更新版本。从下次启动起显示。
+Shows the logo you picked when patching on the screen you see while Pinterest starts. It's part of this build, so it can show with this off too. To get Pinterest's logo back, patch again without picking one.	在 Pinterest 启动时显示的画面上显示你修补时选定的徽标。它已包含在此构建中，因此关闭此开关也可能显示。要恢复 Pinterest 的徽标，请重新修补且不选徽标。
+Shows the original image instead of the large size in pin closeups and collages, when Pinterest has one. Uses more data. Pins already loaded change the next time they load.	在 Pin 特写和拼贴中，如 Pinterest 有原图，则显示原图而非大尺寸图片。会使用更多流量。已加载的 Pin 将在下次加载时更改。
+Shrinks the red Save button on a pin you open to four fifths of its size, keeping its spot at the end of the row. The change shows on the next pin you open.	将打开的 Pin 上的红色保存按钮缩小为原来的五分之四，位置保持在该行末端。下次打开 Pin 时生效。
+Shuffle	打乱
+Shuffle boards	打乱画板
+Shuffle in board menus	画板菜单中的打乱
+Shuffled the pins loaded so far.	已打乱目前已加载的 Pin。
+Sign in to your existing account	登录你的现有账号
+Size: %s. Downloads look for the original first.	大小：%s。下载时会先查找原图。
+Size: the original image	大小：原图
+Skipped	已跳过
+Skipped because they're already in Download history: %d	因已在下载历史记录中而跳过：%d 个
+Skips the seasonal animation Pinterest plays when it opens, so the app goes straight to Home. Pinterest's own logo stays. The change shows the next time Pinterest starts.	跳过 Pinterest 打开时播放的季节动画，直接进入主页。Pinterest 自身的徽标保留。更改在下次启动 Pinterest 时生效。
+Smaller Save button on pins	缩小 Pin 上的保存按钮
+Social permissions	社交权限
+Some accounts have the search bar at the bottom of the screen, where the keyboard can cover it. This puts it back at the top and brings back the usual bottom bar. Restart Pinterest to see the change.	部分账号的搜索栏位于屏幕底部，可能被键盘遮挡。此选项将其恢复到顶部，并恢复常规底栏。重启 Pinterest 后查看更改。
+Source code and issues	源代码和问题反馈
+Spoof signature for Google sign-in	伪造签名以支持 Google 登录
+Start pin videos muted	Pin 视频静音开始
+Starts a new download. Android manages it.	开始新的下载。由 Android 管理。
+Stays in while paused	暂停时仍然保留
+Still copying the last image.	仍在复制上一张图片。
+Still getting the last image ready.	仍在准备上一张图片。
+Stop loading	停止加载
+Stop selection	停止选择
+Stopping keeps downloads already started. Unstarted selections end when Pinterest closes.	停止会保留已开始的下载。未开始的选择将在 Pinterest 关闭时结束。
+Stops Pinterest from suggesting you share a screenshot. Screenshots still work. Restart Pinterest to see the change.	阻止 Pinterest 建议你分享截图。截图仍可正常使用。重启 Pinterest 后查看更改。
+Stops the thick blue ring Pinterest draws over buttons such as Save to point out a feature.	不再显示 Pinterest 为突出某功能而在“保存”等按钮上绘制的粗蓝色环。
+Stops usage reports and analytics tasks. Restart after turning off or pausing. Google's analytics stays off until you patch again without Disable analytics.	停止使用情况报告和分析任务。关闭或暂停后请重启。Google 分析将保持关闭，直到你重新打补丁且不包含“禁用分析”。
+Strip link tracking	去除链接跟踪
+Support HushPinterest	支持 HushPinterest
+Supported links	支持的链接
+Swipe between pins	在 Pin 之间滑动
+Swipe down to close pins	下滑关闭 Pin
+Swipe sideways on a pin you opened to go to the next pin or the one before. Pinterest takes that away from new accounts, ones back after a long break and some others. The arrows, the full screen button and the volume buttons need it, so they turn it on too. The change shows on the next pin you open.	在打开的 Pin 上横滑，前往下一个或上一个 Pin。Pinterest 会对新账号、久未使用后回归的账号和部分其它账号取消此功能。箭头、全屏按钮和音量键需要它，因此也会将其开启。下次打开 Pin 时生效。
+Switches Pinterest can see	Pinterest 能看到的开关
+System font	系统字体
+System font picked. Restart Pinterest to see it.	已选择系统字体。重启 Pinterest 即可查看。
+System share sheet	系统分享面板
+Takes More ideas for and any other small text off that picture, so only the board name is left. The change shows the next time the tab opens.	移除该图片上的“更多创意”和其它小字，只保留画板名称。下次打开该标签页时生效。
+Takes Pinterest's AI Assistant out of search, boards and pins. Search works as usual. The change shows the next time the screen updates.	从搜索、画板和 Pin 中移除 Pinterest 的 AI Assistant。搜索照常使用。下次界面更新时生效。
+Takes Pinterest's Save button out of a grid pin's long-press menu. Saving from the pin itself still works.	从网格 Pin 的长按菜单中移除 Pinterest 的「保存」按钮。从 Pin 本身保存仍可使用。
+Takes Pinterest's Search image button out of a grid pin's long-press menu. The lens on a pin you open still searches.	从网格 Pin 的长按菜单中移除 Pinterest 的「搜索图片」按钮。打开 Pin 上的镜头仍可搜索。
+Takes Pinterest's Send button out of a grid pin's long-press menu. Sharing from the pin itself still works.	从网格 Pin 的长按菜单中移除 Pinterest 的「发送」按钮。从 Pin 本身分享仍可使用。
+Takes pins saved or made by accounts you've blocked out of your home feed, search and related pins. Open Blocked accounts in Pinterest's settings once so it knows who they are.	从主页信息流、搜索和相关 Pin 中移除你已屏蔽账号保存或创建的 Pin。先在 Pinterest 设置中打开“已屏蔽账号”，以便它知道这些账号。
+Takes pins you've saved out of search results and the More to explore pins under a pin you open. Your boards still show them.	从搜索结果和打开的 Pin 下方的「探索更多」中移除你已保存的 Pin。画板中仍会显示。
+Takes pins you've saved out of your home feed. Your boards still show them.	从主页信息流中移除你已保存的 Pin。画板中仍会显示。
+Takes pins you've scrolled past or opened on Home out of your home feed from then on. Boards still show them. The change shows the next time Home loads.	从此将你在主页滑过或打开过的 Pin 从主页信息流中移除。画板中仍会显示。下次主页加载时生效。
+Takes the "More ideas for your board" and "Inspired by your interests" rows off Home, and the "See more like this?" bubble off pins. The change shows the next time Home loads.	从主页移除「为你的画板提供更多想法」和「受你的兴趣启发」行，并移除 Pin 上的「查看更多类似内容？」气泡。下次主页加载时生效。
+Takes the "Refine your search" lists of suggested searches out of search results, and the pins close up where they were. The change shows the next time results load.	从搜索结果中移除“优化搜索”的推荐搜索列表，Pin 会在原位置收拢。下次加载结果时生效。
+Takes the Creator Hub button and the "Keep track of what inspires you" board suggestions off your profile. Creator Hub is still in Pinterest's settings. The change shows the next time your profile loads.	从你的个人主页移除 Creator Hub 按钮和「Keep track of what inspires you」画板建议。Creator Hub 仍在 Pinterest 的设置中。更改在下次加载个人主页时显示。
+Takes the Made with Shuffles label off the picture of a pin made in Pinterest's Shuffles app. The change shows on the next pin you open.	移除在 Pinterest 的 Shuffles 应用中制作的 Pin 图片上的 Made with Shuffles 标签。下次打开 Pin 时生效。
+Takes the Remixed from line, with the name of the pin it came from, off a remixed pin you open. The change shows on the next pin you open.	移除打开的混创 Pin 上的 Remixed from 行，包括其来源 Pin 的名称。下次打开 Pin 时生效。
+Takes the See board button off the picture at the top of a board tab on Home. The change shows the next time the tab opens.	移除主页画板标签页顶部图片上的“查看画板”按钮。下次打开该标签页时生效。
+Takes the button that sends a pin straight to WhatsApp or the app you last shared with out of a grid pin's long-press menu. Send still lists every app.	从网格 Pin 的长按菜单中移除直接将 Pin 发送到 WhatsApp 或你上次分享所用应用的按钮。「发送」仍会列出所有应用。
+Takes the heart and the crossed-out eye out of a grid pin's long-press menu.	从网格 Pin 的长按菜单中移除爱心和划掉的眼睛。
+Takes the row of tabs, All and your board names, off the top of Home. The change shows the next time Home updates.	移除主页顶部的标签行（「全部」和你的画板名称）。下次主页更新时生效。
+Takes the three dots off the pins in Home, search, boards and related pins. Long-press a pin to open its menu. The change shows the next time a list loads.	移除主页、搜索、画板和相关 Pin 中 Pin 上的三个点。长按 Pin 可打开其菜单。下次加载列表时生效。
+Takes the title off the pins in Home, search, boards and related pins, with no space left behind. The change shows the next time a list loads.	移除主页、搜索、画板和相关 Pin 中 Pin 的标题，不留空位。下次加载列表时生效。
+Tap someone's profile photo on their profile to see it full size. Pinterest already does this for some accounts. The change shows on the next profile you open.	点按某人个人资料页上的头像，可全尺寸查看。Pinterest 已为部分账号提供此功能。下次打开个人资料时生效。
+Tap to apply changes	点按可应用更改
+Tap to forget the accounts it knows, so their pins can show again.	点按可忘记它知道的账号，使其 Pin 再次显示。
+Tap to show	点按显示
+Tap to turn it back on.	点按重新开启。
+That app can't keep a backup file. Pick a place on this phone.	该应用无法保留备份文件。请选择此手机上的位置。
+That app can't share the sound. Pick one saved on the phone.	该应用无法分享该声音。请选择保存在手机上的声音。
+That file couldn't be read as a picture.	无法将该文件读取为图片。
+That file is damaged or partly downloaded. Nothing was changed.	该文件已损坏或未下载完整。未做任何更改。
+That file is from a newer HushPinterest. Nothing was changed.	该文件来自更新版本的 HushPinterest。未做任何更改。
+That file is too large for a settings file. Nothing was changed.	该文件过大，不像是设置文件。未做任何更改。
+That file is too large to be a font. Nothing was changed.	该文件太大，无法用作字体。未作任何更改。
+That file isn't readable text. Nothing was changed.	该文件不是可读文本。未做任何更改。
+That file lists a setting twice. Nothing was changed.	该文件中某项设置重复出现。未做任何更改。
+That image is too big to copy.	该图片太大，无法复制。
+That image is too big to open.	该图片太大，无法打开。
+That image is too big to share.	该图片太大，无法分享。
+That isn't a HushPinterest settings file. Nothing was changed.	这不是 HushPinterest 设置文件。未做任何更改。
+That isn't a font file Android can use. Nothing was changed.	这不是 Android 可用的字体文件。未作任何更改。
+The Notifications dot goes back to Pinterest's red.	通知红点恢复为 Pinterest 的红色。
+The Notifications dot turns %1$s.	通知红点变为 %1$s。
+The Save button goes back to Pinterest's red on your next pin.	下一个 Pin 的保存按钮将恢复为 Pinterest 红。
+The Save button turns %1$s on the next pin you open.	下次打开 Pin 时，保存按钮将变为 %1$s。
+The app with the last pin list hasn't answered. Try later.	保存上一个 Pin 列表的应用尚未响应，请稍后重试。
+The app with the last settings file hasn't answered. Try later.	持有上次设置文件的应用尚未响应。请稍后再试。
+The arrows are already at the sides.	箭头已在两侧。
+The arrows are back at the sides.	箭头已回到两侧。
+The bar at the top that says you're offline, then back online, no longer shows. The change shows the next time your connection drops.	顶部提示已离线、随后恢复在线的横幅不再显示。下次连接中断时生效。
+The colored searches under the search bar on search results no longer show. The filter button stays. The change shows the next time you search.	搜索结果中搜索栏下方的彩色搜索词不再显示。筛选按钮会保留。下次搜索时生效。
+The diagnostic report couldn't be saved yet. Try again soon.	诊断报告尚无法保存。请稍后重试。
+The diagnostic report couldn't be saved. Try again.	无法保存诊断报告。请重试。
+The download server couldn't complete the request.	下载服务器无法完成请求。
+The file already exists.	文件已存在。
+The file's app is too slow. Check the file before you use it.	该文件的应用响应太慢。使用前请检查该文件。
+The file's app is too slow. Nothing was changed.	该文件的应用响应太慢。未做任何更改。
+The files go to %s.	文件将保存到 %s。
+The image wasn't copied, since the clipboard may have changed.	图片未复制，因为剪贴板可能已更改。
+The newest HushPinterest release is %1$s.	HushPinterest 最新版本为 %1$s。
+The one pin Pinterest lists for this board is included.	Pinterest 为此画板列出的那 1 个 Pin 已包含在内。
+The original a download saves	下载保存的原图
+The pins are back in the board's order.	Pin 已恢复为画板的顺序。
+The saved list reads back wrong. Save it again as a new file.	已保存的列表读回有误，请重新保存为新文件。
+The setting couldn't finish updating. Its saved value is shown.	该设置未能完成更新。显示的是已保存的值。
+The switches Pinterest can see are off.	Pinterest 能看到的开关已关闭。
+The system font is picked. Tap to pick a font file instead.	已选择系统字体。点按可改选字体文件。
+The whole board didn't load, so only the pins loaded so far are included.	整个画板未加载完成，因此仅包含目前已加载的 Pin。
+There's no diagnostic data to clear.	没有可清除的诊断数据。
+There's no diagnostic data to put back.	没有可恢复的诊断数据。
+There's no import to undo.	没有可撤销的导入。
+These details come from the link and file information Pinterest gave the app. HushPinterest hasn't opened the file to check them.	这些详情来自 Pinterest 提供给应用的链接和文件信息。HushPinterest 未打开文件进行核查。
+These details were checked from the first part of the file. HushPinterest didn't download the whole file.	这些详情是根据文件的前部检查得出的。HushPinterest 未下载整个文件。
+This board has no pins to shuffle yet.	此画板尚无可打乱的 Pin。
+This board is still loading. Try again in a moment.	此画板仍在加载。请稍后再试。
+This build doesn't include the parts that handle %1$s.	此版本不包含处理 %1$s 的部分。
+This build handles %1$s. It's missing the parts for %2$s.	此版本可处理 %1$s，但缺少处理 %2$s 的部分。
+This build sends Google sign-in to microG-RE. Add your Google account in microG-RE first. If your phone limits background apps, let microG-RE start on its own.	此版本会将 Google 登录转交 microG-RE。请先在 microG-RE 中添加你的 Google 账号。如果手机限制后台应用，请允许 microG-RE 自启动。
+This build uses %1$s, but this phone only has %2$s, so Google sign-in and push notifications don't work. Install %1$s, or patch again and pick %2$s in GmsCore support's options.	此版本使用 %1$s，但此手机只有 %2$s，因此 Google 登录和推送通知无法工作。请安装 %1$s，或重新打补丁并在 GmsCore 支持选项中选择 %2$s。
+This copy has its own package name, so it installs beside Pinterest	此副本有自己的包名，因此可与 Pinterest 并存安装
+This copy runs as %1$s, so it installs beside Pinterest with its own sign-in. Set when patching.	此副本以 %1$s 运行，因此可与 Pinterest 并存安装并使用独立登录。打补丁时设置。
+This download isn't a finished image anymore. Check %s.	此下载已不再是已完成的图片。请查看 %s。
+This download isn't a finished image anymore. Check Downloads.	此下载已不再是已完成的图片。请查看「下载」。
+This download isn't a saved file anymore. Check %s.	此下载已不再是已保存的文件。请查看 %s。
+This download isn't a saved file anymore. Check Downloads.	此下载已不再是已保存的文件。请查看「下载」。
+This list has only the pins chosen from those on screen when it was saved.	此列表仅包含保存时从屏幕上所选的 Pin。
+This list has the pins of the kind chosen that had loaded for the board when it was saved, up to %d. Pins that hadn't, such as those in a section that wasn't opened, aren't in it.	此列表包含保存时该画板已加载的所选类型 Pin，最多 %d 个。尚未加载的 Pin（例如未打开分区中的 Pin）不在其中。
+This media link isn't a public Pinterest link.	此媒体链接不是公开的 Pinterest 链接。
+This page is already at its defaults.	此页面已是默认设置。
+This page is back to its defaults.	此页面已恢复默认设置。
+This phone has no file picker, so a file can't be chosen.	此手机没有文件选择器，无法选择文件。
+This phone has no folder picker, so a folder can't be chosen.	此手机没有文件夹选择器，无法选择文件夹。
+This picture	这张图片
+This video	这个视频
+Three quarters	四分之三
+Toolbar icons	工具栏图标
+Top center	顶部居中
+Top left	左上角
+Transparent gesture bar	透明手势栏
+Transparent status bar	透明状态栏
+Try a different word or clear the search.	换个词试试，或清除搜索。
+Try again, or go back to Pinterest.	请重试，或返回 Pinterest。
+Try to log in. Pinterest shows a notice that says why it turned your account off.	尝试登录。Pinterest 会显示通知，说明它关闭你账号的原因。
+Turn on microG-RE to use Google sign-in.	开启 microG-RE 以使用 Google 登录。
+Turn them all off	全部关闭
+Turned off, Pinterest shows less AI content in your feed. Hide AI-labeled pins only takes out pins that carry Pinterest's AI label.	关闭后，Pinterest 会在信息流中减少 AI 内容。「隐藏带 AI 标签的 Pin」只会移除带有 Pinterest AI 标签的 Pin。
+Turned off, videos don't start on their own on Wi-Fi. Pinterest may still load some of a video ahead of time.	关闭后，视频不会在 Wi-Fi 下自动播放。Pinterest 仍可能会预加载视频的一部分。
+Turned off, videos don't start on their own on cellular data. Pinterest may still load some of a video ahead of time.	关闭后，视频不会在移动数据下自动播放。Pinterest 仍可能会预加载视频的一部分。
+Turns down Pinterest's "Got a minute?" survey invite before it pops up, the way Maybe later does, so that survey doesn't come back. Advertiser-sponsored polls don't pop up either. An invite that's already open stays.	在 Pinterest 的「Got a minute?」调查邀请弹出前将其拒绝，效果如同点按「稍后再说」，因此该调查不会再出现。广告主赞助的投票也不会弹出。已打开的邀请会保留。
+Turns down Pinterest's how-to tips, like the hint on the Save button, the first-time tours it shows again and the "Invite collaborators" pop-up after you save. A tip that's already open stays.	减少 Pinterest 的操作提示，例如“保存”按钮上的提示、它重复显示的首次使用导览，以及保存后的“邀请协作者”弹窗。已打开的提示会保留。
+Turns off every HushPinterest switch except Debug logging the next time Pinterest starts. What you chose when you patched stays, and your choices are saved.	下次启动 Pinterest 时，关闭除调试日志外的所有 HushPinterest 开关。打补丁时选择的内容仍然保留，你的选择会被保存。
+Turns off the soft tap you hear when you tap Save on a pin or pick a board to save it to. A sound you picked above still plays. The change shows on the next pins and boards that load.	关闭点按 Pin 的「保存」或选择要保存到的画板时听到的轻微点按音。上面选定的声音仍会播放。更改将在下次加载的 Pin 和画板上生效。
+Type a hex color, like #3366FF, or three digits, like #36F. A light color gets dark text so a count on the dot stays readable.	输入十六进制颜色，例如 #3366FF，或三位数字，例如 #36F。浅色会配深色文字，使红点上的计数保持可读。
+Type a hex color, like #3366FF, or three digits, like #36F. A light color gets dark text so the button stays readable.	输入十六进制颜色，如 #3366FF，或三位数字，如 #36F。浅色将配深色文字，以保持按钮易读。
+Type a number	输入数字
+Type a number from %1$s to %2$s.	输入 %1$s 到 %2$s 之间的数字。
+Type the board's name the way its tab at the top of Home shows it. Leave it empty for All.	按主页顶部标签页显示的样子输入画板名称。留空表示全部。
+Unavailable	不可用
+Undo	撤销
+Undo ended because a saved setting changed.	由于已保存的设置发生变化，撤销已结束。
+Undo import	撤销导入
+Undoing import	正在撤销导入
+Unknown	未知
+Unlimited	无限制
+Unsupported	不支持
+Unsupported image	不支持的图片
+Unsupported video	不支持的视频
+Unsupported: %d	不支持：%d
+Until you resume, every switch but Debug logging acts as if it were off. Changes made when you patched stay in.	在你恢复之前，除调试日志外，每个开关都如同关闭。打补丁时的更改仍然保留。
+Up to %1$s pins, about %2$s on the phone. Past that, the oldest you've seen go first.	最多 %1$s 个 Pin，在手机上约占用 %2$s。超过后，最早看过的会先被移除。
+Update instructions	更新说明
+Updates	更新
+Use Download again	再次使用下载
+Use Pinterest's sound again	恢复使用 Pinterest 的声音
+Use as tab cover	用作标签页封面
+Use the email on your Pinterest account and a Pinterest password. Google sign-in doesn't work with stock Google Play services, because this patched app is signed with a different key. Pinterest no longer offers Facebook login. The Fix push notifications patch, on by default, lets this app sign up for push notifications.	使用你 Pinterest 账号的邮箱和 Pinterest 密码。由于此已修补应用使用不同的密钥签名，Google 登录无法与原版 Google Play 服务配合使用。Pinterest 已不再提供 Facebook 登录。默认开启的「修复推送通知」补丁可让此应用注册推送通知。
+Use the sound above again	恢复使用上方声音
+Version	版本
+Version %1$s for Pinterest %2$s	版本 %1$s，适用于 Pinterest %2$s
+Video	视频
+Videos (%d)	视频 (%d)
+View in the long-press menu	长按菜单中的查看
+Volume buttons change pins	音量键切换 Pin
+Waiting for Wi-Fi that isn't metered. A hotspot doesn't count.	正在等待非按流量计费的 Wi-Fi。热点不算。
+Waiting for a network connection this download can use.	正在等待可用于此下载的网络连接。
+What to do and how to appeal	该怎么做以及如何申诉
+When you save a pin, hides the board Pinterest suggests under your own boards. Your own boards stay. The change shows the next time you save a pin.	保存 Pin 时，隐藏 Pinterest 在你的画板下方推荐的画板。你的画板保持不变。下次保存 Pin 时生效。
+When you save from a pin you opened, Pinterest waits a moment after you tap a board before it saves. With this on, it saves and closes the sheet at once. A save that fails still tells you.	从打开的 Pin 保存时，Pinterest 会在你点按画板后稍等片刻再保存。开启后，它会立即保存并关闭面板。保存失败时仍会提示你。
+When you're back in, turn off the switches marked with a red ! if you'd rather not risk it again.	恢复登录后，如果不想再次冒险，请关闭标有红色 ! 的开关。
+When you've scrolled down Home, Back leaves Pinterest instead of jumping to the top and loading new pins first.	在主页向下滚动后，返回会直接离开 Pinterest，而不会先跳到顶部并加载新 Pin。
+Where Pinterest puts it	Pinterest 的默认位置
+Which push, email and in-app notices Pinterest sends you.	Pinterest 向你发送的推送、邮件和应用内通知。
+Why you're seeing this pin	为什么会看到这个 Pin
+Width and height	宽度和高度
+Width, height and file size	宽度、高度和文件大小
+Width: %s	宽度：%s
+With nothing left in it, the menu keeps Pinterest's buttons.	当菜单中没有剩余内容时，菜单会保留 Pinterest 的按钮。
+You have the newest HushPinterest release.	你已拥有最新版 HushPinterest。
+You moved an arrow. Tap to put both back at the sides of the pin.	你移动了箭头。点按可将两个箭头放回 Pin 两侧。
+You paused HushPinterest.	你已暂停 HushPinterest。
+Your Notifications dot color will change.	你的通知红点颜色将更改。
+Your Save button color will change.	你的保存按钮颜色将更改。
+Your choice is saved, but this build doesn't include the patch for it.	你的选择已保存，但此构建不包含对应的补丁。
+Your choices are saved. Tap Resume, then restart Pinterest.	你的选择已保存。点按“继续”，然后重启 Pinterest。
+Your color	你的颜色
+Your colors will change.	你的颜色将更改。
+Your download settings block this network. Try again on Wi-Fi.	你的下载设置阻止了此网络，请在 Wi-Fi 下重试。
+Your likes and comments	你的点赞和评论
+Your muted words and Save button color will change.	你的屏蔽词和保存按钮颜色将更改。
+Your muted words and colors will change.	你的屏蔽词和颜色将更改。
+Your muted words will change.	你的屏蔽词将更改。
+Your settings already match that file, so nothing will change.	你的设置已与该文件一致，不会有任何更改。
+Your settings will change.	你的设置将更改。
+Your switches are working.	你的开关正在生效。
+ad buttons on pin closeups	Pin 特写上的广告按钮
+ad-only views	仅广告的视图
+blurred AI pins	已模糊的 AI Pin
+blurred muted and blocked pins	已模糊的屏蔽和拉黑 Pin
+board menus	画板菜单
+cake, wedding dress, example.com	蛋糕, 婚纱, example.com
+collage images	拼贴图片
+comments and replies	评论和回复
+floating ad bars on pin closeups	Pin 特写上的浮动广告栏
+full-screen ads when opening a pin	打开 Pin 时的全屏广告
+hiding Pinterest's long-press buttons	隐藏 Pinterest 的长按按钮
+hiding See more and See less in the long-press menu	在长按菜单中隐藏“查看更多”和“查看更少”
+idea pin pages	Idea Pin 页面
+likes	点赞
+likes from before	之前的点赞
+loaded board pins	已加载的画板 Pin
+microG-RE didn't answer. Open it, then try again.	microG-RE 未响应，请打开它后重试。
+none	无
+pin closeups	Pin 特写
+promoted pins in bookmarked lists	已收藏列表中的推广 Pin
+promoted pins in feed pages	信息流页面中的推广 Pin
+promoted pins in lists	列表中的推广 Pin
+promoted pins in paged results	分页结果中的推广 Pin
+promoted pins in visual search	视觉搜索中的推广 Pin
+refused originals	被拒绝的原图
+saved pins in More to explore	「探索更多」中已保存的 Pin
+saved pins in search	搜索中已保存的 Pin
+sponsor credits on boards	画板上的赞助商署名
+text ads	文本广告
+the Deal Board tab on Home	主页上的 Deal Board 标签页
+the long-press menu choice	长按菜单选择

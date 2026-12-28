@@ -71,10 +71,9 @@ internal fun titleModuleUpdate(): Method =
 @Suppress("unused")
 val showPostedDatePatch = patch(
     name = PATCH,
-    description = "Shows the day a pin was posted under its title when you open it. Pinterest sends that date " +
-        "with every pin but never shows it. Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "当你打开 Pin 时，在其标题下方显示该 Pin 发布的日期。Pinterest 随每个 Pin 发送该日期，但从不显示它。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

@@ -108,10 +108,9 @@ private fun padsRow(body: List<Instruction>, at: Int): Boolean {
 @Suppress("unused")
 val hideCreatorNamePatch = patch(
     name = PATCH,
-    description = "Hides the creator's name and badge under a pin you open and keeps their picture, which still opens " +
-        "their profile. Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "隐藏你打开的 Pin 下方创作者的名称和徽章，并保留其头像，点按头像仍可打开其个人主页。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

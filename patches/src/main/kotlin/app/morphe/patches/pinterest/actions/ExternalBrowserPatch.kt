@@ -73,11 +73,9 @@ internal val browserQueriesPatch = patch {
 @Suppress("unused")
 val externalBrowserPatch = patch(
     name = PATCH,
-    description = "Opens a pin's Visit link and profile websites in your web browser. Pinterest links and sign-in " +
-        "work as before. Good if you prefer your own browser. Starts off. Turn it on in HushPinterest " +
-        "settings > Links.",
+    description = "在你的网页浏览器中打开 Pin 的「访问」链接和个人主页网站。Pinterest 链接和登录照常工作。如果你更喜欢自己的浏览器，这很有用。默认关闭。在 HushPinterest 设置 > 链接 中开启。",
 ) {
-    category("Links")
+    category("链接")
     dependsOn(settingsPatch, pinterestExtensionPatch, browserQueriesPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

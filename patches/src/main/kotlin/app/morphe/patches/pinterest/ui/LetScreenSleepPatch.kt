@@ -51,11 +51,9 @@ internal data class ScreenHold(val method: Method, val index: Int, val call: Str
 @Suppress("unused")
 val letScreenSleepPatch = patch(
     name = PATCH,
-    description = "Lets the screen turn off after your phone's usual timeout while a pin is open. Pinterest keeps " +
-        "it on while a video is on the screen, playing or not. Starts off. Turn it on in HushPinterest settings > " +
-        "Interface.",
+    description = "当 Pin 打开时，让屏幕在手机的常规超时后熄灭。只要视频在屏幕上，无论是否播放，Pinterest 都会让屏幕保持亮起。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

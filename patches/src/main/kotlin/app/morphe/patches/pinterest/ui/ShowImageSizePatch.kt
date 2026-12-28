@@ -21,14 +21,9 @@ internal const val IMAGE_SIZE_HOOK = "$EXTENSION_PACKAGE/ui/PostedDate;->showSiz
 @Suppress("unused")
 val showImageSizePatch = patch(
     name = "Show image size",
-    description = "Shows a picture's width and height, its file size or both under it when you open a pin, with its " +
-        "file type, beside the posted date when that's on. Those are for the largest copy Pinterest sends the app, marked Original when " +
-        "that's the original upload. Pick the original a download saves instead and it reads the start of that file, " +
-        "the original when Pinterest's media host has it. A file size takes one HEAD request to Pinterest's media " +
-        "host per pin, and the original a few HEAD requests and one partial download. Videos show nothing. Starts " +
-        "off. Turn it on in HushPinterest settings > Interface.",
+    description = "当你打开 Pin 时，在图片下方显示其宽度和高度、文件大小或两者，并附带文件类型；当发布日期开启时，显示在其旁边。这些数据针对 Pinterest 发送给应用的最大副本，当该副本为原始上传时标有「原图」。改为选择下载所保存的原图，它会读取该文件的开头，即 Pinterest 媒体主机上存有的原图。文件大小需要对 Pinterest 的媒体主机为每个 Pin 发出一次 HEAD 请求，原图则需要几次 HEAD 请求和一次部分下载。视频不显示任何内容。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

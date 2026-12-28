@@ -333,7 +333,7 @@ class CustomSplashLogoPatchTest {
     @Test
     fun `the patch offers a picture option and starts off`() {
         val option = customSplashLogoPatch.options[LOGO_OPTION]
-        assertEquals("Logo", option.title)
+        assertEquals("标志", option.title)
         assertFalse(option.required)
         assertNull(option.default)
         assertTrue("in the default selection, with its switch off", customSplashLogoPatch.default)

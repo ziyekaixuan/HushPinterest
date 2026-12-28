@@ -74,7 +74,7 @@ class DefaultSelectionPolicyTest {
             val name = patch.get("name").asString
             val description = patch.get("description").asString
             if (name in keptOptIn) {
-                assertTrue("$name should say it isn't selected by default", description.contains("isn't selected by default"))
+                assertTrue("$name should say it isn't selected by default", description.contains("默认不选中"))
                 continue
             }
             for (phrase in stale) assertFalse("$name still says \"$phrase\"", description.contains(phrase))

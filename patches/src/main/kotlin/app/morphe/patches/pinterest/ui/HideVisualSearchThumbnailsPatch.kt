@@ -89,10 +89,9 @@ internal fun visualSearchCropReads(): List<CropRead> {
 @Suppress("unused")
 val hideVisualSearchThumbnailsPatch = patch(
     name = PATCH,
-    description = "Keeps a pin's lens button plain, without the little stack of cropped pictures Pinterest puts on it. " +
-        "Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "让 Pin 的镜头按钮保持简洁，不带 Pinterest 放在其上的那一小叠裁剪图片。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

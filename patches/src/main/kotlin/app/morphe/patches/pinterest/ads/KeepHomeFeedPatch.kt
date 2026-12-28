@@ -70,12 +70,9 @@ internal const val HOME_AWAY_MS = 300_000L
 @Suppress("unused")
 val keepHomeFeedPatch = patch(
     name = PATCH,
-    description = "Keeps your Home feed where you left it when you come back to Pinterest or to the Home tab, " +
-        "instead of loading new pins on its own. Pull down to refresh whenever you want new pins. A second switch " +
-        "lets Back leave Pinterest from a scrolled-down Home without jumping to the top first, and a third hides " +
-        "the pill that offers new pins after you've been away. All start off. Turn them on in HushPinterest settings > Feed.",
+    description = "当你返回 Pinterest 或主页标签页时，让你的主页信息流停留在你离开的位置，而不是自行加载新 Pin。随时下拉刷新以获取新 Pin。第二个开关让你在已向下滚动的主页上按返回即可离开 Pinterest，而不会先跳到顶部；第三个开关隐藏你在离开一段时间后出现的提供新 Pin 的胶囊按钮。全部默认关闭。在 HushPinterest 设置 > 信息流 中开启。",
 ) {
-    category("Feed")
+    category("信息流")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

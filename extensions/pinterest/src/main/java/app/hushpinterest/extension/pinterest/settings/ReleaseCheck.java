@@ -80,7 +80,7 @@ import app.hushpinterest.extension.shared.settings.preference.LogBufferManager;
  */
 public final class ReleaseCheck {
     /** The one address the check asks. ExtensionHostsTest holds the README's Privacy section to it. */
-    static final String LATEST_RELEASE = "https://api.github.com/repos/SysAdminDoc/HushPinterest/releases/latest";
+    static final String LATEST_RELEASE = "https://api.github.com/repos/ziyekaixuan/HushPinterest/releases/latest";
     static final String HOST = "api.github.com";
 
     /** How long a try, whatever it found, keeps the next start from asking again. */

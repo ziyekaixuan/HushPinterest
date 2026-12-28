@@ -278,14 +278,9 @@ private fun historyMutable(method: Method): MutableMethod =
 @Suppress("unused")
 val likeCommentHistoryPatch = patch(
     name = PATCH,
-    description = "Keeps a list on your phone of the pins you like and the comments and replies you post. Find it " +
-        "under Your likes and comments in HushPinterest settings > Privacy, where you can show only likes or only " +
-        "comments. Tapping a like opens its pin, and tapping a comment or reply opens the pin with its comments. " +
-        "Go back from that pin and the list opens again where you left it. " +
-        "Unliking a pin takes it off the list. A pin you liked before joins it the next time you open that pin. " +
-        "Starts off. Turn it on in HushPinterest settings > Privacy.",
+    description = "在你的手机上保留一份你点赞的 Pin 以及你发表的评论和回复的列表。在 HushPinterest 设置 > 隐私 中的「你的点赞与评论」下找到它，在那里你可以只显示点赞或只显示评论。点按一条点赞会打开其 Pin，点按一条评论或回复会打开该 Pin 及其评论。从该 Pin 返回时，列表会重新打开到你离开的位置。取消点赞会将该 Pin 从列表中移除。你之前点赞过的 Pin 会在你下次打开它时加入列表。默认关闭。在 HushPinterest 设置 > 隐私 中开启。",
 ) {
-    category("Privacy")
+    category("隐私")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

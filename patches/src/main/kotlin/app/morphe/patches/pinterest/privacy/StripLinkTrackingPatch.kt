@@ -34,13 +34,10 @@ internal val OUTGOING_LINK_CALLS = mapOf(
 @Suppress("unused")
 val stripLinkTrackingPatch = patch(
     name = PATCH,
-    description = "Removes tracking tags from links you copy or share from Pinterest. The link still goes to the " +
-        "same place. Its Plain pin links switch also turns short pin.it links into the pin's own pinterest.com " +
-        "link, so they don't show who shared them. Strip link tracking is on by default and Plain pin links " +
-        "starts off. Both are in HushPinterest settings > Privacy.",
+    description = "移除你从 Pinterest 复制或分享的链接中的追踪标签。链接仍指向同一位置。它的「纯净 Pin 链接」开关还会将短 pin.it 链接转换为该 Pin 自身的 pinterest.com 链接，这样它们不会显示是谁分享的。「移除链接追踪」默认开启，「纯净 Pin 链接」默认关闭。两者均在 HushPinterest 设置 > 隐私 中。",
     default = true,
 ) {
-    category("Privacy")
+    category("隐私")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

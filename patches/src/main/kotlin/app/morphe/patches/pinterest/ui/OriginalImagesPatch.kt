@@ -88,10 +88,9 @@ private val ENDS = setOf(Opcode.RETURN_OBJECT, Opcode.RETURN, Opcode.RETURN_WIDE
 @Suppress("unused")
 val originalImagesPatch = patch(
     name = PATCH,
-    description = "Loads the original image for each pin and in collages, instead of the large size. Pictures look " +
-        "sharper but use more data. Starts off. Turn it on in HushPinterest settings > Interface. Pinterest can see this one.",
+    description = "为每个 Pin 和拼贴加载原图，而不是大尺寸图。图片看起来更清晰，但会消耗更多流量。默认关闭。在 HushPinterest 设置 > 界面 中开启。Pinterest 能察觉到这一项。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

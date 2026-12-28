@@ -398,17 +398,9 @@ private fun addLabeledButton(found: LongPressMenu, stubs: List<String>, icon: St
 @Suppress("unused")
 val longPressDownloadPatch = patch(
     name = PATCH,
-    description = "Adds a Download button to the menu you get when you long-press a pin in a grid, the round one " +
-        "and the newer list, so you can save a pin without opening it. Needs Download pins on too. Five more " +
-        "switches take Pinterest's Save, Send, Search image, Send with an app or See more and See less buttons " +
-        "out of that menu, one choice picks Pinterest's round menu or its list, and three more add buttons: View, which " +
-        "shows the pin's picture full screen, with arrow buttons to the next pin on one more switch, Copy, " +
-        "which puts the full-size picture on the clipboard, and Delete, only on your own pins, which opens " +
-        "Pinterest's own question before anything is removed. " +
-        "With Keep the long-press menu open on, the round menu stays open when you lift your finger " +
-        "without choosing, so you can tap a button. All start off. Turn them on in HushPinterest settings > Pin actions.",
+    description = "在网格中长按 Pin 时出现的菜单（圆形菜单和较新的列表菜单）中添加「下载」按钮，这样你无需打开 Pin 即可保存它。还需要同时开启「下载 Pin」。另有五个开关可从该菜单中移除 Pinterest 的「保存」、「发送」、「搜索图片」、「用应用发送」或「查看更多」与「查看更少」按钮；一个选项可选择 Pinterest 的圆形菜单或其列表菜单；还有三个开关添加按钮：「查看」，全屏显示 Pin 的图片，另一个开关可添加指向下一个 Pin 的箭头按钮；「复制」，将全尺寸图片放入剪贴板；以及「删除」，仅出现在你自己的 Pin 上，在移除任何内容之前会打开 Pinterest 自带的确认询问。开启「保持长按菜单打开」后，当你未做选择就抬起手指时，圆形菜单会保持打开，以便你点按按钮。全部默认关闭。在 HushPinterest 设置 > Pin 操作 中开启。",
 ) {
-    category("Downloads")
+    category("下载")
     dependsOn(settingsPatch, pinterestExtensionPatch, downloadPinsPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

@@ -123,12 +123,10 @@ internal val disableFirebaseAnalyticsManifestPatch = patch {
 @Suppress("unused")
 val disableAnalyticsPatch = patch(
     name = PATCH,
-    description = "Stops Pinterest from sending usage reports, crash reports and ad-tracking data to outside " +
-        "companies, and turns off Google's analytics inside the app. Good if you'd rather share less. On " +
-        "by default. Turn it off in HushPinterest settings > Privacy. Pinterest can see this one.",
+    description = "阻止 Pinterest 向外部公司发送使用报告、崩溃报告和广告追踪数据，并关闭应用内 Google 的分析功能。如果你希望少分享一些数据，这很有用。默认开启。在 HushPinterest 设置 > 隐私 中关闭。Pinterest 能察觉到这一项。",
     default = true,
 ) {
-    category("Privacy")
+    category("隐私")
     dependsOn(settingsPatch, pinterestExtensionPatch, disableFirebaseAnalyticsManifestPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

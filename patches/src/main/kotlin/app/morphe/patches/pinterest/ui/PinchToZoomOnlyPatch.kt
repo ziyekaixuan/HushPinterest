@@ -97,10 +97,9 @@ internal fun pinchHandler(): PinchHandler {
 @Suppress("unused")
 val pinchToZoomOnlyPatch = patch(
     name = PATCH,
-    description = "Pinching a pin's picture opens it full screen to zoom and drag, at the size and place your fingers " +
-        "left it, instead of loading pins that look like it. Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "双指捏合 Pin 的图片会将其全屏打开以便缩放和拖动，尺寸和位置与你手指离开时一致，而不是加载与之相似的 Pin。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Navigation")
+    category("导航")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

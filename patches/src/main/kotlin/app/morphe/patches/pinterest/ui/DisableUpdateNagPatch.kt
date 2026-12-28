@@ -42,11 +42,9 @@ internal fun playCoreUpdateClasses(): Set<String> =
 @Suppress("unused")
 val disableUpdateNagPatch = patch(
     name = "Disable update nag",
-    description = "Stops Pinterest's pop-ups asking you to update from the Play Store. You can still update " +
-        "Pinterest yourself. Good if the reminders get annoying. Starts off. Turn it on in HushPinterest " +
-        "settings > Updates.",
+    description = "阻止 Pinterest 弹出要求你从 Play 商店更新的提示。你仍可自行更新 Pinterest。如果你觉得这些提醒很烦，这很有用。默认关闭。在 HushPinterest 设置 > 更新 中开启。",
 ) {
-    category("Updates")
+    category("更新")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

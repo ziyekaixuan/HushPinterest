@@ -703,14 +703,10 @@ internal val gmsCoreManifestPatch = patch {
 @Suppress("unused")
 val gmsCoreSupportPatch = patch(
     name = PATCH,
-    description = "Lets Google sign-in and push notifications go through microG-RE instead of Google Play services. " +
-        "Pick it only if microG-RE is on your phone. Without microG-RE, Google sign-in and push notifications stop " +
-        "working in the patched app. MicroG 8 installs beside MicroG 7 under another name, so pick the one you have in " +
-        "the patch's MicroG version option. It brings Spoof signature for Google sign-in along. It isn't selected by " +
-        "default. Works as soon as you patch it in, with no switch.",
+    description = "让 Google 登录和推送通知通过 microG-RE 进行，而不是 Google Play 服务。仅当你的手机上有 microG-RE 时才选择它。没有 microG-RE 时，打补丁后应用中的 Google 登录和推送通知将停止工作。MicroG 8 以另一个名称与 MicroG 7 并排安装，因此请在补丁的「MicroG 版本」选项中选择你拥有的那一个。它会附带「为 Google 登录伪造签名」。默认不选中。打补丁后即刻生效，无开关。",
     default = false,
 ) {
-    category("Privacy")
+    category("隐私")
     dependsOn(settingsPatch, pinterestExtensionPatch, signatureSpoofManifestPatch, gmsCoreManifestPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 
@@ -718,8 +714,8 @@ val gmsCoreSupportPatch = patch(
         key = MICRO_G_OPTION,
         default = MicroG.SEVEN.vendor,
         values = mapOf("MicroG 7" to MicroG.SEVEN.vendor, "MicroG 8" to MicroG.EIGHT.vendor),
-        title = "MicroG version",
-        description = "The microG-RE on your phone. The patched app only talks to the one you pick here.",
+        title = "MicroG 版本",
+        description = "你手机上的 microG-RE。打补丁后的应用只与你在此选择的那个通信。",
         required = true,
     ) { MicroG.of(it) != null }
 

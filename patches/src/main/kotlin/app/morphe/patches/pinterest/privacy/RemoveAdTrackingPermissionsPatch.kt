@@ -67,12 +67,10 @@ internal val removeAdTrackingManifestPatch = patch {
 @Suppress("unused")
 val removeAdTrackingPermissionsPatch = patch(
     name = PATCH,
-    description = "Removes Google's advertising ID permission and Android's Privacy Sandbox ad services from " +
-        "Pinterest, so it can't use them. Google Play services then answers with zeros. Works as soon as " +
-        "you patch it in, with no switch.",
+    description = "从 Pinterest 中移除 Google 的广告 ID 权限和 Android 的 Privacy Sandbox 广告服务，使其无法使用它们。Google Play 服务随后会以零作答。打补丁后即刻生效，无开关。",
     default = true,
 ) {
-    category("Privacy")
+    category("隐私")
     dependsOn(settingsPatch, pinterestExtensionPatch, removeAdTrackingManifestPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

@@ -85,11 +85,9 @@ internal class DefaultReads(val method: Method, val at: List<DefaultRead>)
 @Suppress("unused")
 val customFontPatch = patch(
     name = CUSTOM_FONT_PATCH,
-    description = "Shows Pinterest's text in a font file you pick, a .ttf or .otf, or in the phone's system font. " +
-        "Icons keep their own look. Starts off. Pick one with Font file in HushPinterest settings > Interface, " +
-        "which turns the switch on for you, then restart Pinterest.",
+    description = "以你选择的字体文件（.ttf 或 .otf）或手机的系统字体显示 Pinterest 的文字。图标保持原有外观。默认关闭。在 HushPinterest 设置 > 界面 中用「字体文件」选择一个字体，它会为你打开开关，然后重启 Pinterest。",
 ) {
-    category("Theme")
+    category("主题")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

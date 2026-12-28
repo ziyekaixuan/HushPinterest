@@ -72,12 +72,10 @@ internal const val FIREBASE_INSTALLATIONS_URL = "https://firebaseinstallations.g
 @Suppress("unused")
 val fixPushNotificationsPatch = patch(
     name = PATCH,
-    description = "Lets the patched app sign up for push notifications. Google's Firebase service only signs Pinterest " +
-        "up when the request names Pinterest's original signature, so this sends that signature's fingerprint and " +
-        "changes nothing else in the request. On by default. Turn it off in HushPinterest settings > Notifications.",
+    description = "让打补丁后的应用能够注册推送通知。Google 的 Firebase 服务仅在请求指明 Pinterest 原始签名时才为其注册，因此本补丁会发送该签名的指纹，且不更改请求中的其他内容。默认开启。在 HushPinterest 设置 > 通知 中关闭。",
     default = true,
 ) {
-    category("Notifications")
+    category("通知")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

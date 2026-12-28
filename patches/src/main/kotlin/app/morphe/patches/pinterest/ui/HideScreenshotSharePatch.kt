@@ -43,10 +43,9 @@ internal const val CONTENT_OBSERVER = "Landroid/database/ContentObserver;"
 @Suppress("unused")
 val hideScreenshotSharePatch = patch(
     name = PATCH,
-    description = "Stops Pinterest from popping up sharing suggestions after you take a screenshot. Screenshots " +
-        "still work as usual. Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "阻止 Pinterest 在你截图后弹出分享建议。截图仍可照常使用。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

@@ -118,12 +118,10 @@ internal const val STORY_SOURCE = "storySource"
 @Suppress("unused")
 val hideAdsPatch = patch(
     name = PATCH,
-    description = "Removes promoted pins from your home feed, search, related pins and boards, and hides panels " +
-        "that only hold ads. Good for a cleaner feed. On by default. Turn it off in HushPinterest " +
-        "settings > Feed.",
+    description = "从你的主页信息流、搜索、相关 Pin 和画板中移除推广 Pin，并隐藏仅容纳广告的面板。让信息流更干净。默认开启。在 HushPinterest 设置 > 信息流 中关闭。",
     default = true,
 ) {
-    category("Ads")
+    category("广告")
     dependsOn(settingsPatch, pinterestExtensionPatch, feedListHookPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

@@ -1,13 +1,13 @@
 {
-  "version": "v0.0.17",
+  "version": "v0.0.18",
   "appNames": {
     "com.pinterest": "Pinterest"
   },
   "patches": [
     {
       "name": "AMOLED black",
-      "description": "Paints the bottom bar pure black in dark mode, so it matches Pinterest's black pages on OLED screens. The comments sheet, a pin's menu, the Save to sheet that lists your boards, the other menus and sheets, the buttons over boards and profiles, Pinterest's pop-up messages, its gray buttons and the strip behind the gesture bar can go black too, each with its own switch. Light mode stays as it is. Another switch lets pages show through behind the gesture bar, the way Pinterest already does for some accounts, and one more does the same behind the status bar. Starts off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Theme",
+      "description": "在深色模式下将底栏涂成纯黑，与 Pinterest 在 OLED 屏幕上的黑色页面相匹配。评论面板、Pin 菜单、列出你的画板的「保存到」面板、其他菜单和面板、画板与个人主页上的按钮、Pinterest 的弹出消息、灰色按钮，以及手势条后方的条带，也可以变黑，各有独立开关。浅色模式保持不变。另一个开关可让页面透过手势条后方显示，如同 Pinterest 已为部分账号提供的那样；还有一个开关对状态栏后方做同样的处理。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "主题",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -43,8 +43,8 @@
     },
     {
       "name": "Best video quality",
-      "description": "Plays videos at the largest size Pinterest has instead of capping them, the way Pinterest already does for some accounts. Uses more data. Starts off. Turn it on in HushPinterest settings > Interface. Pinterest can see this one.",
-      "category": "Pin page",
+      "description": "以 Pinterest 提供的最大尺寸播放视频，而不是限制画质，如同 Pinterest 已为部分账号提供的那样。会消耗更多流量。默认关闭。在 HushPinterest 设置 > 界面 中开启。Pinterest 能察觉到这一项。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -80,8 +80,8 @@
     },
     {
       "name": "Board order when saving",
-      "description": "Lists your boards in the Save to sheet in the order your profile shows them, a custom order included, instead of A to Z. A second switch opens the Save to sheet for every Save Pinterest would send straight to your profile. Both start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "在「保存到」面板中按你的个人主页显示画板的顺序列出画板（包括自定义顺序），而不是按 A 到 Z 排序。第二个开关会为每次 Pinterest 原本直接保存到个人主页的「保存」都打开「保存到」面板。两者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -117,8 +117,8 @@
     },
     {
       "name": "Change package name",
-      "description": "Gives the patched Pinterest its own package name and app name (HushPinterest unless you pick another), so it installs beside the Pinterest you already have instead of over it. It's a separate app with its own sign-in. It isn't selected by default. Works as soon as you patch it in, with no switch.",
-      "category": "Settings",
+      "description": "为打补丁后的 Pinterest 设置其专属包名和应用名称（除非你另选，否则为 HushPinterest），使其与你已有的 Pinterest 并排安装，而不是覆盖它。它是一个独立应用，有自己的登录状态。默认不选中。打补丁后即刻生效，无开关。",
+      "category": "设置",
       "use": false,
       "dependencies": [
         "HushPinterest settings",
@@ -153,8 +153,8 @@
       "options": [
         {
           "key": "packageName",
-          "title": "Package name",
-          "description": "The copy's package name. Each copy needs its own.",
+          "title": "包名",
+          "description": "该副本的包名。每个副本都需要有自己的包名。",
           "required": true,
           "type": "kotlin.String",
           "default": "com.pinterest.hushpinterest",
@@ -162,8 +162,8 @@
         },
         {
           "key": "appName",
-          "title": "App name",
-          "description": "The name under the copy's icon, up to 30 characters.",
+          "title": "应用名称",
+          "description": "该副本图标下方的名称，最多 30 个字符。",
           "required": true,
           "type": "kotlin.String",
           "default": "HushPinterest",
@@ -173,8 +173,8 @@
     },
     {
       "name": "Custom font",
-      "description": "Shows Pinterest's text in a font file you pick, a .ttf or .otf, or in the phone's system font. Icons keep their own look. Starts off. Pick one with Font file in HushPinterest settings > Interface, which turns the switch on for you, then restart Pinterest.",
-      "category": "Theme",
+      "description": "以你选择的字体文件（.ttf 或 .otf）或手机的系统字体显示 Pinterest 的文字。图标保持原有外观。默认关闭。在 HushPinterest 设置 > 界面 中用「字体文件」选择一个字体，它会为你打开开关，然后重启 Pinterest。",
+      "category": "主题",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -210,8 +210,8 @@
     },
     {
       "name": "Custom save sound",
-      "description": "Plays a sound file you pick on your phone when you save a pin, in place of Pinterest's chime, and for a one-tap save on a board tab, where Pinterest plays no chime. A second sound for saves into a board and the volume are optional, and the sounds follow your media or notification volume, whichever you pick. Each save plays one sound. A switch of its own, No tap sound when saving, turns off the soft tap you hear on Save and on the boards you pick. Pinterest's other sounds stay. Starts off. Pick the sound with Pick a save sound in HushPinterest settings > Interface, which turns the switch on for you.",
-      "category": "Theme",
+      "description": "保存 Pin 时播放你在手机上选择的声音文件，代替 Pinterest 的提示音；对于画板标签页上的一键保存（Pinterest 在那里不播放提示音）也同样播放。保存到画板时的第二个声音和音量为可选，声音可跟随你的媒体音量或通知音量，由你选择。每次保存只播放一个声音。它有自己的开关「保存时无点按音」，可关闭你在点「保存」和选择画板时听到的轻柔点按声。Pinterest 的其他声音保持不变。默认关闭。在 HushPinterest 设置 > 界面 中用「选择保存音效」挑选声音，它会为你打开开关。",
+      "category": "主题",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -247,8 +247,8 @@
     },
     {
       "name": "Custom splash logo",
-      "description": "Shows a logo you pick on the screen you see while Pinterest starts, in place of Pinterest's logo and its holiday animation. Pick the picture in the patch's Logo option when you patch. A picked picture is built into the launch screen, so Android 12 and older and the first start after a force stop show it even with the switch off. Leave it empty for HushPinterest's logo, shown on Android 13 and newer. A switch of its own, Hide holiday animation, skips only the seasonal animation and keeps Pinterest's logo. Both start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Theme",
+      "description": "在 Pinterest 启动时看到的画面上显示你选择的标志，代替 Pinterest 的标志及其节日动画。打补丁时在补丁的「标志」选项中选择图片。所选图片会被内置到启动画面中，因此即使开关关闭，Android 12 及更早版本、以及强制停止后的首次启动也会显示它。留空则使用 HushPinterest 的标志，在 Android 13 及更新版本上显示。它有自己的开关「隐藏节日动画」，仅跳过季节性动画并保留 Pinterest 的标志。两者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "主题",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -283,8 +283,8 @@
       "options": [
         {
           "key": "splashLogo",
-          "title": "Logo",
-          "description": "A PNG, JPEG or WebP picture, up to 2048 pixels a side. All of it shows, centered inside a circle, so a square picture with a clear background looks best. Leave it empty for HushPinterest's logo.",
+          "title": "标志",
+          "description": "PNG、JPEG 或 WebP 图片，每边最多 2048 像素。整张图片都会显示，居中于一个圆圈内，因此带透明背景的正方形图片效果最佳。留空则使用 HushPinterest 的标志。",
           "required": false,
           "type": "kotlin.String",
           "default": null,
@@ -294,8 +294,8 @@
     },
     {
       "name": "Customize board tabs",
-      "description": "Tidies the top of board tabs on Home. You can hide the See board button and the More ideas for line and move the board name. You can also stop the picture changing by keeping it or by choosing a pin, a photo from your phone or plain black, and lighten the shade Pinterest puts over it. Starts off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Navigation",
+      "description": "整理主页上画板标签页的顶部。你可以隐藏「查看画板」按钮和「更多灵感：」一行，并移动画板名称。你还可以阻止图片变化：保留原图，或选择一个 Pin、手机中的照片或纯黑，并减淡 Pinterest 覆盖其上的阴影。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "导航",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -331,8 +331,8 @@
     },
     {
       "name": "Disable analytics",
-      "description": "Stops Pinterest from sending usage reports, crash reports and ad-tracking data to outside companies, and turns off Google's analytics inside the app. Good if you'd rather share less. On by default. Turn it off in HushPinterest settings > Privacy. Pinterest can see this one.",
-      "category": "Privacy",
+      "description": "阻止 Pinterest 向外部公司发送使用报告、崩溃报告和广告追踪数据，并关闭应用内 Google 的分析功能。如果你希望少分享一些数据，这很有用。默认开启。在 HushPinterest 设置 > 隐私 中关闭。Pinterest 能察觉到这一项。",
+      "category": "隐私",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -368,8 +368,8 @@
     },
     {
       "name": "Disable update nag",
-      "description": "Stops Pinterest's pop-ups asking you to update from the Play Store. You can still update Pinterest yourself. Good if the reminders get annoying. Starts off. Turn it on in HushPinterest settings > Updates.",
-      "category": "Updates",
+      "description": "阻止 Pinterest 弹出要求你从 Play 商店更新的提示。你仍可自行更新 Pinterest。如果你觉得这些提醒很烦，这很有用。默认关闭。在 HushPinterest 设置 > 更新 中开启。",
+      "category": "更新",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -405,8 +405,8 @@
     },
     {
       "name": "Download board",
-      "description": "Adds Download board to a board's menu. It loads the rest of the board for you, then saves up to 5,000 of its pins and skips ones already in Download history, so you can keep a board without picking pins one at a time. Needs Download pins on too. Board folders, a second switch, puts each board's pins in a folder with the board's name. Shuffle boards, a third, adds Shuffle to the same menu to mix up the pins loaded so far, and Original order puts them back. All three start off. Turn them on in HushPinterest settings > Pin actions.",
-      "category": "Downloads",
+      "description": "在画板菜单中添加「下载画板」。它会为你加载画板的其余内容，然后保存其多达 5,000 个 Pin，并跳过已在「下载记录」中的 Pin，这样你无需逐个挑选即可保留整个画板。还需要同时开启「下载 Pin」。第二个开关「画板文件夹」会将每个画板的 Pin 放入以画板名称命名的文件夹。第三个开关「打乱画板」会在同一菜单中添加「打乱顺序」，打乱已加载的 Pin，而「原始顺序」可将其恢复。三者均默认关闭。在 HushPinterest 设置 > Pin 操作 中开启。",
+      "category": "下载",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -442,8 +442,8 @@
     },
     {
       "name": "Download pins",
-      "description": "Adds downloads for a pin, or for several pins you select in a grid. Saves the original image or the highest-quality video Pinterest supplies to your phone. When it saves an image, Pinterest's own Download image row is hidden. Downloads go to the Download folder. Turn on Save in Pinterest's folder to keep them in Pictures/100PINT/Pins with Pinterest's own saves, or use Pick a download folder to choose any folder inside Pictures, DCIM, Download or Documents. Starts off. Copy image puts an image pin's full-size picture on the clipboard, and Share image sends it through Android's share menu. Each has its own switch, also off. Save pins you download also saves a pin you download to your profile, and Download pins you save also downloads a pin you save. Those two start off as well. Turn them on in HushPinterest settings > Pin actions.",
-      "category": "Downloads",
+      "description": "为单个 Pin 或你在网格中选择的多个 Pin 添加下载功能。将原图或 Pinterest 提供的最高画质视频保存到你的手机。保存图片时，Pinterest 自带的「下载图片」一行会被隐藏。下载内容会存入 Download 文件夹。开启「保存到 Pinterest 文件夹」可将它们与 Pinterest 自带的保存内容一起存放在 Pictures/100PINT/Pins 中，或使用「选择下载文件夹」在 Pictures、DCIM、Download 或 Documents 内任选一个文件夹。默认关闭。「复制图片」会将图片 Pin 的全尺寸图片放入剪贴板，「分享图片」则通过 Android 的分享菜单发送它。两者各有独立开关，同样默认关闭。「下载的 Pin 同时保存」还会将你下载的 Pin 保存到你的个人主页，「保存的 Pin 同时下载」则会下载你保存的 Pin。这两者也默认关闭。在 HushPinterest 设置 > Pin 操作 中开启。",
+      "category": "下载",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -479,8 +479,8 @@
     },
     {
       "name": "Expand board list",
-      "description": "Opens the Save to sheet all the way up when you save a pin, so more of your boards show without dragging it. Board list height picks full screen, just tall enough for your boards or Pinterest's own height. The Save right away switch skips the short pause Pinterest takes after you tap a board. Board search box brings out Pinterest's own search box once you have more than 10 boards. All three switches start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "保存 Pin 时将「保存到」面板完全展开，这样无需拖动即可显示更多画板。「画板列表高度」可选择全屏、刚好容纳你的画板的高度，或 Pinterest 自带的高度。「立即保存」开关可跳过你点按画板后 Pinterest 的短暂停顿。当你的画板超过 10 个时，「画板搜索框」会调出 Pinterest 自带的搜索框。三个开关均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -516,8 +516,8 @@
     },
     {
       "name": "Filter feed",
-      "description": "Lets you take video pins (photos and GIFs stay), pins that mention words you mute, pins from websites you mute and pins from people you've blocked out of your home feed, search, related pins and other people's boards, pins you've already saved out of your home feed, search and More to explore, pins you've already seen out of your home feed and search, and Pinterest's suggestion rows out of your home feed. Muted pins and blocked people's pins can stay in place instead, blurred until you tap one. It can also open your boards on All saves instead of Pinterest's recommendations. Starts off. Set it up in HushPinterest settings > Feed.",
-      "category": "Feed",
+      "description": "让你可以从主页信息流、搜索、相关 Pin 和他人的画板中移除视频 Pin（照片和 GIF 保留）、提及你屏蔽词语的 Pin、来自你屏蔽网站的 Pin 以及你已拉黑的人的 Pin；从主页信息流、搜索和「更多探索」中移除你已保存的 Pin；从主页信息流和搜索中移除你已看过的 Pin；并从主页信息流中移除 Pinterest 的推荐行。被屏蔽的 Pin 和被拉黑者的 Pin 也可以改为留在原处，模糊显示，直到你点按其中一个。它还可以让你的画板以「全部保存」打开，而不是 Pinterest 的推荐。默认关闭。在 HushPinterest 设置 > 信息流 中设置。",
+      "category": "信息流",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -553,8 +553,8 @@
     },
     {
       "name": "Filter pin menu",
-      "description": "Lets you hide Add to collage, Remix collage, Search image and Promote pin in a pin's menu, each with its own switch. Another switch takes out the rows you pick from a list, including the ones HushPinterest adds. Starts off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "让你可以隐藏 Pin 菜单中的「添加到拼贴」、「混搭拼贴」、「搜索图片」和「推广 Pin」，各有独立开关。另一个开关可从列表中移除你挑选的行，包括 HushPinterest 添加的行。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -590,8 +590,8 @@
     },
     {
       "name": "Fix push notifications",
-      "description": "Lets the patched app sign up for push notifications. Google's Firebase service only signs Pinterest up when the request names Pinterest's original signature, so this sends that signature's fingerprint and changes nothing else in the request. On by default. Turn it off in HushPinterest settings > Notifications.",
-      "category": "Notifications",
+      "description": "让打补丁后的应用能够注册推送通知。Google 的 Firebase 服务仅在请求指明 Pinterest 原始签名时才为其注册，因此本补丁会发送该签名的指纹，且不更改请求中的其他内容。默认开启。在 HushPinterest 设置 > 通知 中关闭。",
+      "category": "通知",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -627,8 +627,8 @@
     },
     {
       "name": "Fold related pins",
-      "description": "Puts an arrow under a pin you open. Related pins stay folded and don't load until you tap it, and tapping again folds them. Your last choice is kept. Hide related pins wins when both are on. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "在你打开的 Pin 下方放置一个箭头。相关 Pin 保持折叠且不会加载，直到你点按它；再次点按则将其折叠。你的上次选择会被保留。两者同时开启时，「隐藏相关 Pin」优先。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "Hide related pins",
@@ -665,8 +665,8 @@
     },
     {
       "name": "Full-size profile photos",
-      "description": "Opens someone's profile photo full size when you tap it on their profile, the way Pinterest already does for some accounts. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "在某人的个人主页上点按其头像时，以全尺寸打开它，如同 Pinterest 已为部分账号提供的那样。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -702,8 +702,8 @@
     },
     {
       "name": "GmsCore support",
-      "description": "Lets Google sign-in and push notifications go through microG-RE instead of Google Play services. Pick it only if microG-RE is on your phone. Without microG-RE, Google sign-in and push notifications stop working in the patched app. MicroG 8 installs beside MicroG 7 under another name, so pick the one you have in the patch's MicroG version option. It brings Spoof signature for Google sign-in along. It isn't selected by default. Works as soon as you patch it in, with no switch.",
-      "category": "Privacy",
+      "description": "让 Google 登录和推送通知通过 microG-RE 进行，而不是 Google Play 服务。仅当你的手机上有 microG-RE 时才选择它。没有 microG-RE 时，打补丁后应用中的 Google 登录和推送通知将停止工作。MicroG 8 以另一个名称与 MicroG 7 并排安装，因此请在补丁的「MicroG 版本」选项中选择你拥有的那一个。它会附带「为 Google 登录伪造签名」。默认不选中。打补丁后即刻生效，无开关。",
+      "category": "隐私",
       "use": false,
       "dependencies": [
         "HushPinterest settings",
@@ -738,8 +738,8 @@
       "options": [
         {
           "key": "microG",
-          "title": "MicroG version",
-          "description": "The microG-RE on your phone. The patched app only talks to the one you pick here.",
+          "title": "MicroG 版本",
+          "description": "你手机上的 microG-RE。打补丁后的应用只与你在此选择的那个通信。",
           "required": true,
           "type": "kotlin.String",
           "default": "app.revanced",
@@ -752,8 +752,8 @@
     },
     {
       "name": "Hide AI-labeled pins",
-      "description": "Removes pins that Pinterest labels as made or changed with AI from your home feed, search, related pins and other people's boards. A second switch also takes unlabeled pins whose title or description calls them AI art, or that come from an AI image site. Other AI images still show. A third leaves those pins in place, blurred, until you tap one. All three start off. Turn them on in HushPinterest settings > Feed, where you can also have a labeled pin say just \"AI\" or show no label, and have the label show as soon as a pin opens instead of after its likes load.",
-      "category": "Feed",
+      "description": "从你的主页信息流、搜索、相关 Pin 和他人的画板中移除 Pinterest 标记为由 AI 制作或修改的 Pin。第二个开关还会移除未标记、但标题或描述称其为 AI 艺术，或来自 AI 图片网站的 Pin。其他 AI 图片仍会显示。第三个开关让这些 Pin 留在原处并模糊显示，直到你点按其中一个。三者均默认关闭。在 HushPinterest 设置 > 信息流 中开启；在那里你还可以让带标记的 Pin 只显示「AI」或不显示标记，并让标记在 Pin 打开时立即显示，而不是等其点赞加载后再显示。",
+      "category": "信息流",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -789,8 +789,8 @@
     },
     {
       "name": "Hide Assistant",
-      "description": "Removes Pinterest's AI Assistant from search, boards and pins, so you don't get its buttons or its suggestion row. Regular search keeps working. A second switch leaves out the box marked AI tip that Pinterest's AI writes on some pins. Both start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "从搜索、画板和 Pin 中移除 Pinterest 的 AI 助手，这样你不会看到它的按钮或推荐行。常规搜索仍可正常使用。第二个开关会省略 Pinterest 的 AI 在某些 Pin 上撰写的标有「AI 提示」的框。两者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -826,8 +826,8 @@
     },
     {
       "name": "Hide Inbox updates",
-      "description": "Leaves the Updates section out of your Inbox, so it doesn't load. The pin ideas Pinterest puts there go, and so do the activity updates in that section. Your messages stay. Starts off. Turn it on in HushPinterest settings > Notifications.",
-      "category": "Notifications",
+      "description": "将「动态」部分从你的收件箱中省略，使其不加载。Pinterest 放在那里的 Pin 灵感会被移除，该部分中的活动动态也一样。你的消息保留。默认关闭。在 HushPinterest 设置 > 通知 中开启。",
+      "category": "通知",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -863,8 +863,8 @@
     },
     {
       "name": "Hide ads",
-      "description": "Removes promoted pins from your home feed, search, related pins and boards, and hides panels that only hold ads. Good for a cleaner feed. On by default. Turn it off in HushPinterest settings > Feed.",
-      "category": "Ads",
+      "description": "从你的主页信息流、搜索、相关 Pin 和画板中移除推广 Pin，并隐藏仅容纳广告的面板。让信息流更干净。默认开启。在 HushPinterest 设置 > 信息流 中关闭。",
+      "category": "广告",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -900,8 +900,8 @@
     },
     {
       "name": "Hide advertising ID",
-      "description": "Pinterest sees an empty advertising ID with ad tracking limited, the same as if you deleted your advertising ID in Android. Pinterest also stops keeping its browser ID in Google's Block Store, so a reinstall doesn't bring the old one back. Good for keeping ads from following you. On by default. Turn it off in HushPinterest settings > Privacy. Pinterest can see this one.",
-      "category": "Privacy",
+      "description": "Pinterest 看到的是一个空的广告 ID，且广告追踪受限，就如同你在 Android 中删除了广告 ID 一样。Pinterest 还会停止将其浏览器 ID 保存在 Google 的 Block Store 中，因此重新安装不会带回旧的 ID。有助于防止广告跟踪你。默认开启。在 HushPinterest 设置 > 隐私 中关闭。Pinterest 能察觉到这一项。",
+      "category": "隐私",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -937,8 +937,8 @@
     },
     {
       "name": "Hide blue highlight ring",
-      "description": "Stops the thick blue ring Pinterest draws over buttons such as Save to point out a feature. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "阻止 Pinterest 在「保存」等按钮上绘制粗蓝圈来突出某个功能。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -974,8 +974,8 @@
     },
     {
       "name": "Hide closeup buttons",
-      "description": "Lets you hide the buttons on a pin you open, each with its own switch. That covers the back arrow and the visual search (lens) button that float over the picture, the like, comment, share and more buttons under it, the Remix button, the Visit site button, the Made with Shuffles chip and the Remixed from line under a remixed pin. Another switch keeps the lens but drops its glow and the Search image label Pinterest puts on it for your first pins each day. Two more rows draw the red Save button smaller or paint it a color you pick, and another gives Pinterest's other red buttons, like Follow, that color too. Your phone's back gesture still leaves the pin, and Search image in the pin menu still works. They all start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "让你可以隐藏打开的 Pin 上的按钮，各有独立开关。包括悬浮在图片上方的返回箭头和视觉搜索（镜头）按钮、图片下方的点赞、评论、分享和更多按钮、「混搭」按钮、「访问网站」按钮、「用 Shuffles 制作」标签，以及混搭 Pin 下方的「混搭自」一行。另一个开关保留镜头，但去掉它的光晕，以及 Pinterest 每天在你最初几个 Pin 上为其添加的「搜索图片」标签。另有两行可将红色「保存」按钮画得更小，或涂成你选择的颜色；还有一行可让 Pinterest 的其他红色按钮（如「关注」）也使用该颜色。你手机的返回手势仍可离开该 Pin，Pin 菜单中的「搜索图片」也仍可使用。它们均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1011,8 +1011,8 @@
     },
     {
       "name": "Hide comments",
-      "description": "Collapses the comments and comment previews under pins. It doesn't change who can comment on your pins. Good for a quieter pin page. Hide comment previews, a separate switch, hides only the previews and comment photos, so the comment box and the way into all comments stay. Another switch hides the suggested replies next to the comment box. All three start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "折叠 Pin 下方的评论和评论预览。它不会改变谁可以评论你的 Pin。让 Pin 页面更安静。独立开关「隐藏评论预览」仅隐藏预览和评论照片，因此评论框和进入全部评论的入口保留。另一个开关隐藏评论框旁的推荐回复。三者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1048,8 +1048,8 @@
     },
     {
       "name": "Hide creator name on pins",
-      "description": "Hides the creator's name and badge under a pin you open and keeps their picture, which still opens their profile. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "隐藏你打开的 Pin 下方创作者的名称和徽章，并保留其头像，点按头像仍可打开其个人主页。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1085,8 +1085,8 @@
     },
     {
       "name": "Hide header buttons",
-      "description": "Hides the small icon buttons at the end of the top bar. Back buttons, text buttons and account controls stay. Good for a cleaner top bar. A second switch takes the Creator Hub button and board suggestions off your profile. Both start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Navigation",
+      "description": "隐藏顶栏末端的小图标按钮。返回按钮、文字按钮和账号控件保留。让顶栏更干净。第二个开关会将「创作者中心」按钮和画板推荐从你的个人主页上移除。两者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "导航",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1122,8 +1122,8 @@
     },
     {
       "name": "Hide navigation buttons",
-      "description": "Lets you hide the Create, Notifications and Search buttons in the bottom bar, each with its own switch. The Create and Notifications switches also cover those buttons at the top of Home. Home and Profile stay. Two more switches take the row of tabs off the top of Home and make a second press on Search open the keyboard. Another hides the red dot on Notifications, and a color row paints that dot when it shows. One more adds a Messages tab at the end of the bar that opens Pinterest's list of conversations. The last puts the search bar back at the top on accounts where Pinterest moved it to the bottom. An Opening tab row picks the tab Pinterest opens on when you start it from its icon, and an Opening board row names the board tab Home opens on instead of All. Starts off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Navigation",
+      "description": "让你可以隐藏底栏中的「创建」、「通知」和「搜索」按钮，各有独立开关。「创建」和「通知」开关也涵盖主页顶部的这些按钮。「主页」和「个人主页」保留。另有两个开关可移除主页顶部的标签行，并让第二次按「搜索」时打开键盘。另一个开关隐藏「通知」上的红点，一行颜色设置可为该红点显示时涂色。还有一个开关在栏末添加「消息」标签页，打开 Pinterest 的对话列表。最后一个开关可为 Pinterest 已将搜索栏移到底部的账号将其放回顶部。「启动标签页」一行可选择从图标启动 Pinterest 时打开的标签页，「启动画板」一行可指定主页打开的画板标签页，而不是「全部」。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "导航",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1159,8 +1159,8 @@
     },
     {
       "name": "Hide pin author",
-      "description": "Removes the creator's whole row, picture and name included, from under a pin you open. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "从你打开的 Pin 下方移除创作者的整行，包括头像和名称。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1196,8 +1196,8 @@
     },
     {
       "name": "Hide pin title and description",
-      "description": "Removes the title and description under a pin you open. The likes and comments bar stays, and so do the posted date and image size when they're on. Two more switches take the title and the \"...\" button off the pins in Home, search, boards and related pins. Long-pressing a pin still opens its menu. They all start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "移除你打开的 Pin 下方的标题和描述。点赞与评论栏保留，开启时的发布日期和图片尺寸也保留。另有两个开关可移除主页、搜索、画板和相关 Pin 中 Pin 上的标题和「...」按钮。长按 Pin 仍可打开其菜单。它们均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1233,8 +1233,8 @@
     },
     {
       "name": "Hide pop-up banners",
-      "description": "Closes pop-up banners such as \"Shop recommended merchants\" the way their X does, so Pinterest records that you dismissed them. A second switch hides the bar at the top that says you're offline, then back online. A third turns down Pinterest's how-to tips, the first-time tours it shows again and the \"Invite collaborators\" pop-up after you save. A fourth turns down only the save-for-later hint on the Save button. All start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Feed",
+      "description": "以其 X 按钮的方式关闭「选购推荐商家」等弹出横幅，这样 Pinterest 会记录你已将其关闭。第二个开关隐藏顶部提示你已离线、随后又恢复在线的栏。第三个开关会拒绝 Pinterest 的操作提示、它再次显示的首次使用引导，以及保存后的「邀请协作者」弹窗。第四个开关仅拒绝「保存」按钮上的稍后保存提示。全部默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "信息流",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1270,8 +1270,8 @@
     },
     {
       "name": "Hide recent apps preview",
-      "description": "Keeps Pinterest's picture off Android's recent apps screen, so the boards and searches you had open don't show there. Screenshots still work. Needs Android 13 or newer. Starts off. Turn it on in HushPinterest settings > Privacy.",
-      "category": "Privacy",
+      "description": "让 Pinterest 的画面不出现在 Android 的最近应用屏幕上，这样你打开过的画板和搜索不会在那里显示。截图仍可正常使用。需要 Android 13 或更新版本。默认关闭。在 HushPinterest 设置 > 隐私 中开启。",
+      "category": "隐私",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1307,8 +1307,8 @@
     },
     {
       "name": "Hide related pins",
-      "description": "Leaves the grid of related pins out from under a pin you open, so it doesn't load. The pin, its comments and its buttons stay. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "将相关 Pin 网格从你打开的 Pin 下方省略，使其不加载。该 Pin、其评论和按钮保留。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1344,8 +1344,8 @@
     },
     {
       "name": "Hide save toasts",
-      "description": "Stops the pop-up Pinterest shows after you save a pin, such as the Saved to your board message or a suggestion to follow the creator. The pin is still saved. A second switch does the same for the messages after a download. Starts off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "阻止 Pinterest 在你保存 Pin 后显示的弹窗，例如「已保存到你的画板」消息或关注创作者的建议。该 Pin 仍会被保存。第二个开关对下载后的消息做同样的处理。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1381,8 +1381,8 @@
     },
     {
       "name": "Hide search history",
-      "description": "Hides your recent searches on the search screen of this phone. It doesn't delete your account's search history. A second switch leaves only the search bar on the Search page, and a third hides the colored suggested searches under the search bar on search results. All start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "隐藏这部手机搜索界面上的最近搜索。它不会删除你账号的搜索记录。第二个开关让搜索页面只保留搜索栏，第三个开关隐藏搜索结果中搜索栏下方的彩色推荐搜索。全部默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1418,8 +1418,8 @@
     },
     {
       "name": "Hide shopping and product pins",
-      "description": "Hides shoppable pins, shopping stories, other people's shop boards, the Shop the look section under a pin and a Deal Board tab on Home. Your own boards stay. A second switch hides pins tagged Paid link. Good if you want to browse ideas, not products. Both start off. Turn them on in HushPinterest settings > Feed.",
-      "category": "Feed",
+      "description": "隐藏可购物 Pin、购物故事、他人的购物画板、Pin 下方的「选购同款」部分，以及主页上的「优惠画板」标签页。你自己的画板保留。第二个开关隐藏标有「付费链接」的 Pin。如果你想浏览灵感而非商品，这很有用。两者均默认关闭。在 HushPinterest 设置 > 信息流 中开启。",
+      "category": "信息流",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1455,8 +1455,8 @@
     },
     {
       "name": "Hide suggested boards",
-      "description": "Hides the board Pinterest suggests under your own boards when you save a pin, such as one it offers to make for you. Your boards and Profile stay. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "当你保存 Pin 时，隐藏 Pinterest 在你自己的画板下方推荐的画板，例如它提议为你创建的画板。你的画板和个人主页保留。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1492,8 +1492,8 @@
     },
     {
       "name": "Hide survey prompts",
-      "description": "Turns down Pinterest's \"Got a minute?\" survey invite before it pops up, the same way tapping Maybe later does, so the same survey doesn't come back. Advertiser-sponsored polls don't pop up either. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "在 Pinterest 的「有空吗？」问卷邀请弹出之前将其拒绝，方式与点按「稍后再说」相同，因此同一问卷不会再出现。广告商赞助的投票也不会弹出。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1529,8 +1529,8 @@
     },
     {
       "name": "Hide topic suggestions",
-      "description": "Hides the Ideas you might love row of topic bubbles under pins, without leaving a gap. Comments and related pins stay. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "隐藏 Pin 下方「你可能喜欢的灵感」一行主题气泡，不留空隙。评论和相关 Pin 保留。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1566,8 +1566,8 @@
     },
     {
       "name": "Hide visual search thumbnails",
-      "description": "Keeps a pin's lens button plain, without the little stack of cropped pictures Pinterest puts on it. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "让 Pin 的镜头按钮保持简洁，不带 Pinterest 放在其上的那一小叠裁剪图片。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1603,8 +1603,8 @@
     },
     {
       "name": "HushPinterest settings",
-      "description": "Adds a HushPinterest page to Pinterest where you turn features on or off, pause HushPinterest, back up your settings and read the licenses. Open it from Pinterest's settings, or by long-pressing the Pinterest logo at the top of your home feed, the Home button in the bottom bar or Pinterest's app icon. Works as soon as you patch it in, with no switch.",
-      "category": "Settings",
+      "description": "在 Pinterest 中添加一个 HushPinterest 页面，你可以在那里开启或关闭功能、暂停 HushPinterest、备份你的设置并阅读许可证。从 Pinterest 的设置中打开它，或长按主页信息流顶部的 Pinterest 标志、底栏中的「主页」按钮，或 Pinterest 的应用图标。打补丁后即刻生效，无开关。",
+      "category": "设置",
       "use": true,
       "dependencies": [
         "Patch"
@@ -1639,8 +1639,8 @@
     },
     {
       "name": "Keep Home feed",
-      "description": "Keeps your Home feed where you left it when you come back to Pinterest or to the Home tab, instead of loading new pins on its own. Pull down to refresh whenever you want new pins. A second switch lets Back leave Pinterest from a scrolled-down Home without jumping to the top first, and a third hides the pill that offers new pins after you've been away. All start off. Turn them on in HushPinterest settings > Feed.",
-      "category": "Feed",
+      "description": "当你返回 Pinterest 或主页标签页时，让你的主页信息流停留在你离开的位置，而不是自行加载新 Pin。随时下拉刷新以获取新 Pin。第二个开关让你在已向下滚动的主页上按返回即可离开 Pinterest，而不会先跳到顶部；第三个开关隐藏你在离开一段时间后出现的提供新 Pin 的胶囊按钮。全部默认关闭。在 HushPinterest 设置 > 信息流 中开启。",
+      "category": "信息流",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1676,8 +1676,8 @@
     },
     {
       "name": "Let the screen sleep",
-      "description": "Lets the screen turn off after your phone's usual timeout while a pin is open. Pinterest keeps it on while a video is on the screen, playing or not. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "当 Pin 打开时，让屏幕在手机的常规超时后熄灭。只要视频在屏幕上，无论是否播放，Pinterest 都会让屏幕保持亮起。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1713,8 +1713,8 @@
     },
     {
       "name": "Like and comment history",
-      "description": "Keeps a list on your phone of the pins you like and the comments and replies you post. Find it under Your likes and comments in HushPinterest settings > Privacy, where you can show only likes or only comments. Tapping a like opens its pin, and tapping a comment or reply opens the pin with its comments. Go back from that pin and the list opens again where you left it. Unliking a pin takes it off the list. A pin you liked before joins it the next time you open that pin. Starts off. Turn it on in HushPinterest settings > Privacy.",
-      "category": "Privacy",
+      "description": "在你的手机上保留一份你点赞的 Pin 以及你发表的评论和回复的列表。在 HushPinterest 设置 > 隐私 中的「你的点赞与评论」下找到它，在那里你可以只显示点赞或只显示评论。点按一条点赞会打开其 Pin，点按一条评论或回复会打开该 Pin 及其评论。从该 Pin 返回时，列表会重新打开到你离开的位置。取消点赞会将该 Pin 从列表中移除。你之前点赞过的 Pin 会在你下次打开它时加入列表。默认关闭。在 HushPinterest 设置 > 隐私 中开启。",
+      "category": "隐私",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1750,8 +1750,8 @@
     },
     {
       "name": "Long-press download",
-      "description": "Adds a Download button to the menu you get when you long-press a pin in a grid, the round one and the newer list, so you can save a pin without opening it. Needs Download pins on too. Five more switches take Pinterest's Save, Send, Search image, Send with an app or See more and See less buttons out of that menu, one choice picks Pinterest's round menu or its list, and three more add buttons: View, which shows the pin's picture full screen, with arrow buttons to the next pin on one more switch, Copy, which puts the full-size picture on the clipboard, and Delete, only on your own pins, which opens Pinterest's own question before anything is removed. With Keep the long-press menu open on, the round menu stays open when you lift your finger without choosing, so you can tap a button. All start off. Turn them on in HushPinterest settings > Pin actions.",
-      "category": "Downloads",
+      "description": "在网格中长按 Pin 时出现的菜单（圆形菜单和较新的列表菜单）中添加「下载」按钮，这样你无需打开 Pin 即可保存它。还需要同时开启「下载 Pin」。另有五个开关可从该菜单中移除 Pinterest 的「保存」、「发送」、「搜索图片」、「用应用发送」或「查看更多」与「查看更少」按钮；一个选项可选择 Pinterest 的圆形菜单或其列表菜单；还有三个开关添加按钮：「查看」，全屏显示 Pin 的图片，另一个开关可添加指向下一个 Pin 的箭头按钮；「复制」，将全尺寸图片放入剪贴板；以及「删除」，仅出现在你自己的 Pin 上，在移除任何内容之前会打开 Pinterest 自带的确认询问。开启「保持长按菜单打开」后，当你未做选择就抬起手指时，圆形菜单会保持打开，以便你点按按钮。全部默认关闭。在 HushPinterest 设置 > Pin 操作 中开启。",
+      "category": "下载",
       "use": true,
       "dependencies": [
         "Download pins",
@@ -1788,8 +1788,8 @@
     },
     {
       "name": "No screenshot share menu",
-      "description": "Stops Pinterest from popping up sharing suggestions after you take a screenshot. Screenshots still work as usual. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "阻止 Pinterest 在你截图后弹出分享建议。截图仍可照常使用。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1825,8 +1825,8 @@
     },
     {
       "name": "Open links in your browser",
-      "description": "Opens a pin's Visit link and profile websites in your web browser. Pinterest links and sign-in work as before. Good if you prefer your own browser. Starts off. Turn it on in HushPinterest settings > Links.",
-      "category": "Links",
+      "description": "在你的网页浏览器中打开 Pin 的「访问」链接和个人主页网站。Pinterest 链接和登录照常工作。如果你更喜欢自己的浏览器，这很有用。默认关闭。在 HushPinterest 设置 > 链接 中开启。",
+      "category": "链接",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1862,8 +1862,8 @@
     },
     {
       "name": "Original-quality images",
-      "description": "Loads the original image for each pin and in collages, instead of the large size. Pictures look sharper but use more data. Starts off. Turn it on in HushPinterest settings > Interface. Pinterest can see this one.",
-      "category": "Interface",
+      "description": "为每个 Pin 和拼贴加载原图，而不是大尺寸图。图片看起来更清晰，但会消耗更多流量。默认关闭。在 HushPinterest 设置 > 界面 中开启。Pinterest 能察觉到这一项。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1899,8 +1899,8 @@
     },
     {
       "name": "Pin video playback",
-      "description": "Lets a video on a pin you open or swipe to wait for you to tap play, and start with the sound off. Two switches, both start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "让你打开或滑动到的 Pin 上的视频等待你点按播放，并以静音开始。两个开关，均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1936,8 +1936,8 @@
     },
     {
       "name": "Pinch to zoom only",
-      "description": "Pinching a pin's picture opens it full screen to zoom and drag, at the size and place your fingers left it, instead of loading pins that look like it. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Navigation",
+      "description": "双指捏合 Pin 的图片会将其全屏打开以便缩放和拖动，尺寸和位置与你手指离开时一致，而不是加载与之相似的 Pin。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "导航",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -1973,8 +1973,8 @@
     },
     {
       "name": "Quiet email reminders",
-      "description": "Dismisses the optional reminder to confirm your email. Account checks and sign-in still work as usual. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "关闭确认你的电子邮箱的可选提醒。账号检查和登录仍照常工作。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -2010,8 +2010,8 @@
     },
     {
       "name": "Remove ad tracking permissions",
-      "description": "Removes Google's advertising ID permission and Android's Privacy Sandbox ad services from Pinterest, so it can't use them. Google Play services then answers with zeros. Works as soon as you patch it in, with no switch.",
-      "category": "Privacy",
+      "description": "从 Pinterest 中移除 Google 的广告 ID 权限和 Android 的 Privacy Sandbox 广告服务，使其无法使用它们。Google Play 服务随后会以零作答。打补丁后即刻生效，无开关。",
+      "category": "隐私",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -2047,8 +2047,8 @@
     },
     {
       "name": "Show image size",
-      "description": "Shows a picture's width and height, its file size or both under it when you open a pin, with its file type, beside the posted date when that's on. Those are for the largest copy Pinterest sends the app, marked Original when that's the original upload. Pick the original a download saves instead and it reads the start of that file, the original when Pinterest's media host has it. A file size takes one HEAD request to Pinterest's media host per pin, and the original a few HEAD requests and one partial download. Videos show nothing. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "当你打开 Pin 时，在图片下方显示其宽度和高度、文件大小或两者，并附带文件类型；当发布日期开启时，显示在其旁边。这些数据针对 Pinterest 发送给应用的最大副本，当该副本为原始上传时标有「原图」。改为选择下载所保存的原图，它会读取该文件的开头，即 Pinterest 媒体主机上存有的原图。文件大小需要对 Pinterest 的媒体主机为每个 Pin 发出一次 HEAD 请求，原图则需要几次 HEAD 请求和一次部分下载。视频不显示任何内容。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -2084,8 +2084,8 @@
     },
     {
       "name": "Show posted date",
-      "description": "Shows the day a pin was posted under its title when you open it. Pinterest sends that date with every pin but never shows it. Starts off. Turn it on in HushPinterest settings > Interface.",
-      "category": "Interface",
+      "description": "当你打开 Pin 时，在其标题下方显示该 Pin 发布的日期。Pinterest 随每个 Pin 发送该日期，但从不显示它。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -2121,8 +2121,8 @@
     },
     {
       "name": "Spoof signature for Google sign-in",
-      "description": "Helps Google sign-in work in the patched app by naming Pinterest's original package and signature. It only helps with microG-RE or the XSpoofSignatures module. Email sign-in doesn't need it. It isn't selected by default. Works as soon as you patch it in, with no switch.",
-      "category": "Privacy",
+      "description": "通过指明 Pinterest 的原始包名和签名，帮助 Google 登录在打补丁后的应用中工作。它仅对 microG-RE 或 XSpoofSignatures 模块有帮助。电子邮箱登录不需要它。默认不选中。打补丁后即刻生效，无开关。",
+      "category": "隐私",
       "use": false,
       "dependencies": [
         "HushPinterest settings",
@@ -2158,8 +2158,8 @@
     },
     {
       "name": "Strip link tracking",
-      "description": "Removes tracking tags from links you copy or share from Pinterest. The link still goes to the same place. Its Plain pin links switch also turns short pin.it links into the pin's own pinterest.com link, so they don't show who shared them. Strip link tracking is on by default and Plain pin links starts off. Both are in HushPinterest settings > Privacy.",
-      "category": "Privacy",
+      "description": "移除你从 Pinterest 复制或分享的链接中的追踪标签。链接仍指向同一位置。它的「纯净 Pin 链接」开关还会将短 pin.it 链接转换为该 Pin 自身的 pinterest.com 链接，这样它们不会显示是谁分享的。「移除链接追踪」默认开启，「纯净 Pin 链接」默认关闭。两者均在 HushPinterest 设置 > 隐私 中。",
+      "category": "隐私",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -2195,8 +2195,8 @@
     },
     {
       "name": "Swipe down to close pins",
-      "description": "Lets you close a pin you opened by pulling it down, a gesture Pinterest has built but only gives some accounts. It can also add arrows to a pin page for the pins before and after it, which you can drag anywhere, and a button that shows the pin's picture full screen. The volume buttons can move to the next or previous pin there, more pins can stay ready on each side so quick swipes don't wait, and swiping between pins can come back for accounts Pinterest takes it from. Back and the back arrow work as before. All six start off. Turn them on in HushPinterest settings > Interface.",
-      "category": "Pin page",
+      "description": "让你通过向下拉动来关闭已打开的 Pin，这是 Pinterest 已内置但仅提供给部分账号的手势。它还可以为 Pin 页面添加指向前后 Pin 的箭头（你可以将其拖到任意位置），以及一个全屏显示 Pin 图片的按钮。音量键可以在那里移动到下一个或上一个 Pin，每侧可以预备更多 Pin 以便快速滑动时无需等待，并且对于 Pinterest 取消了 Pin 间滑动的账号，可以恢复该功能。返回和返回箭头照常工作。六者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
+      "category": "Pin 页面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",
@@ -2232,8 +2232,8 @@
     },
     {
       "name": "System share sheet",
-      "description": "Uses Android's own share menu when you share a pin link. Screenshot and download actions work as before. Good if you want your usual share targets. Starts off. Turn it on in HushPinterest settings > Pin actions.",
-      "category": "Interface",
+      "description": "分享 Pin 链接时使用 Android 自带的分享菜单。截图和下载操作照常工作。如果你想使用你惯常的分享目标，这很有用。默认关闭。在 HushPinterest 设置 > Pin 操作 中开启。",
+      "category": "界面",
       "use": true,
       "dependencies": [
         "HushPinterest settings",

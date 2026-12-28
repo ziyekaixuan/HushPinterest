@@ -18,10 +18,9 @@ import app.morphe.patches.shared.compat.AppCompatibilities
 @Suppress("unused")
 val fullSizeProfilePhotosPatch = patch(
     name = "Full-size profile photos",
-    description = "Opens someone's profile photo full size when you tap it on their profile, the way Pinterest " +
-        "already does for some accounts. Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "在某人的个人主页上点按其头像时，以全尺寸打开它，如同 Pinterest 已为部分账号提供的那样。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch, experimentHookPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

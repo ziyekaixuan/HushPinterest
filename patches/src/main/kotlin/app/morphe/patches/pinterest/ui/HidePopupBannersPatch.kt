@@ -251,13 +251,9 @@ internal fun educationTips() {
 @Suppress("unused")
 val hidePopupBannersPatch = patch(
     name = PATCH,
-    description = "Closes pop-up banners such as \"Shop recommended merchants\" the way their X does, so " +
-        "Pinterest records that you dismissed them. A second switch hides the bar at the top that says you're " +
-        "offline, then back online. A third turns down Pinterest's how-to tips, the first-time tours it shows " +
-        "again and the \"Invite collaborators\" pop-up after you save. A fourth turns down only the save-for-later hint " +
-        "on the Save button. All start off. Turn them on in HushPinterest settings > Interface.",
+    description = "以其 X 按钮的方式关闭「选购推荐商家」等弹出横幅，这样 Pinterest 会记录你已将其关闭。第二个开关隐藏顶部提示你已离线、随后又恢复在线的栏。第三个开关会拒绝 Pinterest 的操作提示、它再次显示的首次使用引导，以及保存后的「邀请协作者」弹窗。第四个开关仅拒绝「保存」按钮上的稍后保存提示。全部默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Feed")
+    category("信息流")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

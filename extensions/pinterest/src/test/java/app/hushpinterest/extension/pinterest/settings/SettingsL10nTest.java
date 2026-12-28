@@ -75,7 +75,7 @@ public class SettingsL10nTest {
 
     /** Text that stays as it is in every language: the product's name and its source's address. */
     private static final Set<String> AS_IS = new LinkedHashSet<>(Arrays.asList(
-            "HushPinterest", "github.com/SysAdminDoc/HushPinterest",
+            "HushPinterest", "github.com/ziyekaixuan/HushPinterest",
             // Pinterest's help page, which the steps under If your account gets suspended show as its address.
             "help.pinterest.com/en/article/account-suspension"));
 

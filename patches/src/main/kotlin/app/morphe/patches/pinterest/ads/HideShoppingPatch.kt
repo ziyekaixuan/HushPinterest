@@ -101,11 +101,9 @@ internal fun installDealBoardTab() {
 @Suppress("unused")
 val hideShoppingPatch = patch(
     name = "Hide shopping and product pins",
-    description = "Hides shoppable pins, shopping stories, other people's shop boards, the Shop the look section under " +
-        "a pin and a Deal Board tab on Home. Your own boards stay. A second switch hides pins tagged Paid link. " +
-        "Good if you want to browse ideas, not products. Both start off. Turn them on in HushPinterest settings > Feed.",
+    description = "隐藏可购物 Pin、购物故事、他人的购物画板、Pin 下方的「选购同款」部分，以及主页上的「优惠画板」标签页。你自己的画板保留。第二个开关隐藏标有「付费链接」的 Pin。如果你想浏览灵感而非商品，这很有用。两者均默认关闭。在 HushPinterest 设置 > 信息流 中开启。",
 ) {
-    category("Feed")
+    category("信息流")
     dependsOn(settingsPatch, feedListHookPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

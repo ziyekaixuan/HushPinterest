@@ -1360,7 +1360,7 @@ public class SettingsNavigationTest {
         assertTrue(started.hasCategory(Intent.CATEGORY_BROWSABLE));
         assertTrue((started.getFlags() & Intent.FLAG_ACTIVITY_NEW_TASK) != 0);
         String url = started.getDataString();
-        assertTrue(url, url.startsWith("https://github.com/SysAdminDoc/HushPinterest/issues/new?template=bug_report.yml&"));
+        assertTrue(url, url.startsWith("https://github.com/ziyekaixuan/HushPinterest/issues/new?template=bug_report.yml&"));
         assertTrue(url, url.length() <= app.hushpinterest.extension.shared.settings.preference.ReportProblem.MAX_LENGTH);
         String decoded = java.net.URLDecoder.decode(url, "UTF-8");
         assertTrue(decoded, decoded.contains("&versions=HushPinterest "));
@@ -1375,7 +1375,7 @@ public class SettingsNavigationTest {
 
         org.robolectric.Shadows.shadowOf(org.robolectric.RuntimeEnvironment.getApplication()).checkActivities(true);
         tap(SettingsNavigation.REPORT);
-        assertEquals("No app can open " + L10n.isolate("github.com/SysAdminDoc/HushPinterest") + ".",
+        assertEquals("No app can open " + L10n.isolate("github.com/ziyekaixuan/HushPinterest") + ".",
                 ShadowToast.getTextOfLatestToast());
         assertFalse(controller.get().isFinishing());
     }

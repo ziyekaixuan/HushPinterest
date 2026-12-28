@@ -78,7 +78,7 @@ import app.hushpinterest.extension.shared.settings.preference.LogBufferManager;
 public final class HushPinterestPreferenceFragment extends AbstractPreferenceFragment
         implements ReleaseCheck.Listener {
     /** The repository as a link, and as a person reads it. ExtensionHostsTest reads the link. */
-    static final String SOURCE_URL = "https://github.com/SysAdminDoc/HushPinterest";
+    static final String SOURCE_URL = "https://github.com/ziyekaixuan/HushPinterest";
     static final String SOURCE_ADDRESS = SOURCE_URL.substring(SOURCE_URL.indexOf("://") + 3);
     /** Where Support HushPinterest goes: the maintainer's Ko-fi page. ExtensionHostsTest reads the link. */
     static final String SUPPORT_URL = "https://ko-fi.com/X8K126YVER";

@@ -68,11 +68,11 @@ group = "app.morphe"
 patches {
     about {
         name = "HushPinterest"
-        description = "HushPinterest patches for Pinterest, built for Morphe. Promoted pins leave the home feed, search, related pins and boards, and a second switch hides the pins Pinterest labels as AI."
-        source = "https://github.com/SysAdminDoc/HushPinterest"
-        author = "SysAdminDoc"
-        contact = "https://github.com/SysAdminDoc/HushPinterest/issues"
-        website = "https://github.com/SysAdminDoc/HushPinterest"
+        description = "HushPinterest 汉化版：Pinterest 的 Morphe 补丁。推广 Pin 从信息流、搜索、相关 Pin 和画板中移除，另一个开关可隐藏 Pinterest 标记为 AI 的 Pin。设置界面与补丁说明为简体中文。"
+        source = "https://github.com/ziyekaixuan/HushPinterest"
+        author = "ziyekaixuan"
+        contact = "https://github.com/ziyekaixuan/HushPinterest/issues"
+        website = "https://github.com/ziyekaixuan/HushPinterest"
         license = "GNU General Public License v3.0, with additional GPL section 7 requirements"
     }
 }

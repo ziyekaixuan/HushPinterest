@@ -191,10 +191,9 @@ internal fun isFrameworkView(type: ClassDef): Boolean {
 @Suppress("unused")
 val hideTopicSuggestionsPatch = patch(
     name = PATCH,
-    description = "Hides the Ideas you might love row of topic bubbles under pins, without leaving a gap. Comments " +
-        "and related pins stay. Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "隐藏 Pin 下方「你可能喜欢的灵感」一行主题气泡，不留空隙。评论和相关 Pin 保留。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

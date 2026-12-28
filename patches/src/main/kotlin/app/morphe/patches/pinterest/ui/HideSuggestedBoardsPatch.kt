@@ -35,11 +35,9 @@ internal const val SUGGESTED_BOARD_NAME_COUNT_HOOK = "$UI_HOOKS->suggestedBoardN
 @Suppress("unused")
 val hideSuggestedBoardsPatch = patch(
     name = PATCH,
-    description = "Hides the board Pinterest suggests under your own boards when you save a pin, such as one it " +
-        "offers to make for you. Your boards and Profile stay. Starts off. Turn it on in HushPinterest " +
-        "settings > Interface.",
+    description = "当你保存 Pin 时，隐藏 Pinterest 在你自己的画板下方推荐的画板，例如它提议为你创建的画板。你的画板和个人主页保留。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

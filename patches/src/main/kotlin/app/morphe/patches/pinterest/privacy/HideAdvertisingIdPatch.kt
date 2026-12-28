@@ -67,13 +67,10 @@ private const val OBJECT = "Ljava/lang/Object;"
 @Suppress("unused")
 val hideAdvertisingIdPatch = patch(
     name = PATCH,
-    description = "Pinterest sees an empty advertising ID with ad tracking limited, the same as if you deleted your" +
-        " advertising ID in Android. Pinterest also stops keeping its browser ID in Google's Block Store, so a reinstall" +
-        " doesn't bring the old one back. Good for keeping ads from following you. On by default. Turn it off in " +
-        "HushPinterest settings > Privacy. Pinterest can see this one.",
+    description = "Pinterest 看到的是一个空的广告 ID，且广告追踪受限，就如同你在 Android 中删除了广告 ID 一样。Pinterest 还会停止将其浏览器 ID 保存在 Google 的 Block Store 中，因此重新安装不会带回旧的 ID。有助于防止广告跟踪你。默认开启。在 HushPinterest 设置 > 隐私 中关闭。Pinterest 能察觉到这一项。",
     default = true,
 ) {
-    category("Privacy")
+    category("隐私")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

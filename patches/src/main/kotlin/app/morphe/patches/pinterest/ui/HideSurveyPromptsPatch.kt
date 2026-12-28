@@ -277,11 +277,9 @@ internal fun sponsoredPollSmali(found: SponsoredPoll) = """
 @Suppress("unused")
 val hideSurveyPromptsPatch = patch(
     name = PATCH,
-    description = "Turns down Pinterest's \"Got a minute?\" survey invite before it pops up, the same way tapping Maybe later does, " +
-        "so the same survey doesn't come back. Advertiser-sponsored polls don't pop up either. " +
-        "Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "在 Pinterest 的「有空吗？」问卷邀请弹出之前将其拒绝，方式与点按「稍后再说」相同，因此同一问卷不会再出现。广告商赞助的投票也不会弹出。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

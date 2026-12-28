@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.18 汉化版
+
+- 设置界面完整简体中文（新增 zh 语言表，1079 条）。
+- 60 个补丁的说明、分类与选项译为简体中文，补丁名保留英文。
+- 更新检查与问题反馈指向 ziyekaixuan/HushPinterest；补丁包改用 fork 自己的签名密钥。
+
+
+
 Every HushPinterest release, newest first.
 
 ## Unreleased

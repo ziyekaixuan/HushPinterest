@@ -547,17 +547,9 @@ private fun searchBarTop() {
 @Suppress("unused")
 val hideNavigationButtonsPatch = patch(
     name = "Hide navigation buttons",
-    description = "Lets you hide the Create, Notifications and Search buttons in the bottom bar, each with its own " +
-        "switch. The Create and Notifications switches also cover those buttons at the top of Home. Home and " +
-        "Profile stay. Two more switches take the row of tabs off the top of Home and make a second press on " +
-        "Search open the keyboard. Another hides the red dot on Notifications, and a color row paints that dot " +
-        "when it shows. One more adds a Messages tab at the end of the bar that opens Pinterest's list of " +
-        "conversations. The last puts the search bar back at the top on accounts where Pinterest moved it to the " +
-        "bottom. An Opening tab row picks the tab Pinterest opens on when you start it from its icon, and an " +
-        "Opening board row names the board tab Home opens on instead of All. " +
-        "Starts off. Turn them on in HushPinterest settings > Interface.",
+    description = "让你可以隐藏底栏中的「创建」、「通知」和「搜索」按钮，各有独立开关。「创建」和「通知」开关也涵盖主页顶部的这些按钮。「主页」和「个人主页」保留。另有两个开关可移除主页顶部的标签行，并让第二次按「搜索」时打开键盘。另一个开关隐藏「通知」上的红点，一行颜色设置可为该红点显示时涂色。还有一个开关在栏末添加「消息」标签页，打开 Pinterest 的对话列表。最后一个开关可为 Pinterest 已将搜索栏移到底部的账号将其放回顶部。「启动标签页」一行可选择从图标启动 Pinterest 时打开的标签页，「启动画板」一行可指定主页打开的画板标签页，而不是「全部」。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Navigation")
+    category("导航")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

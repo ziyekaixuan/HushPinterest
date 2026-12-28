@@ -268,10 +268,9 @@ internal fun Method.setsSound(flag: FieldReference): Boolean {
 @Suppress("unused")
 val pinVideoPlaybackPatch = patch(
     name = PATCH,
-    description = "Lets a video on a pin you open or swipe to wait for you to tap play, and start with the sound off. " +
-        "Two switches, both start off. Turn them on in HushPinterest settings > Interface.",
+    description = "让你打开或滑动到的 Pin 上的视频等待你点按播放，并以静音开始。两个开关，均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

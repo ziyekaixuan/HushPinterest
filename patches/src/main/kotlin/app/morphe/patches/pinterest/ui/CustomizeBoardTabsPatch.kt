@@ -144,12 +144,9 @@ private fun installBoardTabCovers(target: BoardTabTarget) {
 @Suppress("unused")
 val customizeBoardTabsPatch = patch(
     name = PATCH,
-    description = "Tidies the top of board tabs on Home. You can hide the See board button and the More ideas for " +
-        "line and move the board name. You can also stop the picture changing by keeping it or by choosing a pin, " +
-        "a photo from your phone or plain black, and lighten the shade Pinterest puts over it. Starts off. Turn " +
-        "them on in HushPinterest settings > Interface.",
+    description = "整理主页上画板标签页的顶部。你可以隐藏「查看画板」按钮和「更多灵感：」一行，并移动画板名称。你还可以阻止图片变化：保留原图，或选择一个 Pin、手机中的照片或纯黑，并减淡 Pinterest 覆盖其上的阴影。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Navigation")
+    category("导航")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

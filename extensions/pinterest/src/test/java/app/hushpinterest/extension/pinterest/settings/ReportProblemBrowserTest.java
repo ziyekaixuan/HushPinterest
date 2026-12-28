@@ -1,6 +1,6 @@
 /*
  * Copyright 2026 HushPinterest contributors
- * https://github.com/SysAdminDoc/HushPinterest
+ * https://github.com/ziyekaixuan/HushPinterest
  *
  * Built on SysAdminDoc/hushfeed (GPL-3.0).
  */
@@ -37,7 +37,7 @@ import java.util.LinkedHashSet;
 @Config(sdk = 30)
 public class ReportProblemBrowserTest {
     private static final String REPORT =
-            "https://github.com/SysAdminDoc/HushPinterest/issues/new?template=bug.yml&versions=a&device=b";
+            "https://github.com/ziyekaixuan/HushPinterest/issues/new?template=bug.yml&versions=a&device=b";
     private final Application app = RuntimeEnvironment.getApplication();
 
     private static Intent view(String url) {

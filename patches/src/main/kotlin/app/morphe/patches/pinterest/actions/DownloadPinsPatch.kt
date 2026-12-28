@@ -113,18 +113,9 @@ internal val sharePreviewProviderPatch = patch {
 @Suppress("unused")
 val downloadPinsPatch = patch(
     name = PATCH,
-    description = "Adds downloads for a pin, or for several pins you select in a grid. Saves the original image or " +
-        "the highest-quality video Pinterest supplies to your phone. When it saves an image, Pinterest's own " +
-        "Download image row is hidden. Downloads go to the Download folder. Turn on " +
-        "Save in Pinterest's folder to keep them in Pictures/100PINT/Pins with Pinterest's own saves, or use Pick a " +
-        "download folder to choose any folder inside Pictures, DCIM, Download or Documents. Starts off. " +
-        "Copy image puts an image pin's full-size picture on the clipboard, and Share image sends it through " +
-        "Android's share menu. Each has its own switch, also off. " +
-        "Save pins you download also saves a pin you download to your profile, and Download pins you save " +
-        "also downloads a pin you save. Those two start off as well. " +
-        "Turn them on in HushPinterest settings > Pin actions.",
+    description = "为单个 Pin 或你在网格中选择的多个 Pin 添加下载功能。将原图或 Pinterest 提供的最高画质视频保存到你的手机。保存图片时，Pinterest 自带的「下载图片」一行会被隐藏。下载内容会存入 Download 文件夹。开启「保存到 Pinterest 文件夹」可将它们与 Pinterest 自带的保存内容一起存放在 Pictures/100PINT/Pins 中，或使用「选择下载文件夹」在 Pictures、DCIM、Download 或 Documents 内任选一个文件夹。默认关闭。「复制图片」会将图片 Pin 的全尺寸图片放入剪贴板，「分享图片」则通过 Android 的分享菜单发送它。两者各有独立开关，同样默认关闭。「下载的 Pin 同时保存」还会将你下载的 Pin 保存到你的个人主页，「保存的 Pin 同时下载」则会下载你保存的 Pin。这两者也默认关闭。在 HushPinterest 设置 > Pin 操作 中开启。",
 ) {
-    category("Downloads")
+    category("下载")
     dependsOn(settingsPatch, pinterestExtensionPatch, sharePreviewProviderPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

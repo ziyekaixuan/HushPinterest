@@ -27,11 +27,9 @@ import com.android.tools.smali.dexlib2.AccessFlags
 @Suppress("unused")
 val hideAssistantPatch = patch(
     name = "Hide Assistant",
-    description = "Removes Pinterest's AI Assistant from search, boards and pins, so you don't get its buttons or " +
-        "its suggestion row. Regular search keeps working. A second switch leaves out the box marked AI tip that " +
-        "Pinterest's AI writes on some pins. Both start off. Turn them on in HushPinterest settings > Interface.",
+    description = "从搜索、画板和 Pin 中移除 Pinterest 的 AI 助手，这样你不会看到它的按钮或推荐行。常规搜索仍可正常使用。第二个开关会省略 Pinterest 的 AI 在某些 Pin 上撰写的标有「AI 提示」的框。两者均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

@@ -150,10 +150,9 @@ internal fun relatedPinsLoading(): RelatedPinsLoading {
 @Suppress("unused")
 val hideRelatedPinsPatch = patch(
     name = PATCH,
-    description = "Leaves the grid of related pins out from under a pin you open, so it doesn't load. " +
-        "The pin, its comments and its buttons stay. Starts off. Turn it on in HushPinterest settings > Interface.",
+    description = "将相关 Pin 网格从你打开的 Pin 下方省略，使其不加载。该 Pin、其评论和按钮保留。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Pin page")
+    category("Pin 页面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

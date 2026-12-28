@@ -74,10 +74,9 @@ internal fun inboxUpdates(): InboxUpdates {
 @Suppress("unused")
 val hideInboxUpdatesPatch = patch(
     name = PATCH,
-    description = "Leaves the Updates section out of your Inbox, so it doesn't load. The pin ideas Pinterest puts there go, " +
-        "and so do the activity updates in that section. Your messages stay. Starts off. Turn it on in HushPinterest settings > Notifications.",
+    description = "将「动态」部分从你的收件箱中省略，使其不加载。Pinterest 放在那里的 Pin 灵感会被移除，该部分中的活动动态也一样。你的消息保留。默认关闭。在 HushPinterest 设置 > 通知 中开启。",
 ) {
-    category("Notifications")
+    category("通知")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

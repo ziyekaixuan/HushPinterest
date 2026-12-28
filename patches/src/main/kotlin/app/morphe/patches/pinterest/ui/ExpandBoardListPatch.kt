@@ -66,14 +66,9 @@ internal const val BOARD_SAVE_PAUSE_HOOK = "$UI_HOOKS->boardSavePause(J)J"
 @Suppress("unused")
 val expandBoardListPatch = patch(
     name = PATCH,
-    description = "Opens the Save to sheet all the way up when you save a pin, so more of your boards show " +
-        "without dragging it. Board list height picks full screen, just tall enough for your boards or Pinterest's " +
-        "own height. The Save " +
-        "right away switch skips the short pause Pinterest takes after you tap a board. Board search box brings out " +
-        "Pinterest's own search box once you have more than 10 boards. All three switches start off. " +
-        "Turn them on in HushPinterest settings > Interface.",
+    description = "保存 Pin 时将「保存到」面板完全展开，这样无需拖动即可显示更多画板。「画板列表高度」可选择全屏、刚好容纳你的画板的高度，或 Pinterest 自带的高度。「立即保存」开关可跳过你点按画板后 Pinterest 的短暂停顿。当你的画板超过 10 个时，「画板搜索框」会调出 Pinterest 自带的搜索框。三个开关均默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

@@ -114,11 +114,9 @@ internal data class AndroidToasts(val sites: List<AndroidToast>, val unsure: Int
 @Suppress("unused")
 val hideSaveToastsPatch = patch(
     name = PATCH,
-    description = "Stops the pop-up Pinterest shows after you save a pin, such as the Saved to your board message " +
-        "or a suggestion to follow the creator. The pin is still saved. A second switch does the same for the " +
-        "messages after a download. Starts off. Turn them on in HushPinterest settings > Interface.",
+    description = "阻止 Pinterest 在你保存 Pin 后显示的弹窗，例如「已保存到你的画板」消息或关注创作者的建议。该 Pin 仍会被保存。第二个开关对下载后的消息做同样的处理。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Interface")
+    category("界面")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 

@@ -143,28 +143,26 @@ private val changePackageNameManifestPatch = patch {
 @Suppress("unused")
 val changePackageNamePatch = patch(
     name = "Change package name",
-    description = "Gives the patched Pinterest its own package name and app name (HushPinterest unless you pick " +
-        "another), so it installs beside the Pinterest you already have instead of over it. It's a separate app with " +
-        "its own sign-in. It isn't selected by default. Works as soon as you patch it in, with no switch.",
+    description = "为打补丁后的 Pinterest 设置其专属包名和应用名称（除非你另选，否则为 HushPinterest），使其与你已有的 Pinterest 并排安装，而不是覆盖它。它是一个独立应用，有自己的登录状态。默认不选中。打补丁后即刻生效，无开关。",
     default = false,
 ) {
-    category("Settings")
+    category("设置")
     dependsOn(settingsPatch, pinterestExtensionPatch, changePackageNameManifestPatch)
     compatibleWith(*AppCompatibilities.pinterest())
 
     val packageName by stringOption(
         key = "packageName",
         default = DEFAULT_PACKAGE,
-        title = "Package name",
-        description = "The copy's package name. Each copy needs its own.",
+        title = "包名",
+        description = "该副本的包名。每个副本都需要有自己的包名。",
         required = true,
     ) { isCopyPackage(it) }
 
     val name by stringOption(
         key = "appName",
         default = DEFAULT_APP_NAME,
-        title = "App name",
-        description = "The name under the copy's icon, up to $APP_NAME_LIMIT characters.",
+        title = "应用名称",
+        description = "该副本图标下方的名称，最多 30 个字符。",
         required = true,
     ) { isAppName(it) }
 

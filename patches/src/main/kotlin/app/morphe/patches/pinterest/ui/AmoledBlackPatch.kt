@@ -155,15 +155,9 @@ internal data class GlassWash(val draw: Method, val index: Int, val view: Int, v
 @Suppress("unused")
 val amoledBlackPatch = patch(
     name = PATCH,
-    description = "Paints the bottom bar pure black in dark mode, so it matches Pinterest's black pages on OLED " +
-        "screens. The comments sheet, a pin's menu, the Save to sheet that lists your boards, the other menus " +
-        "and sheets, the buttons over boards and profiles, Pinterest's pop-up messages, its gray buttons and the strip " +
-        "behind the gesture bar can go black too, each with its own switch. " +
-        "Light mode stays as it is. Another switch lets pages show through behind the gesture bar, the way Pinterest " +
-        "already does for some accounts, and one more does the same behind the status bar. Starts off. Turn them on " +
-        "in HushPinterest settings > Interface.",
+    description = "在深色模式下将底栏涂成纯黑，与 Pinterest 在 OLED 屏幕上的黑色页面相匹配。评论面板、Pin 菜单、列出你的画板的「保存到」面板、其他菜单和面板、画板与个人主页上的按钮、Pinterest 的弹出消息、灰色按钮，以及手势条后方的条带，也可以变黑，各有独立开关。浅色模式保持不变。另一个开关可让页面透过手势条后方显示，如同 Pinterest 已为部分账号提供的那样；还有一个开关对状态栏后方做同样的处理。默认关闭。在 HushPinterest 设置 > 界面 中开启。",
 ) {
-    category("Theme")
+    category("主题")
     dependsOn(settingsPatch, pinterestExtensionPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {

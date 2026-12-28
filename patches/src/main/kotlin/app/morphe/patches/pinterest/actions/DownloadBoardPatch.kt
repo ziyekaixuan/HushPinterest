@@ -163,13 +163,9 @@ internal class BoardPageMenu(
 @Suppress("unused")
 val downloadBoardPatch = patch(
     name = PATCH,
-    description = "Adds Download board to a board's menu. It loads the rest of the board for you, then saves up to 5,000 of its pins " +
-        "and skips ones already in Download history, so you can keep a board without picking pins one at a time. " +
-        "Needs Download pins on too. Board folders, a second switch, puts each board's pins in a folder with the board's name. " +
-        "Shuffle boards, a third, adds Shuffle to the same menu to mix up the pins loaded so far, and Original order puts them back. " +
-        "All three start off. Turn them on in HushPinterest settings > Pin actions.",
+    description = "在画板菜单中添加「下载画板」。它会为你加载画板的其余内容，然后保存其多达 5,000 个 Pin，并跳过已在「下载记录」中的 Pin，这样你无需逐个挑选即可保留整个画板。还需要同时开启「下载 Pin」。第二个开关「画板文件夹」会将每个画板的 Pin 放入以画板名称命名的文件夹。第三个开关「打乱画板」会在同一菜单中添加「打乱顺序」，打乱已加载的 Pin，而「原始顺序」可将其恢复。三者均默认关闭。在 HushPinterest 设置 > Pin 操作 中开启。",
 ) {
-    category("Downloads")
+    category("下载")
     dependsOn(settingsPatch, pinterestExtensionPatch, feedListHookPatch)
     compatibleWith(*AppCompatibilities.pinterest())
     execute {
